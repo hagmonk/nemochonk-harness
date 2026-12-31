@@ -1,0 +1,116 @@
+{
+  "id": "pi4-csi15",
+  "title": "Raspberry Pi 4 Model B - Camera connector",
+  "subtitle": "J3 \u00b7 15 contacts \u00b7 1.0 mm pitch \u00b7 2 CSI lanes",
+  "orientation": "Component side up; GPIO header: far edge. Pin 1: connector end nearest GPIO header. Cable contacts: face away from locking flap.",
+  "pins": [
+    {
+      "pin": "1",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "CAM1_DN0",
+      "functions": "CSI data lane 0 -",
+      "contact_id": "pins:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "CAM1_DP0",
+      "functions": "CSI data lane 0 +",
+      "contact_id": "pins:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "CAM1_DN1",
+      "functions": "CSI data lane 1 -",
+      "contact_id": "pins:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "CAM1_DP1",
+      "functions": "CSI data lane 1 +",
+      "contact_id": "pins:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "CAM1_CN",
+      "functions": "CSI clock -",
+      "contact_id": "pins:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "CAM1_CP",
+      "functions": "CSI clock +",
+      "contact_id": "pins:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "CAM_GPIO",
+      "functions": "Camera power enable",
+      "contact_id": "pins:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "NC",
+      "functions": "Not connected on Pi 4",
+      "contact_id": "pins:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "SCL0",
+      "functions": "Camera I2C clock",
+      "contact_id": "pins:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "SDA0",
+      "functions": "Camera I2C data",
+      "contact_id": "pins:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "3V3",
+      "functions": "3.3 V supply output",
+      "contact_id": "pins:15"
+    }
+  ],
+  "notes": [
+    "Data and clock pairs are camera inputs to the Pi. Control and I2C use 3.3 V.",
+    "Pin 12 is NC on the Pi 4 schematic; generic camera connector charts may label it CAM_IO1.",
+    "\"CAMERA\" and \"DISPLAY\" use equal-sized connectors with different pinouts."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi 4 Model B reduced schematic, J3 / J4",
+      "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf"
+    },
+    {
+      "title": "Raspberry Pi camera connector pinouts and orientation",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html#camera-connector-pinout-22-pin"
+    }
+  ],
+  "kind": "ribbon",
+  "board_id": "pi4b",
+  "order": 120
+}

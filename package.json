@@ -1,0 +1,22 @@
+{
+  "name": "@hagmonk/nemochonk-harness",
+  "version": "0.1.0",
+  "description": "Pi extensions and agent skills for maximizing NemoChonk-Nano (Mistral 5 Nano 95B-A7B) performance",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hagmonk/nemochonk-harness.git"
+  },
+  "pi": {
+    "extensions": [
+      "./harnesses/pi/extensions/paced-orchestrator.ts",
+      "./harnesses/pi/extensions/selective-delegation.ts",
+      "./harnesses/pi/extensions/tool-guardrails.ts",
+      "./harnesses/pi/extensions/whole-mcp-results.ts",
+      "./harnesses/pi/extensions/compact-tool-output.ts"
+    ],
+    "skills": [
+      "./.agents/skills"
+    ]
+  }
+}

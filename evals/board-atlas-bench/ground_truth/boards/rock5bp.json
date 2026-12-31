@@ -1,0 +1,422 @@
+{
+  "id": "rock5bp",
+  "title": "Radxa ROCK 5B+",
+  "subtitle": "RK3588 \u00b7 8 GB inventory \u00b7 GPIO header CON1 \u00b7 v1.2 reference",
+  "layout": "header",
+  "orientation": "Component side up; USB-A and Ethernet at left. Header at right; pin 1 at fan-connector end; odd contacts in inner column.",
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "3V3",
+      "functions": "",
+      "contact_id": "left:1",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "3",
+      "gpio": "GPIO4_B3",
+      "functions": "I2C7_SDA_M3 / UART8_CTSN_M0",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO4_B2",
+      "functions": "I2C7_SCL_M3 / UART8_RTSN_M0",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "7",
+      "gpio": "GPIO3_C3",
+      "functions": "I2C8_SDA_M4 / SPI1_CS1_M1",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "9",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO3_C1",
+      "functions": "SPI1_CLK_M1 / UART7_RX_M1",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO3_B7",
+      "functions": "I2C3_SCL_M1 / SPI1_MOSI_M1",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "15",
+      "gpio": "GPIO3_C0",
+      "functions": "I2C3_SDA_M1 / SPI1_MISO_M1",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "17",
+      "gpio": "3V3",
+      "functions": "",
+      "contact_id": "left:9",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO1_B2",
+      "functions": "SPI0_MOSI_M2 / UART4_RX_M2",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO1_B1",
+      "functions": "SPI0_MISO_M2",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "23",
+      "gpio": "GPIO1_B3",
+      "functions": "SPI0_CLK_M2 / UART4_TX_M2",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "25",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "27",
+      "gpio": "GPIO4_C6",
+      "functions": "I2C0_SDA_M1 / SPI3_CLK_M0",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "29",
+      "gpio": "GPIO1_A3",
+      "functions": "I2C4_SCL_M3 / PWM1_M2",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "31",
+      "gpio": "GPIO1_A2",
+      "functions": "I2C4_SDA_M3 / PWM0_M2",
+      "contact_id": "left:16"
+    },
+    {
+      "pin": "33",
+      "gpio": "GPIO3_A7",
+      "functions": "PWM8_M0",
+      "contact_id": "left:17"
+    },
+    {
+      "pin": "35",
+      "gpio": "GPIO3_B6",
+      "functions": "UART3_RX_M1 / PWM13_M0",
+      "contact_id": "left:18"
+    },
+    {
+      "pin": "37",
+      "gpio": "GPIO0_A0",
+      "functions": "",
+      "contact_id": "left:19"
+    },
+    {
+      "pin": "39",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:20"
+    }
+  ],
+  "right": [
+    {
+      "pin": "2",
+      "gpio": "5V",
+      "functions": "",
+      "contact_id": "right:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "4",
+      "gpio": "5V",
+      "functions": "",
+      "contact_id": "right:2",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "6",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "8",
+      "gpio": "GPIO0_B5",
+      "functions": "I2C1_SCL_M0 / UART2_TX_M0",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO0_B6",
+      "functions": "I2C1_SDA_M0 / UART2_RX_M0",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO3_B5",
+      "functions": "PWM12_M0 / UART3_TX_M1",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "14",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "16",
+      "gpio": "GPIO3_A4",
+      "functions": "",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO4_C4",
+      "functions": "SPI3_MISO_M0 / PWM5_M2",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "20",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "22",
+      "gpio": "SARADC_IN4",
+      "functions": "1.8 V ADC only",
+      "contact_id": "right:11",
+      "voltage_max": 1.8
+    },
+    {
+      "pin": "24",
+      "gpio": "GPIO1_B4",
+      "functions": "SPI0_CS0_M2 / UART7_RX_M2",
+      "contact_id": "right:12"
+    },
+    {
+      "pin": "26",
+      "gpio": "GPIO1_B5",
+      "functions": "SPI0_CS1_M2 / UART7_TX_M2",
+      "contact_id": "right:13"
+    },
+    {
+      "pin": "28",
+      "gpio": "GPIO4_C5",
+      "functions": "I2C0_SCL_M1 / SPI3_MOSI_M0",
+      "contact_id": "right:14"
+    },
+    {
+      "pin": "30",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:15"
+    },
+    {
+      "pin": "32",
+      "gpio": "GPIO3_C2",
+      "functions": "I2C8_SCL_M4 / SPI1_CS0_M1",
+      "contact_id": "right:16"
+    },
+    {
+      "pin": "34",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:17"
+    },
+    {
+      "pin": "36",
+      "gpio": "GPIO3_B1",
+      "functions": "PWM2_M1 / UART2_TX_M2",
+      "contact_id": "right:18"
+    },
+    {
+      "pin": "38",
+      "gpio": "GPIO3_B2",
+      "functions": "PWM3_IR_M1 / UART2_RX_M2",
+      "contact_id": "right:19"
+    },
+    {
+      "pin": "40",
+      "gpio": "GPIO3_B3",
+      "functions": "UART2_RTSN",
+      "contact_id": "right:20"
+    }
+  ],
+  "notes": [
+    "Names are Rockchip bank/pin identifiers. M0/M1/M2/M3/M4 select alternate pinmux routes.",
+    "Configure the matching device-tree overlay before using I2C, SPI, UART or PWM. Physical pins 29/31 differ from the original ROCK 5B.",
+    "Never apply 5 V to GPIO."
+  ],
+  "extras": [
+    "Other connectors: PoE, fan, RTC and expansion."
+  ],
+  "sources": [
+    {
+      "title": "Radxa ROCK 5B+ hardware interface tables (select 5B+ tab)",
+      "url": "https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface"
+    },
+    {
+      "title": "ROCK 5B+ v1.2 schematic, CON1 and PoE",
+      "url": "https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock5bp_v1.2_schematic.pdf"
+    }
+  ],
+  "order": 40,
+  "status": "mapped",
+  "photo": {
+    "url": "https://radxa.com/rock5/rock_5b%2B/banner_rock5bp.webp",
+    "credit": "Radxa product photograph",
+    "description": "ROCK 5B+ v1.2; memory marking may differ from owned 8 GB variant.",
+    "viewport": [
+      236,
+      156,
+      964,
+      740
+    ],
+    "asset_id": "photo-rock5bp",
+    "caption": "Component side up; GPIO header at right, USB-A/Ethernet at left. RAM population may differ.",
+    "rotate": 90,
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11ax) \u00b7 2.4/5 GHz",
+    "bluetooth": "5.2 LE + Classic",
+    "radio_802154": "None",
+    "cpu": "4x Cortex-A76 + 4x Cortex-A55",
+    "ram": "8 GB",
+    "flash": "16 MB",
+    "usb": "Host SS + OTG SS",
+    "adc": "1 input \u00b7 resolution Unvalidated \u00b7 0\u20131.8 V \u00b7 Exposed",
+    "battery": "RTC only",
+    "display": "None",
+    "extras": "2.5 GbE; 2\u00d7 M.2 M-key PCIe3.0 \u00d72; HDMI input; 2\u00d7 CSI; M.2 B-key for optional cellular modem; RK3588 NPU up to6 TOPS",
+    "sources": [
+      {
+        "title": "Radxa ROCK 5B+ product specification",
+        "url": "https://radxa.com/products/rock5/5bp/"
+      },
+      {
+        "title": "ROCK 5B/5B+ board-specific comparison",
+        "url": "https://docs.radxa.com/en/rock5/rock5b/getting-started/introduction"
+      },
+      {
+        "title": "ROCK 5B+ rev1.2 schematic \u2014 flash, GPIO and RTC",
+        "url": "https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock5bp_v1.2_schematic.pdf"
+      },
+      {
+        "title": "ROCK 5B/5B+ GPIO pinout",
+        "url": "https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface"
+      }
+    ],
+    "notes": [
+      "Purchase establishes 8 GB LPDDR5 and onboard Wi-Fi6 model; no eMMC size or fitted population stated. Do not infer from a generic product photo.",
+      "ROCK5B+ includes onboard RTL8852BE; original ROCK5B requires separate wireless module.",
+      "A76 clock rated up to2.4GHz; A55 up to1.8GHz. No CPU clock inferred from live configuration.",
+      "Dedicated second USB-C connector is the power input. External display, RTC battery, modem and NVMe media are accessories."
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4/5 GHz",
+      "bluetooth": "5.2 LE + Classic",
+      "radio_802154": "None",
+      "cpu": "4x Cortex-A76 + 4x Cortex-A55",
+      "ram": "8 GB",
+      "flash": "16 MB",
+      "usb": "Host SS + OTG SS",
+      "adc": "Exposed",
+      "battery": "RTC only",
+      "display": "None"
+    },
+    "record_notes": [
+      "Purchase establishes 8 GB LPDDR5 and onboard Wi-Fi6 model; no eMMC size or fitted population stated. Do not infer from a generic product photo.",
+      "ROCK5B+ includes onboard RTL8852BE; original ROCK5B requires separate wireless module.",
+      "A76 clock rated up to2.4GHz; A55 up to1.8GHz. No CPU clock inferred from live configuration.",
+      "Dedicated second USB-C connector is the power input. External display, RTC battery, modem and NVMe media are accessories.",
+      "2.5 GbE; 2\u00d7 M.2 M-key PCIe3.0 \u00d72; HDMI input; 2\u00d7 CSI; M.2 B-key for optional cellular modem; RK3588 NPU up to6 TOPS"
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [
+        "Onboard RTL8852BE."
+      ],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "2\u00d7 USB 2.0 host; 2\u00d7 USB 3.1 Gen1 Type-A (one OTG); USB-C USB 3.1 Gen1 OTG + DP"
+      ],
+      "adc": [
+        "SARADC_IN4: physical pin 22."
+      ],
+      "battery": [
+        "3 V backup supply; no system battery charger."
+      ],
+      "cpu": [
+        "64-bit Armv8-A."
+      ],
+      "ram": [
+        "LPDDR5."
+      ],
+      "flash": [
+        "SPI boot flash; microSD / NVMe; soldered eMMC option, fitted population/capacity Unvalidated."
+      ],
+      "display": [
+        "2\u00d7 HDMI out; USB-C DisplayPort; MIPI DSI."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "rock5bp",
+    "title": "Radxa ROCK 5B+",
+    "bench_item_ids": [
+      "bench_item_rock5bp"
+    ],
+    "sku": "SKU-034",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-rock5bp-schematic"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 3.3 V. ADC pin 22: 1.8 V maximum.",
+    "sources": [
+      {
+        "title": "Radxa ROCK 5B+ hardware interface tables (select 5B+ tab)",
+        "url": "https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface"
+      }
+    ],
+    "gpio_5v_tolerant": false
+  },
+  "family": "linux-sbc",
+  "callouts": [
+    {
+      "id": "adc-contact",
+      "kind": "note",
+      "contacts": [
+        "right:11"
+      ],
+      "text": "Physical pin 22 is SARADC_IN4; it is not Raspberry Pi GPIO25."
+    }
+  ]
+}

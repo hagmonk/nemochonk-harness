@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "family_notes_schema_version": 1,
+  "title": "Board Pinout Atlas",
+  "as_of": "2026-09-10",
+  "scope": "Reviewed microcontroller and single-board-computer reference catalog; each distinct physical layout has its own record.",
+  "matrix_notes": [
+    "Unvalidated means the stated capability or identity could not be checked. None means the board lacks the facility. Ready and Pinout pending refer to the pinout sheet; Identity unvalidated requires matching the physical board.",
+    "Wi-Fi cells show generation and GHz bands, separated by a slash. Bluetooth shows LE version and Classic presence. Radio hardware does not establish installed firmware support.",
+    "USB cells show function and speed: FS 12 Mbit/s, HS 480 Mbit/s, SS SuperSpeed. ADC access is Exposed, Internal only, None or Unvalidated; input counts and electrical limits are on the board and capability sheets.",
+    "Processor cells show core architecture. RAM shows application memory and separately named fitted banks. Flash is onboard storage; display is built-in only. Full capabilities retain clocks, connector types, output ports and qualifications."
+  ],
+  "matrix_columns": {
+    "wifi": {
+      "title": "Wi-Fi",
+      "description": "Wi-Fi generation followed by supported GHz bands; slash separates frequency bands. Standards and hardware qualifications appear with the full capability.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|Wi-Fi [4-7] \u00b7 (2\\.4|2\\.4/5|2\\.4/5/6) GHz)$"
+      }
+    },
+    "bluetooth": {
+      "title": "Bluetooth",
+      "description": "Version to one decimal followed by LE; + Classic means Classic hardware is also present. Firmware/profile restrictions remain in full capability notes.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|[1-9][0-9]*\\.[0-9] LE( \\+ Classic)?)$"
+      }
+    },
+    "radio_802154": {
+      "title": "802.15.4",
+      "description": "Populated radio hardware presence, independent of installed Thread/Zigbee firmware.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "Yes",
+          "None",
+          "Unvalidated"
+        ]
+      }
+    },
+    "usb": {
+      "title": "USB function",
+      "description": "Function and speed class, independent of connector shape: Device = programmable USB device; OTG = host/device; FS = 12 Mbit/s, HS = 480 Mbit/s, SS = SuperSpeed. Serial/JTAG is fixed-function. UART/JTAG bridges are not programmable native USB. Pads means no fitted USB connector. Port counts, versions and physical connectors stay in full capabilities.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "None",
+          "Unvalidated",
+          "Device FS",
+          "OTG FS",
+          "OTG FS pads",
+          "OTG HS",
+          "Serial/JTAG FS",
+          "Serial/JTAG + UART",
+          "UART bridge",
+          "JTAG + UART bridge",
+          "Host SS + OTG HS",
+          "Host SS + OTG SS"
+        ]
+      }
+    },
+    "adc": {
+      "title": "ADC access",
+      "description": "Exposed = board contacts expose analog inputs; Internal only = SoC ADC exists without external analog-input contacts; None = no ADC. Counts, resolution, voltage range and shared-pin limits remain in full capabilities.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "Exposed",
+          "Internal only",
+          "None",
+          "Unvalidated"
+        ]
+      }
+    },
+    "battery": {
+      "title": "Battery",
+      "description": "Charger = fitted rechargeable-cell charger; Input only = supported supply input with no charger inferred; RTC only = clock backup supply; None = no battery facility.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "Charger",
+          "Input only",
+          "RTC only",
+          "None",
+          "Unvalidated"
+        ]
+      }
+    },
+    "cpu": {
+      "title": "Processor cores",
+      "description": "Core count x architecture, with + for a second cluster or low-power core. M33/Hazard3 denotes selectable RP2350 architectures. FPGA means no fixed CPU. Frequencies and auxiliary firmware processors remain in full capabilities.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(Unvalidated|FPGA|[1-9][0-9]*x [A-Za-z0-9+/-]+( \\+ [1-9][0-9]*x [A-Za-z0-9+/-]+)*)$"
+      }
+    },
+    "ram": {
+      "title": "RAM",
+      "description": "Primary application RAM capacity; + separates fitted PSRAM, coprocessor RAM or FPGA BRAM. Auxiliary RTC/low-power SRAM and cache partitions remain in full capabilities. An SDK free-heap figure does not validate physical RAM capacity.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(Unvalidated|[1-9][0-9]* (B|KB|MB|GB)( \\+ [1-9][0-9]* (B|KB|MB|GB) (PSRAM|coprocessor|BRAM))*)$"
+      }
+    },
+    "flash": {
+      "title": "Onboard flash",
+      "description": "Fitted flash capacity; config means FPGA configuration storage. Boot EEPROM is boot-only EEPROM. Removable means the board uses external boot media without fitted application flash. Optional or separately purchased storage is not inferred.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|Boot EEPROM|Removable|[1-9][0-9]* (B|KB|MB|GB)( config| \\+ [1-9][0-9]* (B|KB|MB|GB) coprocessor)?)$"
+      }
+    },
+    "display": {
+      "title": "Built-in display",
+      "description": "Fitted display technology and pixel dimensions if validated; touch identifies fitted touch input. External video outputs remain in full capabilities.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|OLED|LCD [1-9][0-9]*x[1-9][0-9]*( touch)?)$"
+      }
+    }
+  },
+  "matrix_status_schema": {
+    "enum": [
+      "Ready",
+      "Pinout pending",
+      "Identity unvalidated"
+    ]
+  },
+  "capability_fields": {
+    "wifi": {
+      "title": "Wi-Fi",
+      "template": "Wi-Fi <generation> (802.11<standards>) \u00b7 <bands> GHz",
+      "description": "Wi-Fi generation followed by supported GHz bands; slash separates frequency bands. Standards and hardware qualifications appear with the full capability. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|Wi-Fi [4-7] \\(802\\.11[a-z]+(?:/[a-z]+)*\\) \u00b7 (2\\.4|2\\.4/5|2\\.4/5/6) GHz)$"
+      }
+    },
+    "bluetooth": {
+      "title": "Bluetooth",
+      "template": "<version> LE[ + Classic]",
+      "description": "Version to one decimal followed by LE; + Classic means Classic hardware is also present. Firmware/profile restrictions remain in full capability notes. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|[1-9][0-9]*\\.[0-9] LE( \\+ Classic)?)$"
+      }
+    },
+    "radio_802154": {
+      "title": "802.15.4",
+      "template": "802.15.4 \u00b7 2.4 GHz",
+      "description": "Populated radio hardware presence, independent of installed Thread/Zigbee firmware. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "None",
+          "Unvalidated",
+          "802.15.4 \u00b7 2.4 GHz"
+        ]
+      }
+    },
+    "usb": {
+      "title": "USB function",
+      "template": "<function> <speed class>",
+      "description": "Function and speed class, independent of connector shape: Device = programmable USB device; OTG = host/device; FS = 12 Mbit/s, HS = 480 Mbit/s, SS = SuperSpeed. Serial/JTAG is fixed-function. UART/JTAG bridges are not programmable native USB. Pads means no fitted USB connector. Port counts, versions and physical connectors stay in full capabilities. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "None",
+          "Unvalidated",
+          "Device FS",
+          "OTG FS",
+          "OTG FS pads",
+          "OTG HS",
+          "Serial/JTAG FS",
+          "Serial/JTAG + UART",
+          "UART bridge",
+          "JTAG + UART bridge",
+          "Host SS + OTG HS",
+          "Host SS + OTG SS"
+        ]
+      }
+    },
+    "adc": {
+      "title": "ADC access",
+      "template": "<count> inputs \u00b7 <resolution>-bit \u00b7 <nominal fitted range> V \u00b7 <access>; singular: 1 input; or None / Unvalidated",
+      "description": "Independent analog inputs exposed on GPIO contacts; duplicated contacts count once, USB data contacts and internal sensing nodes are excluded. Resolution is nominal converter resolution, not effective bits. Range is the source-documented measurement range under the adjacent qualifications, not an absolute-maximum or GPIO tolerance rating. VREF means the fitted or supplied analog reference. Shared pins may require disabling other functions. None means no exposed ADC facility; Internal only identifies a converter without external analog contacts. Unvalidated may qualify an individual count, resolution or range.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|(1 input|([2-9]|[1-9][0-9]+|Unvalidated) inputs) \u00b7 ([1-9][0-9]*-bit|resolution Unvalidated) \u00b7 (0\u2013[0-9]+(?:\\.[0-9]+)? V|0\u2013VREF|Varies by input|range Unvalidated) \u00b7 Exposed|0 inputs \u00b7 ([1-9][0-9]*-bit|resolution Unvalidated) \u00b7 Not exposed \u00b7 Internal only)$"
+      }
+    },
+    "battery": {
+      "title": "Battery",
+      "template": "<battery facility>",
+      "description": "Charger = fitted rechargeable-cell charger; Input only = supported supply input with no charger inferred; RTC only = clock backup supply; None = no battery facility. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "Charger",
+          "Input only",
+          "RTC only",
+          "None",
+          "Unvalidated"
+        ]
+      }
+    },
+    "cpu": {
+      "title": "Processor cores",
+      "template": "<cores>x <architecture>[ + <cores>x <architecture>]",
+      "description": "Core count x architecture, with + for a second cluster or low-power core. M33/Hazard3 denotes selectable RP2350 architectures. FPGA means no fixed CPU. Frequencies and auxiliary firmware processors remain in full capabilities. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(Unvalidated|FPGA|[1-9][0-9]*x [A-Za-z0-9+/-]+( \\+ [1-9][0-9]*x [A-Za-z0-9+/-]+)*)$"
+      }
+    },
+    "ram": {
+      "title": "RAM",
+      "template": "<capacity> <unit>[ + <capacity> <unit> <bank>]",
+      "description": "Primary application RAM capacity; + separates fitted PSRAM, coprocessor RAM or FPGA BRAM. Auxiliary RTC/low-power SRAM and cache partitions remain in full capabilities. An SDK free-heap figure does not validate physical RAM capacity. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(Unvalidated|[1-9][0-9]* (B|KB|MB|GB)( \\+ [1-9][0-9]* (B|KB|MB|GB) (PSRAM|coprocessor|BRAM))*)$"
+      }
+    },
+    "flash": {
+      "title": "Onboard flash",
+      "template": "<capacity> <unit>[ <role>]",
+      "description": "Fitted flash capacity; config means FPGA configuration storage. Boot EEPROM is boot-only EEPROM. Removable means the board uses external boot media without fitted application flash. Optional or separately purchased storage is not inferred. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|Boot EEPROM|Removable|[1-9][0-9]* (B|KB|MB|GB)( config| \\+ [1-9][0-9]* (B|KB|MB|GB) coprocessor)?)$"
+      }
+    },
+    "display": {
+      "title": "Built-in display",
+      "template": "<technology> <width>x<height>[ touch]",
+      "description": "Fitted display technology and pixel dimensions if validated; touch identifies fitted touch input. External video outputs remain in full capabilities. None and Unvalidated are explicit alternatives. Field-local qualifications retain source facts outside the canonical line.",
+      "schema": {
+        "type": "string",
+        "pattern": "^(None|Unvalidated|OLED|LCD [1-9][0-9]*x[1-9][0-9]*( touch)?)$"
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "pi5-cam-disp22",
+  "title": "Raspberry Pi 5 - \"CAM/DISP\" connectors",
+  "subtitle": "Two identical 22-contact ports \u00b7 0.5 mm pitch \u00b7 4 MIPI lanes",
+  "orientation": "Component side up; GPIO header: far edge. Pin 1: connector end nearest GPIO header. Cable contacts: face away from locking flap.",
+  "pins": [
+    {
+      "pin": "1",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "D0_N",
+      "functions": "MIPI data lane 0 -",
+      "contact_id": "pins:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "D0_P",
+      "functions": "MIPI data lane 0 +",
+      "contact_id": "pins:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "D1_N",
+      "functions": "MIPI data lane 1 -",
+      "contact_id": "pins:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "D1_P",
+      "functions": "MIPI data lane 1 +",
+      "contact_id": "pins:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "CLK_N",
+      "functions": "MIPI clock -",
+      "contact_id": "pins:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "CLK_P",
+      "functions": "MIPI clock +",
+      "contact_id": "pins:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "D2_N",
+      "functions": "MIPI data lane 2 -",
+      "contact_id": "pins:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "D2_P",
+      "functions": "MIPI data lane 2 +",
+      "contact_id": "pins:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "D3_N",
+      "functions": "MIPI data lane 3 -",
+      "contact_id": "pins:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "D3_P",
+      "functions": "MIPI data lane 3 +",
+      "contact_id": "pins:15"
+    },
+    {
+      "pin": "16",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:16"
+    },
+    {
+      "pin": "17",
+      "gpio": "CAM_IO0",
+      "functions": "Camera control, 3.3 V",
+      "contact_id": "pins:17"
+    },
+    {
+      "pin": "18",
+      "gpio": "CAM_IO1",
+      "functions": "Camera control, 3.3 V",
+      "contact_id": "pins:18"
+    },
+    {
+      "pin": "19",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:19"
+    },
+    {
+      "pin": "20",
+      "gpio": "SCL",
+      "functions": "I2C clock, 3.3 V",
+      "contact_id": "pins:20"
+    },
+    {
+      "pin": "21",
+      "gpio": "SDA",
+      "functions": "I2C data, 3.3 V",
+      "contact_id": "pins:21"
+    },
+    {
+      "pin": "22",
+      "gpio": "3V3",
+      "functions": "3.3 V supply output",
+      "contact_id": "pins:22"
+    }
+  ],
+  "notes": [
+    "Each port is configured as a CSI camera receiver or DSI display interface. MIPI pairs are not 3.3 V GPIO.",
+    "Pin numbers follow the current Raspberry Pi camera documentation, starting at GND; some older socket drawings number from the opposite end.",
+    "GPIO and I2C controls use 3.3 V. Camera enable normally uses CAM_IO0.",
+    "Camera and display Standard-Mini cables have different 15-contact wiring."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi camera connector pinouts and orientation",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html#camera-connector-pinout-22-pin"
+    },
+    {
+      "title": "Raspberry Pi engineer: Pi 5 wiring equals CM4IO CAM1, a superset of DISP1",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=369157"
+    },
+    {
+      "title": "Pi 5 MIPI architecture, Raspberry Pi designers",
+      "url": "https://www.raspberrypi.com/news/james-adams-and-eben-upton-on-designing-raspberry-pi-5/"
+    }
+  ],
+  "kind": "ribbon",
+  "board_id": "pi5",
+  "order": 110
+}

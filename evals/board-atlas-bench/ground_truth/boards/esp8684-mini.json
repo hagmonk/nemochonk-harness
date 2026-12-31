@@ -1,0 +1,361 @@
+{
+  "id": "esp8684-mini",
+  "title": "ESP8684-MINI-1-H4",
+  "subtitle": "Espressif \u00b7 Castellated SMD module \u00b7 ESP32-C2 family",
+  "orientation": "Component side up; PCB antenna at top. Numbers are manufacturer module pads.",
+  "connector": "Antenna",
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "3V3",
+      "functions": "3.0-3.6 V input",
+      "contact_id": "left:3",
+      "voltage_nominal": 3.3,
+      "voltage_max": 3.6
+    },
+    {
+      "pin": "4",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO2",
+      "functions": "ADC1_CH2 / FSPIQ",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "GPIO3",
+      "functions": "ADC1_CH3",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "EN",
+      "functions": "Enable; active high",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:11"
+    }
+  ],
+  "right": [
+    {
+      "pin": "35",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:1"
+    },
+    {
+      "pin": "34",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "33",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "32",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "31",
+      "gpio": "GPIO20",
+      "functions": "UART0 TX",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "30",
+      "gpio": "GPIO19",
+      "functions": "UART0 RX",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "29",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "28",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "27",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "26",
+      "gpio": "GPIO18",
+      "functions": "",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "25",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "right:11"
+    }
+  ],
+  "bottom": [
+    {
+      "pin": "12",
+      "gpio": "GPIO0",
+      "functions": "ADC1_CH0",
+      "contact_id": "bottom:1"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO1",
+      "functions": "ADC1_CH1",
+      "contact_id": "bottom:2"
+    },
+    {
+      "pin": "14",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "bottom:3"
+    },
+    {
+      "pin": "15",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "bottom:4"
+    },
+    {
+      "pin": "16",
+      "gpio": "GPIO10",
+      "functions": "FSPICS0",
+      "contact_id": "bottom:5"
+    },
+    {
+      "pin": "17",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "bottom:6"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO4",
+      "functions": "ADC1_CH4 / MTMS",
+      "contact_id": "bottom:7"
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO5",
+      "functions": "FSPIWP / MTDI",
+      "contact_id": "bottom:8"
+    },
+    {
+      "pin": "20",
+      "gpio": "GPIO6",
+      "functions": "FSPICLK / MTCK",
+      "contact_id": "bottom:9"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO7",
+      "functions": "FSPID / MTDO",
+      "contact_id": "bottom:10"
+    },
+    {
+      "pin": "22",
+      "gpio": "GPIO8",
+      "functions": "Strapping",
+      "contact_id": "bottom:11"
+    },
+    {
+      "pin": "23",
+      "gpio": "GPIO9",
+      "functions": "BOOT strap",
+      "contact_id": "bottom:12"
+    },
+    {
+      "pin": "24",
+      "gpio": "NC",
+      "functions": "",
+      "contact_id": "bottom:13"
+    }
+  ],
+  "notes": [
+    "Supply: regulated 3.0-3.6 V (3.3 V nominal); provide at least 500 mA supply capability.",
+    "NC pads have no connection; leave unused. No native USB data interface."
+  ],
+  "extras": [
+    "Top edge, left to right: pads 48 through 36 are GND. Center thermal area = pad 49 (GND).",
+    "Corner grounds: upper-left 53, lower-left 52, lower-right 51, upper-right 50. Connect all grounds."
+  ],
+  "sources": [
+    {
+      "title": "Espressif module datasheet, pin layout and definitions (local v1.0 checked)",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp8684-mini-1_mini-1u_datasheet_en.pdf"
+    }
+  ],
+  "order": 170,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/6146/ESP8684-MINI-1-H4.jpg",
+    "credit": "DigiKey / Espressif Systems",
+    "description": "Photograph from exact ESP8684-MINI-1-H4 DigiKey product listing. Actual module metal shield and PCB antenna visible. White background. Manufacturer website offers an illustration rather than a photograph.",
+    "source_page": "https://www.digikey.com/en/products/detail/espressif-systems/ESP8684-MINI-1-H4/21572296",
+    "viewport": [
+      118,
+      250,
+      758,
+      654
+    ],
+    "asset_id": "photo-esp8684-mini",
+    "rotate": 0,
+    "caption": "Oblique component side: antenna upper left corresponds to diagram top; shield below.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "cpu": "1x RISC-V",
+    "ram": "272 KB",
+    "flash": "4 MB",
+    "usb": "None",
+    "adc": "5 inputs \u00b7 12-bit \u00b7 0\u20132.8 V \u00b7 Exposed",
+    "battery": "None",
+    "display": "None",
+    "extras": "H4 module with PCB antenna; UART programming; 3.0-3.6 V supply; no regulator or battery charger.",
+    "sources": [
+      {
+        "title": "Espressif ESP8684-MINI-1/-1U module datasheet, H4 ordering",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp8684-mini-1_mini-1u_datasheet_en.pdf"
+      },
+      {
+        "title": "Espressif ESP8684 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "1x RISC-V",
+      "ram": "272 KB",
+      "flash": "4 MB",
+      "usb": "None",
+      "adc": "Exposed",
+      "battery": "None",
+      "display": "None"
+    },
+    "record_notes": [
+      "H4 module with PCB antenna; UART programming; 3.0-3.6 V supply; no regulator or battery charger."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "ADC1 channels 0\u20134 reach module pads 12, 13, 5, 6, 18 respectively (GPIO0\u20134). Range is the calibrated effective measurement range at attenuation 3."
+      ],
+      "battery": [],
+      "cpu": [
+        "120 MHz."
+      ],
+      "ram": [
+        "SRAM; 16 KB reserved for cache; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "esp8684-mini",
+    "title": "ESP8684-MINI-1-H4",
+    "bench_item_ids": [
+      "bench_item_esp8684_mini"
+    ],
+    "sku": "SKU-009",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-esp8684-mini-datasheet"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Espressif module datasheet, pin layout and definitions (local v1.0 checked)",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp8684-mini-1_mini-1u_datasheet_en.pdf"
+      }
+    ]
+  },
+  "family": "esp32-c",
+  "callouts": [
+    {
+      "id": "boot",
+      "kind": "boot",
+      "contacts": [
+        "bottom:11",
+        "bottom:12"
+      ],
+      "text": "UART download: GPIO9 low and GPIO8 high at reset. EN must be driven high for operation."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pi4b-aux",
+  "title": "Raspberry Pi 4 Model B - Auxiliary connectors",
+  "subtitle": "Connector pin numbers and physical landmarks",
+  "orientation": "Component side up.",
+  "connectors": [
+    {
+      "name": "J14 \u00b7 PoE transformer taps",
+      "orientation": "Component side up; 2 x 2 header. Pin numbers follow the schematic; locate the square pin-1 pad on the PCB.",
+      "notes": [
+        "Cable-side Ethernet taps; the PoE HAT provides isolation. Use a compatible HAT. These are not 5 V / GND pins."
+      ],
+      "pins": [
+        {
+          "pin": "1",
+          "gpio": "TR1_TAP",
+          "functions": "Ethernet transformer centre tap",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "2",
+          "gpio": "TR0_TAP",
+          "functions": "Ethernet transformer centre tap",
+          "contact_id": "pins:2"
+        },
+        {
+          "pin": "3",
+          "gpio": "TR3_TAP",
+          "functions": "Ethernet transformer centre tap",
+          "contact_id": "pins:3"
+        },
+        {
+          "pin": "4",
+          "gpio": "TR2_TAP",
+          "functions": "Ethernet transformer centre tap",
+          "contact_id": "pins:4"
+        }
+      ]
+    },
+    {
+      "name": "J2 \u00b7 \"RUN\" / \"GLOBAL_EN\"",
+      "orientation": "Component side up; three unpopulated pads. Identify the square pin-1 pad.",
+      "notes": [
+        "GLOBAL_EN low shuts down regulators; release to restart. RUN resets the processor. Neither performs a graceful OS shutdown.",
+        "GLOBAL_EN is a 5 V-domain control; keep it separate from 3.3 V GPIO."
+      ],
+      "pins": [
+        {
+          "pin": "1",
+          "gpio": "GLOBAL_EN",
+          "functions": "Enable | 5 V domain",
+          "contact_id": "pins:1",
+          "voltage_nominal": 5
+        },
+        {
+          "pin": "2",
+          "gpio": "RUN_PG2",
+          "functions": "Reset / power-good | 3.3 V",
+          "contact_id": "pins:2"
+        },
+        {
+          "pin": "3",
+          "gpio": "GND",
+          "functions": "Ground",
+          "contact_id": "pins:3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pi4B reduced schematic rev4.0",
+      "url": "https://pip.raspberrypi.com/documents/RP-008345-DS",
+      "asset_id": "source-pi4-schematic"
+    }
+  ],
+  "kind": "panels",
+  "board_id": "pi4b",
+  "order": 10,
+  "illustration": {
+    "asset_id": "photo-pi4b",
+    "box": [
+      170,
+      76,
+      452,
+      204
+    ],
+    "caption": "Component side up | Raspberry Pi"
+  },
+  "provenance": {
+    "source_assets": [
+      {
+        "asset_id": "source-pi4-schematic"
+      }
+    ]
+  }
+}

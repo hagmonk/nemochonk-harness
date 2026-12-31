@@ -1,0 +1,214 @@
+{
+  "id": "raytac_mdbt50q_cx",
+  "title": "Raytac MDBT50Q-CX USB-C Dongle",
+  "subtitle": "nRF52840 \u00b7 enclosed dongle \u00b7 internal programming pads",
+  "orientation": "Underside; USB-C at bottom. Scattered internal test pads, not GPIO headers.",
+  "left": [],
+  "right": [],
+  "pads": [
+    {
+      "pin": "T5",
+      "gpio": "SWDCLK",
+      "functions": "Debug clock",
+      "x": 1.7,
+      "y": 14.7,
+      "contact_id": "pads:1"
+    },
+    {
+      "pin": "T4",
+      "gpio": "SWDIO",
+      "functions": "Debug data",
+      "x": 1.9,
+      "y": 11.8,
+      "contact_id": "pads:2"
+    },
+    {
+      "pin": "T2",
+      "gpio": "GND",
+      "functions": "Ground",
+      "x": 10.2,
+      "y": 13.5,
+      "contact_id": "pads:3"
+    },
+    {
+      "pin": "T3",
+      "gpio": "3.3V",
+      "functions": "VDD rail; 3.0 V default; measure debugger reference",
+      "x": 4.6,
+      "y": 8.4,
+      "contact_id": "pads:4"
+    },
+    {
+      "pin": "T1",
+      "gpio": "5V",
+      "functions": "USB VBUS",
+      "x": 2.2,
+      "y": 6.0,
+      "contact_id": "pads:5",
+      "voltage_nominal": 5
+    }
+  ],
+  "pad_units": "mm from left PCB edge and bottom PCB edge; underside view",
+  "notes": [
+    "No general-purpose GPIO headers. Use USB DFU for normal firmware updates.",
+    "The manufacturer labels T3 as 3.3V but specifies 3.0 V default VDD. Measure the rail and use it as debugger voltage reference.",
+    "Programming pads are internal and require access to the PCB."
+  ],
+  "extras": [
+    "Onboard blue LED D1: P0.06 (active low). Optional D2: P0.08, normally not fitted.",
+    "Onboard switch: P1.06 to GND.",
+    "Pin map is the manufacturer MDBT50Q-CX-40 specification, version 1.0, pages 20 and 22."
+  ],
+  "sources": [
+    {
+      "title": "Raytac MDBT50Q-CX-40 specification v1.0, pp.20,22",
+      "url": "https://www.raytac.com/document/act.php?act=1&index_id=89"
+    },
+    {
+      "title": "Purchased MDBT50Q-CX listing",
+      "url": "https://www.amazon.com/dp/B0DP6MVDZQ"
+    }
+  ],
+  "order": 190,
+  "status": "mapped",
+  "layout": "pads",
+  "photo": {
+    "url": "https://raytac.com/tw/upload/catalog_b/494caad4ce8bc556da7281928b60b202.jpg",
+    "credit": "Raytac Corporation",
+    "description": "Manufacturer MDBT50Q-CX-40 product photograph, front and rear; white background with manufacturer watermark.",
+    "asset_id": "photo-raytac_mdbt50q_cx",
+    "rotate": 0,
+    "caption": "Enclosed front/rear views; right-hand USB-C end corresponds to diagram bottom. Test pads are inside.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "5.4 LE",
+    "radio_802154": "802.15.4 \u00b7 2.4 GHz",
+    "cpu": "1x Cortex-M4F",
+    "ram": "256 KB",
+    "flash": "1 MB",
+    "usb": "Device FS",
+    "adc": "0 inputs \u00b7 12-bit \u00b7 Not exposed \u00b7 Internal only",
+    "battery": "None",
+    "display": "None",
+    "extras": "Enclosed dongle; no GPIO headers or exposed analog inputs. ADC exists in nRF52840 only. Internal SWD pads; open bootloader; no battery interface. Installed protocol firmware unvalidated.",
+    "sources": [
+      {
+        "title": "Raytac MDBT50Q-CX-40 official product specifications",
+        "url": "https://www.raytac.com/product/ins.php?index_id=156"
+      },
+      {
+        "title": "Raytac MDBT50Q-CX-40 pin/pad specification",
+        "url": "https://www.raytac.com/document/act.php?act=1&index_id=89"
+      },
+      {
+        "title": "Nordic nRF52840 capabilities (BLE 5.4; firmware-dependent)",
+        "url": "https://www.nordicsemi.com/products/nrf52840"
+      },
+      {
+        "title": "Nordic nRF52840 \u2014 12-bit ADC specifications",
+        "url": "https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "5.4 LE",
+      "radio_802154": "Yes",
+      "cpu": "1x Cortex-M4F",
+      "ram": "256 KB",
+      "flash": "1 MB",
+      "usb": "Device FS",
+      "adc": "Internal only",
+      "battery": "None",
+      "display": "None"
+    },
+    "record_notes": [
+      "Enclosed dongle; no GPIO headers or exposed analog inputs. ADC exists in nRF52840 only. Internal SWD pads; open bootloader; no battery interface. Installed protocol firmware unvalidated."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [
+        "Installed protocol firmware Unvalidated."
+      ],
+      "radio_802154": [],
+      "usb": [
+        "USB-C."
+      ],
+      "adc": [],
+      "battery": [],
+      "cpu": [
+        "64 MHz."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "raytac_mdbt50q_cx",
+    "title": "Raytac MDBT50Q-CX USB-C Dongle",
+    "bench_item_ids": [
+      "bench_item_raytac_mdbt50q_cx"
+    ],
+    "sku": "SKU-033",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source:raytac_mdbt50q_cx:raytac-mdbt50q-cx40-spec.pdf"
+      }
+    ]
+  },
+  "pad_diagram": {
+    "origin": [
+      226,
+      167
+    ],
+    "size": [
+      210,
+      277
+    ],
+    "scale": 16,
+    "label_split": 96,
+    "labels": {
+      "left_x": 80,
+      "right_x": 451,
+      "width": 100,
+      "height": 18
+    },
+    "orientation_title": "PCB underside",
+    "connector": {
+      "box": [
+        290,
+        159,
+        77,
+        25
+      ],
+      "label": "USB-C",
+      "label_position": [
+        329,
+        168
+      ]
+    },
+    "caption": "Physical test-pad arrangement; photo shows enclosure."
+  },
+  "electrical": {
+    "statement": "Internal GPIO/SWD follows VDD (3.0 V default). Measure T3 as the debugger reference; do not apply 5 V to signal pads.",
+    "sources": [
+      {
+        "title": "Raytac MDBT50Q-CX-40 specification v1.0, pp.20,22",
+        "url": "https://www.raytac.com/document/act.php?act=1&index_id=89"
+      }
+    ],
+    "gpio_5v_tolerant": false
+  },
+  "family": "nrf52"
+}

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 435" width="980" height="435" role="img" aria-label="Horizon Scaling N=3 to N=25: Seconds per Board and Positional Accuracy">
+  <title>Horizon Scaling N=3 to N=25: Seconds per Board and Positional Accuracy</title>
+  <rect x="1" y="1" width="978" height="433" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0f172a">Horizon Scaling Across N = 3 → 10 → 25 Boards (Clean Transcribed Dossiers)</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Execution time per board drops sub-linearly as discovery amortizes; positional accuracy holds at 100.0% through board #25.</text>
+  <rect x="24" y="74" width="546" height="338" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="586" y="74" width="370" height="338" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">A. Amortized Wall Time per Board (s / board, Optimized)</text>
+  <text x="602" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">B. Positional Accuracy at N = 25</text>
+  <line x1="88" y1="346.0" x2="492" y2="346.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="350.0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">0s</text>
+  <line x1="88" y1="304.1" x2="492" y2="304.1" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="308.1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">50s</text>
+  <line x1="88" y1="262.2" x2="492" y2="262.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="266.2" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">100s</text>
+  <line x1="88" y1="220.2" x2="492" y2="220.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="224.2" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">150s</text>
+  <line x1="88" y1="178.3" x2="492" y2="178.3" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="182.3" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">200s</text>
+  <line x1="88" y1="136.4" x2="492" y2="136.4" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="80" y="140.4" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">250s</text>
+  <line x1="114.0" y1="128" x2="114.0" y2="346" stroke="#e2e8f0"/>
+  <text x="114.0" y="366" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">N = 3 Boards</text>
+  <line x1="290.0" y1="128" x2="290.0" y2="346" stroke="#e2e8f0"/>
+  <text x="290.0" y="366" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">N = 10 (-j 8)</text>
+  <line x1="468.0" y1="128" x2="468.0" y2="346" stroke="#e2e8f0"/>
+  <text x="468.0" y="366" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">N = 25 (-j 8)</text>
+  <path d="M 114.0 248.9 L 290.0 294.8 L 468.0 307.0" fill="none" stroke="#0d9488" stroke-width="2" stroke-dasharray="5,4" opacity="0.75"/>
+  <circle cx="114.0" cy="248.9" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="290.0" cy="294.8" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="468.0" cy="307.0" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+  <text x="290.0" y="312.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" fill="#0d9488">Pi fixed-low: 61.1s/bd (0 KV flushes)</text>
+  <path d="M 114.0 286.9 L 290.0 235.1 L 468.0 316.5" fill="none" stroke="#2563eb" stroke-width="2.75"/>
+  <circle cx="114.0" cy="286.9" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="290.0" cy="235.1" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="468.0" cy="316.5" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 114.0 184.3 L 290.0 175.7 L 468.0 303.7" fill="none" stroke="#0d9488" stroke-width="2.75"/>
+  <circle cx="114.0" cy="184.3" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="290.0" cy="175.7" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="468.0" cy="303.7" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 114.0 147.8 L 290.0 158.5 L 468.0 303.2" fill="none" stroke="#d97706" stroke-width="2.75"/>
+  <circle cx="114.0" cy="147.8" r="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="290.0" cy="158.5" r="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="468.0" cy="303.2" r="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 114.0 156.3 L 290.0 231.3 L 468.0 291.9" fill="none" stroke="#7c3aed" stroke-width="2.75"/>
+  <circle cx="114.0" cy="156.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="290.0" cy="231.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="468.0" cy="291.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="474.0" y1="291.9" x2="483.0" y2="282.9" stroke="#7c3aed" stroke-width="1" opacity="0.7"/>
+  <text x="486.0" y="285.9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#7c3aed">64.5s</text>
+  <line x1="474.0" y1="303.2" x2="483.0" y2="303.2" stroke="#d97706" stroke-width="1" opacity="0.7"/>
+  <text x="486.0" y="306.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#d97706">51.1s</text>
+  <line x1="474.0" y1="303.7" x2="483.0" y2="316.7" stroke="#0d9488" stroke-width="1" opacity="0.7"/>
+  <text x="486.0" y="319.7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0d9488">50.4s</text>
+  <line x1="474.0" y1="316.5" x2="483.0" y2="330.2" stroke="#2563eb" stroke-width="1" opacity="0.7"/>
+  <text x="486.0" y="333.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2563eb">35.1s</text>
+  <line x1="38" y1="394" x2="54" y2="394" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="46" cy="394" r="3.5" fill="#2563eb"/>
+  <text x="59" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">Claude (--bare)</text>
+  <line x1="164" y1="394" x2="180" y2="394" stroke="#0d9488" stroke-width="3"/>
+  <circle cx="172" cy="394" r="3.5" fill="#0d9488"/>
+  <text x="185" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">Pi (opt)</text>
+  <line x1="290" y1="394" x2="306" y2="394" stroke="#d97706" stroke-width="3"/>
+  <circle cx="298" cy="394" r="3.5" fill="#d97706"/>
+  <text x="311" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">Vibe (opt)</text>
+  <line x1="416" y1="394" x2="432" y2="394" stroke="#7c3aed" stroke-width="3"/>
+  <circle cx="424" cy="394" r="3.5" fill="#7c3aed"/>
+  <text x="437" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0f172a">Hermes (opt)</text>
+  <text x="602" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Field accuracy across all 8 N=25 cells (200 chapters):</text>
+  <text x="602" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Early (Boards 1–3)</text>
+  <text x="940" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#15803d">100.0% (24/24)</text>
+  <rect x="602" y="151" width="338" height="15" rx="4" fill="#dcfce7"/>
+  <rect x="602" y="151" width="338" height="15" rx="4" fill="#15803d"/>
+  <text x="602" y="197" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Middle (Boards 4–10)</text>
+  <text x="940" y="197" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#15803d">100.0% (56/56)</text>
+  <rect x="602" y="204" width="338" height="15" rx="4" fill="#dcfce7"/>
+  <rect x="602" y="204" width="338" height="15" rx="4" fill="#15803d"/>
+  <text x="602" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Late (Boards 11–25)</text>
+  <text x="940" y="250" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#15803d">100.0% (120/120)</text>
+  <rect x="602" y="257" width="338" height="15" rx="4" fill="#dcfce7"/>
+  <rect x="602" y="257" width="338" height="15" rx="4" fill="#15803d"/>
+  <rect x="602" y="308" width="338" height="88" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="614" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Where Stock Harnesses Break vs Scale:</text>
+  <text x="614" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#b91c1c">• Stock Claude Code failed N=10 (0/10, HTTP 400:</text>
+  <text x="622" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">prompt &gt; 134K + max_tokens 128K &gt; 262K ctx)</text>
+  <text x="614" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#15803d">• Proxy clamp (&lt;=32K) restored 10/10 &amp; 25/25 PASS.</text>
+</svg>

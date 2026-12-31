@@ -1,0 +1,161 @@
+{
+  "id": "pi5-aux",
+  "title": "Raspberry Pi 5 - Auxiliary connectors",
+  "subtitle": "Connector pin numbers and physical landmarks",
+  "orientation": "Component side up.",
+  "connectors": [
+    {
+      "name": "J17 \u00b7 \"FAN\" \u00b7 1 mm JST-SH",
+      "orientation": "Connector mating face; keyed 4-pin socket between GPIO and USB 2 ports. Numbers follow the connector specification.",
+      "notes": [],
+      "pins": [
+        {
+          "pin": "1",
+          "gpio": "+5V",
+          "functions": "Red wire",
+          "contact_id": "pins:1",
+          "voltage_nominal": 5
+        },
+        {
+          "pin": "2",
+          "gpio": "PWM",
+          "functions": "Blue wire \u00b7 speed control",
+          "contact_id": "pins:2"
+        },
+        {
+          "pin": "3",
+          "gpio": "GND",
+          "functions": "Black wire",
+          "contact_id": "pins:3"
+        },
+        {
+          "pin": "4",
+          "gpio": "TACH",
+          "functions": "Yellow wire \u00b7 speed feedback",
+          "contact_id": "pins:4"
+        }
+      ]
+    },
+    {
+      "name": "UART \u00b7 3-pin debug \u00b7 1 mm JST-SH",
+      "orientation": "Connector mating face; keyed socket between micro-HDMI ports. Target perspective: RX enters the Pi; TX leaves it.",
+      "notes": [
+        "3.3 V UART. Separate from the GPIO14/15 UART."
+      ],
+      "pins": [
+        {
+          "pin": "1",
+          "gpio": "RX",
+          "functions": "To adapter TX",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "2",
+          "gpio": "GND",
+          "functions": "Ground",
+          "contact_id": "pins:2"
+        },
+        {
+          "pin": "3",
+          "gpio": "TX",
+          "functions": "To adapter RX",
+          "contact_id": "pins:3"
+        }
+      ]
+    },
+    {
+      "name": "J5 \u00b7 \"BAT\" \u00b7 RTC backup",
+      "orientation": "Component side up; USB-C / HDMI at near edge. BAT+ contact is nearer USB-C; GND contact is nearer HDMI0.",
+      "notes": [
+        "2-pin JST-SH battery input. Charging is disabled by default; BAT+ is not an accessory power output."
+      ],
+      "pins": [
+        {
+          "pin": "USB-C side",
+          "gpio": "BAT+",
+          "functions": "Battery positive",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "HDMI0 side",
+          "gpio": "GND",
+          "functions": "Battery negative",
+          "contact_id": "pins:2"
+        }
+      ]
+    },
+    {
+      "name": "J2 \u00b7 External power button",
+      "orientation": "Component side up; two pads between the RTC socket and PCB edge. Connect a normally-open momentary switch.",
+      "notes": [
+        "Duplicates the onboard button. Pad order does not matter; do not apply external voltage."
+      ],
+      "pins": [
+        {
+          "pin": "pad A",
+          "gpio": "SWITCH",
+          "functions": "Switch contact",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "pad B",
+          "gpio": "SWITCH",
+          "functions": "Switch contact",
+          "contact_id": "pins:2"
+        }
+      ]
+    },
+    {
+      "name": "J14 \u00b7 PoE \u00b7 2 x 2 header",
+      "orientation": "Component side up; beside Ethernet, above CAM/DISP. Location shown at right.",
+      "notes": [
+        "Use a Pi 5-compatible PoE HAT. Cable-side transformer taps are not 5 V / GND. Per-pin tap numbering is not published in the manufacturer sources used here."
+      ],
+      "pins": [
+        {
+          "pin": "4 pins",
+          "gpio": "PoE taps",
+          "functions": "Ethernet cable side",
+          "contact_id": "pins:1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi 5 fan connector",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-5-fan-connector-pinout"
+    },
+    {
+      "title": "Raspberry Pi 3-pin Debug Connector Specification",
+      "url": "https://pip.raspberrypi.com/documents/RP-008189-DS"
+    },
+    {
+      "title": "Raspberry Pi 5 RTC connector polarity photo",
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/j5.png"
+    },
+    {
+      "title": "Raspberry Pi power button",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-button"
+    },
+    {
+      "title": "Raspberry Pi PoE connector",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-over-ethernet-poe-connector"
+    }
+  ],
+  "kind": "panels",
+  "board_id": "pi5",
+  "order": 0,
+  "illustration": {
+    "asset_id": "photo-pi5-poe",
+    "box": [
+      481,
+      82,
+      217,
+      139
+    ],
+    "caption_x": 590,
+    "caption_y": 70,
+    "caption": "PoE header location | Raspberry Pi"
+  }
+}

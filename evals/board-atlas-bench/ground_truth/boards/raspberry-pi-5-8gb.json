@@ -1,0 +1,109 @@
+{
+  "id": "raspberry-pi-5-8gb",
+  "title": "Raspberry Pi 5 8GB",
+  "subtitle": "8 GB LPDDR4X variant \u00b7 Pinout pending",
+  "order": 1135,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 5 (802.11ac) \u00b7 2.4/5 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "usb": "Host SS + OTG HS",
+    "adc": "None",
+    "battery": "RTC only",
+    "display": "None",
+    "cpu": "4x Cortex-A76",
+    "ram": "8 GB",
+    "flash": "Boot EEPROM",
+    "extras": "Gigabit Ethernet with separate PoE+ HAT; camera/display transceivers; PCIe 2.0 x1; 40-pin GPIO; external RTC battery; 5V/5A USB-C PD",
+    "sources": [
+      {
+        "title": "Raspberry Pi 5 product brief",
+        "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf",
+        "asset_id": "source-raspberry-pi-5-product-brief"
+      },
+      {
+        "title": "Raspberry Pi 5 documentation",
+        "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "Wi-Fi 5 \u00b7 2.4/5 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "usb": "Host SS + OTG HS",
+      "adc": "None",
+      "battery": "RTC only",
+      "display": "None",
+      "cpu": "4x Cortex-A76",
+      "ram": "8 GB",
+      "flash": "Boot EEPROM"
+    },
+    "record_notes": [
+      "Lab ledger identifies Raspberry Pi 5 8GB, ASIN B0CK2FCG1K; the existing atlas pi5 record describes the 4GB variant and is not reused as this identity.",
+      "Catalog-only: the complete 40-pin GPIO map, exact PCB revision and fitted options have not been transcribed.",
+      "The GPIO header does not provide an ADC; external analog inputs require additional hardware."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed Raspberry Pi 5 8GB purchase identity; PCB revision not recorded",
+    "capability_status": "valid with pinout and revision qualifications",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "The 40-pin header exposes no ADC; external analog hardware is required."
+      ],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "raspberry-pi-5-8gb",
+    "title": "Raspberry Pi 5 8GB",
+    "bench_item_ids": [
+      "bench_item_raspberry_pi_5_8gb"
+    ],
+    "sku": "SKU-032",
+    "category": "electronics.sbc",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.raspberrypi.com/products/raspberry-pi-5/"
+  },
+  "family": "linux-sbc",
+  "photo": {
+    "asset_id": "photo-pi5",
+    "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/5.jpg",
+    "source_page": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+    "credit": "Raspberry Pi Ltd",
+    "source_kind": "manufacturer",
+    "caption": "Oblique component side; GPIO header at right, pin-1 end upper right. USB-A/Ethernet at lower end.",
+    "rotate": 90,
+    "image_size": [
+      1920,
+      1280
+    ],
+    "identity_disclosure": "Pi 5 image; owned revision and options unconfirmed.",
+    "viewport": [
+      238,
+      62,
+      1682,
+      1173
+    ]
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-raspberry-pi-5-product-brief"
+      }
+    ]
+  }
+}

@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "diagram-pizero2w-pads": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero2-pad-diagram.png",
+      "sha256": "46859f2d2d9bc25b3036990332e77c97ca9dcd038fc637206565eaf5395d2a68",
+      "bytes": 77040,
+      "media_type": "image/png",
+      "filename": "zero2-pad-diagram.png",
+      "kind": "manufacturer pin diagram",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "diagram-rock5bp-overview": {
+      "url": "https://docs.radxa.com/img/rock5b/rock5b-plus-overview.webp",
+      "sha256": "b524e20115b66748d27094437463ad84567ef9daad55fd20ac2d421618ca737a",
+      "bytes": 402631,
+      "media_type": "image/jpeg",
+      "filename": "rock5b-plus-overview.jpg",
+      "kind": "manufacturer annotated board diagram",
+      "credit": "Radxa"
+    },
+    "photo-aitrip-d1-mini-v4": {
+      "url": "https://m.media-amazon.com/images/I/71imDy7bwxL._AC_SL1500_.jpg",
+      "sha256": "31aae3dd3c2ebf7dc9e37fd06654531a2c7487c6f5b203ff095ac640b31ec05c",
+      "bytes": 160201,
+      "media_type": "image/jpeg",
+      "filename": "d1-photo.jpg",
+      "kind": "photo",
+      "credit": "AITRIP"
+    },
+    "photo-aitrip-esp32-2432s028r": {
+      "url": "https://m.media-amazon.com/images/I/71ImcqzYaFL._AC_SL1500_.jpg",
+      "sha256": "bd75419a6efda7c84273d5a8d6f2dc7b313c56a441a5760d9e83a704f7b063b3",
+      "bytes": 117299,
+      "media_type": "image/jpeg",
+      "filename": "cyd-photo.jpg",
+      "kind": "photo",
+      "credit": "AITRIP"
+    },
+    "photo-attiny2313a-pu": {
+      "url": "https://cdn-learn.adafruit.com/assets/assets/000/006/813/medium800/tools_attiny2313dip.jpg?1396842803",
+      "sha256": "5f30b17231d1b2bad30f40e3f00adb6eb5e3ebeff0de97d01cb7948f1bd10519",
+      "bytes": 21042,
+      "media_type": "image/jpeg",
+      "filename": "tools_attiny2313dip.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-cmod-a7-35t": {
+      "url": "https://cdn11.bigcommerce.com/s-7gavg/images/stencil/500x659/products/516/4033/Cmod_A7-obl-600__50330.1670977720.png?c=2",
+      "sha256": "09e4beb6badeb27095b603e5b87dd665d7bb2bda71d91ea8129537b27dabf798",
+      "bytes": 44654,
+      "media_type": "image/png",
+      "filename": "cmod-photo.png",
+      "kind": "photo",
+      "credit": "Digilent"
+    },
+    "photo-dfr1237-kit": {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1237/Kit-3_0x0.jpg.webp",
+      "sha256": "fbd1d92c3e0d87c0c4074a27103c9a9bffccaecb330d12accc0b3b2b08338aba",
+      "bytes": 68258,
+      "media_type": "image/jpeg",
+      "filename": "Kit-3.jpg.jpg",
+      "kind": "board photograph",
+      "credit": "DFRobot"
+    },
+    "photo-esp32-s3-box-3b": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5883-02.jpg",
+      "sha256": "1a78da3716cf62450efa81fd594b220448d7966ca11cdb450e7b7798367a6cb4",
+      "bytes": 24499,
+      "media_type": "image/jpeg",
+      "filename": "box-isolated.jpg",
+      "kind": "photo",
+      "credit": "Adafruit Industries"
+    },
+    "photo-esp32c6-devkitc-1-n8": {
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-isometric_v1.2.png",
+      "sha256": "8c1a2f1831ffcddbe5f5be22ebedf6270035bf886bf5d6ed590ee482cc9469be",
+      "bytes": 28657,
+      "media_type": "image/jpeg",
+      "filename": "esp32-c6-devkitc-1-isometric_v1.2.jpg",
+      "kind": "board photograph",
+      "credit": "Espressif Systems"
+    },
+    "photo-esp8684-mini": {
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/6146/ESP8684-MINI-1-H4.jpg",
+      "sha256": "99264e901fce85674f77423a602c2a09faa240749ce146846d4f041940151014",
+      "bytes": 23229,
+      "media_type": "image/jpeg",
+      "filename": "ESP8684-MINI-1-H4.jpg",
+      "kind": "board photograph",
+      "credit": "DigiKey / Espressif Systems"
+    },
+    "photo-feather-esp32c6": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5933-11.jpg",
+      "sha256": "04db58e98c4e1ebc589cada901a4df4980b1d9dcfd7ce100c21a4527bca1674d",
+      "bytes": 132785,
+      "media_type": "image/jpeg",
+      "filename": "5933-11.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-feather-esp32s3": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5323-07.jpg",
+      "sha256": "9ee0c0e33557b5ceced11085ef9f3697cf5638e9230c57f95cbad824627e6179",
+      "bytes": 163284,
+      "media_type": "image/jpeg",
+      "filename": "5323-07.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-hiletgo-nodemcu-esp12e": {
+      "url": "https://gcdn.meidianbang.cn/comdata/51404/product/20180606144500359D1F0A64262E1C_b.jpg",
+      "sha256": "8432af5f898d2d4b38f7a8266f810c321a8a5f573e924f3af2c1078d328e5d04",
+      "bytes": 73842,
+      "media_type": "image/jpeg",
+      "filename": "hiletgo-photo.jpg",
+      "kind": "photo",
+      "credit": "HiLetgo"
+    },
+    "photo-huzzah32-3591": {
+      "url": "https://cdn-shop.adafruit.com/970x728/3591-09.jpg",
+      "sha256": "8abe5fba9834981b3dc0a5d2cbd2d101c5975f8dd65894d242d3ba836750b18d",
+      "bytes": 149489,
+      "media_type": "image/jpeg",
+      "filename": "huzzah-photo.jpg",
+      "kind": "photo",
+      "credit": "Adafruit Industries"
+    },
+    "photo-kb2040": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5302-18.jpg",
+      "sha256": "f8968d76e066ee139d3aa99fe5c18cfa8fcff6af79a71df8b64832d7d6bc9fe1",
+      "bytes": 201797,
+      "media_type": "image/jpeg",
+      "filename": "5302-18.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-m5stack-core2": {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/core/core2/core2_03.webp",
+      "sha256": "aba13cd2aab8eac6c7a69a13f8f441956b587c1fa9c0a5da842ee7c302067af7",
+      "bytes": 60070,
+      "media_type": "image/webp",
+      "filename": "core2_03.webp",
+      "kind": "board photograph",
+      "credit": "M5Stack"
+    },
+    "photo-m5stack-stamp-p4": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1218/S013_main-pictures_02.webp",
+      "sha256": "b99643a77a05a53bf6db387e3af1aa52f5d14dc972d40e805e6e0888e260fe10",
+      "bytes": 69158,
+      "media_type": "image/jpeg",
+      "filename": "S013_main-pictures_02.jpg",
+      "kind": "board photograph",
+      "credit": "M5Stack"
+    },
+    "photo-m5stack-unit-poe-p4": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/U213_unit_poe-p4_main_pictures_02.webp",
+      "sha256": "3a763806b9ccb6209978240b5450c38c1d990173a0b57b610341b19087bde83b",
+      "bytes": 84042,
+      "media_type": "image/webp",
+      "filename": "U213_unit_poe-p4_main_pictures_02.webp",
+      "kind": "board photograph",
+      "credit": "M5Stack"
+    },
+    "photo-m5stack_dial_v11": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1126/K130_v11_02.webp",
+      "sha256": "f7ee1dab3d640b828a867aa4296c28026bc9d83aca71a240f1f758c11824ea85",
+      "bytes": 42572,
+      "media_type": "image/webp",
+      "filename": "K130_v11_02.webp",
+      "kind": "board photograph",
+      "credit": "M5Stack"
+    },
+    "photo-makerdiary_nrf52840_mdk_usb_dongle": {
+      "url": "https://raw.githubusercontent.com/makerdiary/nrf52840-mdk-usb-dongle/master/docs/assets/images/dongle_pcba_case.jpg",
+      "sha256": "e0bcdf8c4546e6cafd390ccc0be966ae8fc605050a9d12e2bffb8b77d1cf6b74",
+      "bytes": 46448,
+      "media_type": "image/jpeg",
+      "filename": "dongle_pcba_case.jpg",
+      "kind": "board photograph",
+      "credit": "Makerdiary"
+    },
+    "photo-makerfocus-esp32-lora-v3": {
+      "url": "https://m.media-amazon.com/images/I/71n1varQoYL._AC_SL1500_.jpg",
+      "sha256": "9feae642f22382aa80afcbfa49be8153b6e8049e0a0a62237cd1128b6dd13602",
+      "bytes": 173702,
+      "media_type": "image/jpeg",
+      "filename": "makerfocus-kit.jpg",
+      "kind": "photo",
+      "credit": "MakerFocus"
+    },
+    "photo-nano-rp2040-connect": {
+      "url": "https://store.arduino.cc/cdn/shop/files/ABX00053_03.front_933x700.jpg?v=1727100083",
+      "sha256": "d2708a8fe0ce22a9591d1a5a05f120ce23079c921ad59930214da40ae788e6f5",
+      "bytes": 73517,
+      "media_type": "image/jpeg",
+      "filename": "ABX00053_03.front_933x700.jpg",
+      "kind": "board photograph",
+      "credit": "Arduino"
+    },
+    "photo-nanos3": {
+      "url": "https://www.crowdsupply.com/img/fe31/e9f23b83-a651-40f3-be18-a39b389bfe31_md-fixed-xl.jpg",
+      "sha256": "d490b246ab371a9cf7dbd8d4ac1590cf88b7f4912c3e6eadbf25297cd802a5ef",
+      "bytes": 49485,
+      "media_type": "image/jpeg",
+      "filename": "e9f23b83-a651-40f3-be18-a39b389bfe31_md-fixed-xl.jpg",
+      "kind": "board photograph",
+      "credit": "Unexpected Maker / Crowd Supply"
+    },
+    "photo-omgs3": {
+      "url": "https://lectronz-images.b-cdn.net/lectronz/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTU5NTUsInB1ciI6ImJsb2JfaWQifX0=--f3bc7643b06bbad5f040278e6c1570214c3283f7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOls5NjAsNjQwXSwic2F2ZXIiOnsic3RyaXAiOnRydWV9fSwicHVyIjoidmFyaWF0aW9uIn19--970c165836a83091725a1a0fd4f37ce9408da1bf/thumbx_omgs3.jpg",
+      "sha256": "2eef9e549aefed515eefe322ac5aa61eef272e987f8bec090448b2cd94069bc7",
+      "bytes": 28246,
+      "media_type": "image/jpeg",
+      "filename": "thumbx_omgs3.jpg",
+      "kind": "board photograph",
+      "credit": "Unexpected Maker / Lectronz"
+    },
+    "photo-pi4b": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/4-model-b.jpg",
+      "sha256": "4e96efed64f2734bf0c89174dd07482cad77872efad8f937b5db21073cd1b35c",
+      "bytes": 108649,
+      "media_type": "image/jpeg",
+      "filename": "4-model-b.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pi5": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/5.jpg",
+      "sha256": "a42698ade54488af7d6a22da0ba4d8cb768b2c8ba4c3aa0105d0747ee65c917e",
+      "bytes": 135551,
+      "media_type": "image/jpeg",
+      "filename": "5.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pi5-poe": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/poe.jpg",
+      "sha256": "bb0f4d4c4adf2b6734511bf4db641a4a54d73aeee0cf5e241f9fe8f3d49e0f6f",
+      "bytes": 78003,
+      "media_type": "image/jpeg",
+      "filename": "poe.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pico-2-h": {
+      "url": "https://cdn-shop.adafruit.com/970x728/6328-00.jpg",
+      "sha256": "15e650f539169ce8a341e9e7f77e40ae9e599860dcea5b454002fb6ef52d593b",
+      "bytes": 77176,
+      "media_type": "image/jpeg",
+      "filename": "6328-00.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-pizero2w": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero-2-w.jpg",
+      "sha256": "a26df6fb75067347a2868de6efd070fb5775b625cb903488892565cdaf0ae3ff",
+      "bytes": 85892,
+      "media_type": "image/jpeg",
+      "filename": "zero-2-w.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pizerow": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero-w.jpg",
+      "sha256": "791d367d54b6a21a742aad57a65435cb4cffe8f2a42ead3bffa3a3117c4f18d2",
+      "bytes": 83700,
+      "media_type": "image/jpeg",
+      "filename": "zero-w.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pros3-ufl": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5749-05.jpg",
+      "sha256": "f8be491cce2b61a5cef94cf17d21a7e7b6ab9bd0b377f1e4554f3923ad2f295f",
+      "bytes": 161424,
+      "media_type": "image/jpeg",
+      "filename": "photo-pros3-ufl.jpg",
+      "kind": "photo"
+    },
+    "photo-radxa-rock5t": {
+      "url": "https://radxa.com/rock5/rock_5t/banner_rock5t.webp",
+      "sha256": "bd2b94e38cf982a6b98221f0e7608e92d6142fbfb5aa89185092f7fe56c2bf32",
+      "bytes": 74802,
+      "media_type": "image/jpeg",
+      "filename": "banner_rock5t.jpg",
+      "kind": "board photograph",
+      "credit": "Radxa"
+    },
+    "photo-raytac_mdbt50q_cx": {
+      "url": "https://raytac.com/tw/upload/catalog_b/494caad4ce8bc556da7281928b60b202.jpg",
+      "sha256": "1fd510b1883ca633e7d58493adbf76693bc074b2079ca5d22b1fca3887b4fc76",
+      "bytes": 173653,
+      "media_type": "image/jpeg",
+      "filename": "494caad4ce8bc556da7281928b60b202.jpg",
+      "kind": "board photograph",
+      "credit": "Raytac Corporation"
+    },
+    "photo-rock5bp": {
+      "url": "https://radxa.com/rock5/rock_5b%2B/banner_rock5bp.webp",
+      "sha256": "76a5d963e149838653cad079bb09b705fcb6a30dbcd5080b7cc18de676ada01d",
+      "bytes": 63103,
+      "media_type": "image/jpeg",
+      "filename": "banner_rock5bp.jpg",
+      "kind": "board photograph",
+      "credit": "Radxa product photograph"
+    },
+    "photo-seeed-xiao-rp2350": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/img/2-102010550%20XIAO%20RP2350-45font.jpg",
+      "sha256": "fb030423341ec3c3539f42eea36710b9e9719e115cf139f678d1418ad28c2a97",
+      "bytes": 50779,
+      "media_type": "image/jpeg",
+      "filename": "2-102010550 XIAO RP2350-45font.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "photo-tinyc6-ufl": {
+      "url": "https://lectronz-images.b-cdn.net/lectronz/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEwMTUsInB1ciI6ImJsb2JfaWQifX0=--593c18d143cdc54df6543cf1eec6e0807ac0de6a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOls5NjAsNjQwXSwic2F2ZXIiOnsic3RyaXAiOnRydWV9fSwicHVyIjoidmFyaWF0aW9uIn19--970c165836a83091725a1a0fd4f37ce9408da1bf/2024-01-14T07-3A43-3A51.159Z-thumbx_tinyc6_ufl.jpg",
+      "sha256": "b4a03b0a11e902ee67f535120425d0181b907e1b8aad03c106e891a0636aa350",
+      "bytes": 32871,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinyc6-ufl.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5398-05.jpg",
+      "sha256": "22a065cd9ab919cbf109683655d6c13c515e66a6c29efc56b58c95ff48ef3a96",
+      "bytes": 171935,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-rear": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5398-04.jpg",
+      "sha256": "143d33d2f83653db07349dff1e54c121c2ed7a4d807c7ecfad23fb1ea71b003a",
+      "bytes": 128347,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-rear.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-ufl": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5747-04.jpg",
+      "sha256": "9865a79458d64fc282cbd51e5ee05cf1ee44bbdf621c70a83238b0a444b0365f",
+      "bytes": 193504,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-ufl.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-ufl-rear": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5747-02.jpg",
+      "sha256": "3e7b43f5ca3c60cd8b348444ce0ff11adc3193af6ca3c7da21f0f71fc1cd6fe5",
+      "bytes": 159097,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-ufl-rear.jpg",
+      "kind": "photo"
+    },
+    "photo-waveshare_rp2040_lcd_1_28": {
+      "url": "https://www.waveshare.com/media/catalog/product/r/p/rp2040-lcd-1.28-1_1.jpg",
+      "sha256": "a78b490088b5e288f5ac20722ce394d4dd2da463dab48622aa0d1c80a664b58d",
+      "bytes": 70482,
+      "media_type": "image/jpeg",
+      "filename": "rp2040-lcd-1.28-1_1.jpg",
+      "kind": "board photograph",
+      "credit": "Waveshare"
+    },
+    "photo-xiao-esp32c3": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/board-pic.png",
+      "sha256": "22214fb2533871d21ba0b7f8ecfe011c17ae17822082d7840da8fb58fe5dbdb1",
+      "bytes": 40433,
+      "media_type": "image/jpeg",
+      "filename": "board-pic.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "photo-xiao-esp32c6": {
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/xiaoc6.jpg",
+      "sha256": "e3c39660ef3b6135807faa836fad6531a89b55f3c391313ddd4a5aa993343ede",
+      "bytes": 65846,
+      "media_type": "image/jpeg",
+      "filename": "xiaoc6.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "photo-xiao-rp2040": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2040/img/xiao-rp2040-pre.jpg",
+      "sha256": "8fdc3ca5a44cd57995dceb0f600f6934ed0f0639c2fe827d7c9228d53d8d33ae",
+      "bytes": 69043,
+      "media_type": "image/jpeg",
+      "filename": "xiao-rp2040-pre.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "source-attiny2313a-datasheet": {
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf",
+      "sha256": "4bf079a9b9831fdcf3f44536597225315770673d990b5be06db4bcfb8a27401a",
+      "bytes": 2134,
+      "media_type": "application/pdf",
+      "filename": "doc8246.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Microchip"
+    },
+    "source-bcm2711-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+      "sha256": "39eefa135297ee2cc96b82fb3a241a26fec7bd3112f8f668a8c99f8aefe8f796",
+      "bytes": 2412,
+      "media_type": "application/pdf",
+      "filename": "bcm2711-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-bcm2835-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+      "sha256": "2261a08d54d2be7ec30831dc91ff8c639565fd9144fc62d4bc0ea04444047618",
+      "bytes": 2708,
+      "media_type": "application/pdf",
+      "filename": "bcm2835-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-cmod-a7-master-xdc": {
+      "url": "https://raw.githubusercontent.com/Digilent/digilent-xdc/master/Cmod-A7-Master.xdc",
+      "sha256": "56568df3868ef359e938ef8defab33e1814fe4153435e99e13da9260d9db4eaf",
+      "bytes": 12909,
+      "media_type": "text/plain",
+      "filename": "cmod-xdc.txt",
+      "kind": "source",
+      "credit": "Digilent"
+    },
+    "source-dfr1237-datasheet-archive": {
+      "url": "https://dfimg.dfrobot.com/wiki/19348/DFR1237_firebeetle-2-esp32-p4-kit_datasheet_V1.0.zip",
+      "sha256": "2ac0c84a2e8bf14533b2d56d591ec4a0c93cb4999052d7be7605f361ed74aeda",
+      "bytes": 274,
+      "media_type": "application/zip",
+      "filename": "DFR1237_firebeetle-2-esp32-p4-kit_datasheet_V1.0.zip",
+      "kind": "manufacturer datasheet archive",
+      "credit": "DFRobot"
+    },
+    "source-dfr1237-schematics-archive": {
+      "url": "https://dfimg.dfrobot.com/wiki/19348/DFR1237_firebeetle-2-esp32-p4-kit_schematics_V1.0.zip",
+      "sha256": "79414d4245426d611b4b321c2f9127a4b0f685adb9f67e77fcb96ddb710d8248",
+      "bytes": 275,
+      "media_type": "application/zip",
+      "filename": "DFR1237_firebeetle-2-esp32-p4-kit_schematics_V1.0.zip",
+      "kind": "manufacturer schematic archive",
+      "credit": "DFRobot"
+    },
+    "source-esp32-c6-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+      "sha256": "fcb650e518f18986bb08fb1fa28037092d47255692f08fc801ad0ef77deb9c5e",
+      "bytes": 2460,
+      "media_type": "application/pdf",
+      "filename": "esp32-c6_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32-p4-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf",
+      "sha256": "de49a5ba504e41cebb406c6378d02c05d84f2aafe2e4b7a1d74ec02c19933038",
+      "bytes": 2900,
+      "media_type": "application/pdf",
+      "filename": "esp32-p4_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32-s3-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "sha256": "960c016d6152814ab2f2032aae3319d4040aed99e250cc7efed4be7eb7aa8f46",
+      "bytes": 3385,
+      "media_type": "application/pdf",
+      "filename": "esp32-s3_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf",
+      "sha256": "7dcbffafec4db95bf8c7c6047f7dd39b3aae82f9be3bdad9dad5af337772a5d5",
+      "bytes": 2330,
+      "media_type": "application/pdf",
+      "filename": "esp32_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32c6-devkitc-pinout": {
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-pin-layout.png",
+      "sha256": "5b6a8e82835b95158eabf946d3b2ab7fe3d2bbc77acec43c03e62b8c38d34841",
+      "bytes": 136947,
+      "media_type": "image/jpeg",
+      "filename": "esp32-c6-devkitc-1-pin-layout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source-esp8266ex-datasheet": {
+      "filename": "esp8266ex-datasheet.pdf",
+      "url": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf",
+      "sha256": "d5622389a253ee01e31b3c0f05d2598465012d091493798c1a9b65a6bdc80ea5",
+      "bytes": 2712,
+      "media_type": "application/pdf",
+      "kind": "source"
+    },
+    "source-esp8684-mini-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp8684-mini-1_mini-1u_datasheet_en.pdf",
+      "sha256": "c05d1e17a6e6899078af4a0d5a878ee9ae87ed6c764349c46c5faca51030acfc",
+      "bytes": 2435,
+      "media_type": "application/pdf",
+      "filename": "esp8684-mini-1_mini-1u_datasheet_en.pdf",
+      "kind": "manufacturer reference"
+    },
+    "source-feather-esp32c6-circuitpython-pins": {
+      "url": "https://raw.githubusercontent.com/adafruit/circuitpython/main/ports/espressif/boards/adafruit_feather_esp32c6_4mbflash_nopsram/pins.c",
+      "sha256": "dd5f6a0d47a5ba4bf8917114ce7564dee137fd8a8d61f65c0ea235ed10e43bd3",
+      "bytes": 3504,
+      "media_type": "text/plain",
+      "filename": "pins.c",
+      "kind": "manufacturer firmware pin definitions",
+      "credit": "adafruit"
+    },
+    "source-feather-esp32c6-pdf": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/main/Adafruit%20Feather%20ESP32-C6%20PrettyPins%202.pdf",
+      "sha256": "a68e345423d3490039d2c8668cee2d42c131da828efb80bf0bd38430a2903e56",
+      "bytes": 2418,
+      "media_type": "application/pdf",
+      "filename": "Adafruit Feather ESP32-C6 PrettyPins 2.pdf",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-feather-esp32c6-sch": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/main/Adafruit%20Feather%20ESP32-C6.sch",
+      "sha256": "32f7f2eaf0b08697959cf98a157d24b4201a5a676e7084237cd8243af4249d1f",
+      "bytes": 580205,
+      "media_type": "application/xml",
+      "filename": "Adafruit Feather ESP32-C6.sch",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-feather-esp32s3-pdf": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/main/Adafruit%20Feather%20ESP32-S3%20Pinout.pdf",
+      "sha256": "f9fa9682860591e1f35091f16beb3a2e6ec0284fdf3567a10800495b0391e6d5",
+      "bytes": 2421,
+      "media_type": "application/pdf",
+      "filename": "Adafruit Feather ESP32-S3 Pinout.pdf",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-feather-esp32s3-sch": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/main/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.sch",
+      "sha256": "b71cdf533f043c30c1b8ab87d476214c6a857b4f92245debe98694e88a69d398",
+      "bytes": 346572,
+      "media_type": "application/xml",
+      "filename": "Adafruit ESP32-S3 8MB No PSRAM.sch",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-huzzah32-pinout-pdf": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-HUZZAH32-ESP32-Feather-PCB/master/Adafruit%20HUZZAH32%20ESP32%20Feather%20Pinout.pdf",
+      "sha256": "8b749f1c1b6ce719a34b4082d8e5fe93da5743e59debb72bb02710bcc3268033",
+      "bytes": 2504,
+      "media_type": "application/pdf",
+      "filename": "huzzah-pinout.pdf",
+      "kind": "source",
+      "credit": "Adafruit Industries"
+    },
+    "source-kb2040-pdf": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-KB2040-PCB/main/Adafruit%20KB2040%20Pinout.pdf",
+      "sha256": "fb825f34358c8e152915f33b7bfccf326cfc3f663a3767ccfb7c201c422823dc",
+      "bytes": 2381,
+      "media_type": "application/pdf",
+      "filename": "Adafruit KB2040 Pinout.pdf",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-m5stack-core2-schematic-core": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/644/CORE2_V1.0_SCH.pdf",
+      "sha256": "e5ccc5944cc8aefda790394962912152ded71d332dadf744e4c4103ded0a990d",
+      "bytes": 2323,
+      "media_type": "application/pdf",
+      "filename": "CORE2_V1.0_SCH.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "M5Stack"
+    },
+    "source-m5stack-core2-schematic-expansion": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/486/core2_v1.3_SCH_2025_11_14_09_40_33.pdf",
+      "sha256": "77ccf93f63bbae4141eb0e33df716ee0314fb43126334776467d530128ce91ee",
+      "bytes": 2358,
+      "media_type": "application/pdf",
+      "filename": "CORE2_EXT_Board.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "M5Stack"
+    },
+    "source-m5stack-stamp-p4-schematic": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1218/SCH_Stamp-P4_2026_03_16_17_23_06.pdf",
+      "sha256": "b7f773859cfcc472bb6fadd625b9180dcf4c7a154f223f1f705a8a75e5c01dff",
+      "bytes": 2280,
+      "media_type": "application/pdf",
+      "filename": "SCH_Stamp-P4_2026_03_16_17_23_06.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "M5Stack"
+    },
+    "source-m5stack-unit-poe-p4-schematic": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/SCH_StickPoE_SCH_Main_V0.2_20250829_2026_02_02_17_17_04.pdf",
+      "sha256": "7d76eee4ae3eb40f62de950bab0c043a8977561d6776d1b4210fb95c2788b596",
+      "bytes": 2323,
+      "media_type": "application/pdf",
+      "filename": "SCH_StickPoE_SCH_Main_V0.2_20250829_2026_02_02_17_17_04.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "M5Stack"
+    },
+    "source-nano-rp2040-datasheet": {
+      "url": "https://docs.arduino.cc/resources/datasheets/ABX00053-datasheet.pdf",
+      "sha256": "c0c8827d2c1a4ef1238e7f8e098858a4cbff81dbefd8e767ed214d86a35705b1",
+      "bytes": 2516,
+      "media_type": "application/pdf",
+      "filename": "ABX00053-datasheet.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Arduino"
+    },
+    "source-nano-rp2040-pinout": {
+      "url": "https://docs.arduino.cc/resources/pinouts/ABX00053-full-pinout.pdf",
+      "sha256": "73ba6564287e68029759e6e2e4cf491acc8a7f77ff2ce60b50e02acfcbce2004",
+      "bytes": 2518,
+      "media_type": "application/pdf",
+      "filename": "ABX00053-full-pinout.pdf",
+      "kind": "manufacturer reference"
+    },
+    "source-nano-rp2040-schematic": {
+      "url": "https://docs.arduino.cc/resources/schematics/ABX00053-schematics.pdf",
+      "sha256": "bda4313900bce930984fbc92a7a434198c5194ea8d79b3b8e442404c9ccdca40",
+      "bytes": 2517,
+      "media_type": "application/pdf",
+      "filename": "ABX00053-schematics.pdf",
+      "kind": "manufacturer reference"
+    },
+    "source-nanos3-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/NanoS3_Pin_Reference.png",
+      "sha256": "13c6c91bbb7c8e92f30b06effe74403b8317a6a126236ce0012b813257fb55e1",
+      "bytes": 396208,
+      "media_type": "image/jpeg",
+      "filename": "NanoS3_Pin_Reference.jpg",
+      "kind": "manufacturer pin diagram",
+      "credit": "UnexpectedMaker"
+    },
+    "source-nanos3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-nanos3.pdf",
+      "sha256": "e0e5cd0cb4b7ad105a5b5ba818e06289d11fb38c9066f9d8e8629f50709a6261",
+      "bytes": 2538,
+      "media_type": "application/pdf",
+      "filename": "schematic-nanos3.pdf",
+      "kind": "manufacturer design source",
+      "credit": "UnexpectedMaker"
+    },
+    "source-nanos3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/NanoS3.kicad_sym",
+      "sha256": "ac6d8a82c340f568b6598bf6eaacecb72f1bbadb8a1457dfc71c79cd7bc09219",
+      "bytes": 7546,
+      "media_type": "text/plain",
+      "filename": "NanoS3.kicad_sym",
+      "kind": "manufacturer design source",
+      "credit": "UnexpectedMaker"
+    },
+    "source-omgs3-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/OMGS3_Pin_Reference.png",
+      "sha256": "fa6a83659ff67e69692605456ad7ccb9326cb4f307e3c1d58469b8b97e823499",
+      "bytes": 348802,
+      "media_type": "image/jpeg",
+      "filename": "OMGS3_Pin_Reference.jpg",
+      "kind": "manufacturer pin diagram",
+      "credit": "UnexpectedMaker"
+    },
+    "source-omgs3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-omgs3.pdf",
+      "sha256": "b6b79ade313a586d6243839bc1d9272fd3db0744a05661fe17f4e458948c401e",
+      "bytes": 2521,
+      "media_type": "application/pdf",
+      "filename": "schematic-omgs3.pdf",
+      "kind": "manufacturer design source",
+      "credit": "UnexpectedMaker"
+    },
+    "source-omgs3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/OMGS3.kicad_sym",
+      "sha256": "2476809ad8c026f93cad7361a010b6711fe98008486626dc3a5b5e9495a2e199",
+      "bytes": 7043,
+      "media_type": "text/plain",
+      "filename": "OMGS3.kicad_sym",
+      "kind": "manufacturer design source",
+      "credit": "UnexpectedMaker"
+    },
+    "source-pi-gpio-on-raspberry-pi": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+      "sha256": "6867ef1baafbb3be2c96b82266ba04c4344e09aad3c6276d588adeec24560b04",
+      "bytes": 6940,
+      "media_type": "text/plain",
+      "filename": "gpio-on-raspberry-pi.adoc",
+      "kind": "manufacturer documentation source",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-pi4-schematic": {
+      "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf",
+      "sha256": "83407ff12a00d878944801746338ed8482244629642e761a168b313ead94c78a",
+      "bytes": 2436,
+      "media_type": "application/pdf",
+      "filename": "raspberry-pi-4-reduced-schematics.pdf",
+      "kind": "manufacturer reference",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-pico2-datasheet": {
+      "filename": "pico2-datasheet.pdf",
+      "url": "https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf",
+      "sha256": "be19bacf297a9ae98fc944b6618504a198f68a5201284c0eaafe1ecf8db79041",
+      "bytes": 2379,
+      "media_type": "application/pdf",
+      "kind": "source"
+    },
+    "source-pros3-footprint": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/footprints/ProS3_TH.kicad_mod",
+      "sha256": "820f6c9ec38c50b6db0a86d9091ab9f02c07848eade7f0b676b861618d81770e",
+      "bytes": 8995,
+      "media_type": "text/plain",
+      "filename": "ProS3_TH.kicad_mod",
+      "kind": "source"
+    },
+    "source-pros3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-pros3.pdf",
+      "sha256": "4c9021d390b3726f901cc586eb54d46e22adde1907710551c182148f774685a9",
+      "bytes": 146894,
+      "media_type": "application/pdf",
+      "filename": "schematic-pros3.pdf",
+      "kind": "source"
+    },
+    "source-pros3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/ProS3.kicad_sym",
+      "sha256": "a9b7a9f1c35880c9b9929c6496ff93ad0caa659678535d57308972077be698dd",
+      "bytes": 6909,
+      "media_type": "text/plain",
+      "filename": "ProS3.kicad_sym",
+      "kind": "source"
+    },
+    "source-pros3-ufl-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/ProS3_uFL_Pin_Reference.png",
+      "sha256": "de7deb136c436eee13b00ad80c3af5ffadb7470bd4a4be547151c6e2855a9ebc",
+      "bytes": 389624,
+      "media_type": "image/jpeg",
+      "filename": "ProS3_uFL_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-radxa-rock5t-product-brief": {
+      "url": "https://dl.radxa.com/rock5/5t/docs/radxa_rock5t_product_brief.pdf",
+      "sha256": "cbd26bda06b9f03c861865301c321f8edf770b48b28dcf033020174b6c39950a",
+      "bytes": 2416,
+      "media_type": "application/pdf",
+      "filename": "radxa_rock5t_product_brief.pdf",
+      "kind": "manufacturer product brief",
+      "credit": "Radxa"
+    },
+    "source-radxa-rock5t-schematic": {
+      "url": "https://dl.radxa.com/rock5/5t/docs/hw/radxa_rock5t_schematic_v1.2_20250109.pdf",
+      "sha256": "912e40ba5a40d7e8e76284f976a621f4afd71765f3115cde1456d031190ccfbd",
+      "bytes": 2438,
+      "media_type": "application/pdf",
+      "filename": "radxa_rock5t_schematic_v1.2_20250109.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "Radxa"
+    },
+    "source-raspberry-pi-5-product-brief": {
+      "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf",
+      "sha256": "622acb0b671a291611d88fab41a1341a6d982bfc5018da518d370742c45a2324",
+      "bytes": 2272,
+      "media_type": "application/pdf",
+      "filename": "raspberry-pi-5-product-brief.pdf",
+      "kind": "manufacturer product brief",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-rock5bp-schematic": {
+      "url": "https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock5bp_v1.2_schematic.pdf",
+      "sha256": "99cb0558af9e813d374c4f23f4fccd44d4fa3de0a8221c4a6e25c19a608e0c59",
+      "bytes": 2631,
+      "media_type": "application/pdf",
+      "filename": "radxa_rock5bp_v1.2_schematic.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "Radxa"
+    },
+    "source-rp1-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+      "sha256": "c56ae709969cb0581aab2afc837f16b37ffaf7f6616521aa4febcdeab10a9b29",
+      "bytes": 2443,
+      "media_type": "application/pdf",
+      "filename": "rp1-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-rp2040-datasheet": {
+      "filename": "rp2040-datasheet.pdf",
+      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+      "sha256": "4420881a2ca33d189eaa146cb08986f25c88af52740a6338c27468fa6d244a34",
+      "bytes": 4285,
+      "media_type": "application/pdf",
+      "kind": "source"
+    },
+    "source-rp2350-datasheet": {
+      "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+      "sha256": "d22555091b75b5afc9a84838f5e248bd8564274627e99d4aa5d08ee9617b77e5",
+      "bytes": 2251,
+      "media_type": "application/pdf",
+      "filename": "rp2350-datasheet.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-seeed-xiao-rp2350-pinout": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/res/XIAO-RP2350-pinout-sheet.xlsx",
+      "sha256": "d42d567b6ecd373c2e9bc689a99c8872ab2c78a42516e82fdcbf6eb94ba5267e",
+      "bytes": 261,
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "filename": "XIAO-RP2350-pinout-sheet.xlsx",
+      "kind": "manufacturer pinout",
+      "credit": "Seeed Studio"
+    },
+    "source-seeed-xiao-rp2350-product-brief": {
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/102010550.pdf",
+      "sha256": "e2e41e3930358c6297a9180195fdfca9fcb99d702fc300fff59d8a430e264459",
+      "bytes": 2259,
+      "media_type": "application/pdf",
+      "filename": "102010550.pdf",
+      "kind": "manufacturer product brief",
+      "credit": "Seeed Studio"
+    },
+    "source-seeed-xiao-rp2350-schematic": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/res/Seeed-Studio-XIAO-RP2350-v1.0.pdf",
+      "sha256": "650d07146f3b9d201eab1577e03a294b4285b112801f4d98cc55b0d7c5cba90a",
+      "bytes": 2283,
+      "media_type": "application/pdf",
+      "filename": "Seeed-Studio-XIAO-RP2350-v1.0.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "Seeed Studio"
+    },
+    "source-tinyc6-footprint": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32c6/main/TinyC6/KiCAD%207/TinyC6.kicad_mod",
+      "sha256": "b79e5a94d3e7a7d5caf539c680aff0ad145eb83c426f2a5d03ca92913c40e3cd",
+      "bytes": 7557,
+      "media_type": "text/plain",
+      "filename": "TinyC6.kicad_mod",
+      "kind": "source"
+    },
+    "source-tinyc6-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32c6/main/TinyC6/TinyC6_P1_Pinout_Card.jpg",
+      "sha256": "6fe923b4bd0e7373957d6bdadaa6fb4e55b99f0af6096e620e09c0c6c5be5a2e",
+      "bytes": 147635,
+      "media_type": "image/jpeg",
+      "filename": "TinyC6_P1_Pinout_Card.jpg",
+      "kind": "source"
+    },
+    "source-tinyc6-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32c6/main/TinyC6/TinyC6_Schematic_P1.pdf",
+      "sha256": "fadb92857005d444f055c4259c97a2e348b8a6c52312a049bbfff28ef182391f",
+      "bytes": 2451,
+      "media_type": "application/pdf",
+      "filename": "TinyC6_Schematic_P1.pdf",
+      "kind": "source"
+    },
+    "source-tinyc6-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32c6/main/TinyC6/KiCAD%207/TinyC6.kicad_sym",
+      "sha256": "ddc338cc18faf61a87c3302c5ed2037ff399fe56d18839d857d09b59feded491",
+      "bytes": 4865,
+      "media_type": "text/plain",
+      "filename": "TinyC6.kicad_sym",
+      "kind": "source"
+    },
+    "source-tinys3-footprint": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/footprints/TinyS3.kicad_mod",
+      "sha256": "f09135969f3fe2299252389ca0f0e46cf9563496e5e70de2452903bc122e406a",
+      "bytes": 7060,
+      "media_type": "text/plain",
+      "filename": "TinyS3.kicad_mod",
+      "kind": "source"
+    },
+    "source-tinys3-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_Pin_Reference.png",
+      "sha256": "a05cafb4ddc13845809460220bf6c7e1ddea83623bedefaabd5a1613e763ce43",
+      "bytes": 336039,
+      "media_type": "image/jpeg",
+      "filename": "TinyS3_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-tinys3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-tinys3.pdf",
+      "sha256": "b43aed7df3f43b1cd8ab8345a7c181764fe693d2e202c5e2c93068f7ceea9f45",
+      "bytes": 2556,
+      "media_type": "application/pdf",
+      "filename": "schematic-tinys3.pdf",
+      "kind": "source"
+    },
+    "source-tinys3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/TinyS3.kicad_sym",
+      "sha256": "6f94bd8207f285869ab460b8eaa73c5e716a33e7f663e076dcb7b833ae2907ee",
+      "bytes": 4892,
+      "media_type": "text/plain",
+      "filename": "TinyS3.kicad_sym",
+      "kind": "source"
+    },
+    "source-tinys3-ufl-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_uFL_Pin_Reference.png",
+      "sha256": "6f25c466a869f79b6a3cee795578e96ee463d8b9be09a1256a3ec7273a5e433f",
+      "bytes": 338623,
+      "media_type": "image/jpeg",
+      "filename": "TinyS3_uFL_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-xiao-esp32c3-pinout": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/XIAO_ESP32-C3_front_pinout.png",
+      "sha256": "2173b912e77ff767238ec544b9a510ead5b95892bb90cd7c4ebdcd12d3764925",
+      "bytes": 476658,
+      "media_type": "image/jpeg",
+      "filename": "XIAO_ESP32-C3_front_pinout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source-xiao-esp32c6-pinout": {
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/XIAO_ESP32-C6_front_pinout.png",
+      "sha256": "a18e015ffda0ba92722f86182fd0d98c5cae2024f92a585721006d23a27896b5",
+      "bytes": 517177,
+      "media_type": "image/jpeg",
+      "filename": "XIAO_ESP32-C6_front_pinout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source:m5stack_dial_v11:m5dial-schematic.pdf": {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/499/Sch_M5Dial.pdf",
+      "sha256": "60c7b824c3c42b257b0cbac281d908a058eed8ec35daf3ace1afcbee234069cc",
+      "bytes": 2466,
+      "media_type": "application/pdf",
+      "filename": "m5dial-schematic.pdf",
+      "kind": "source"
+    },
+    "source:makerdiary_nrf52840_mdk_usb_dongle:makerdiary-nrf52840-mdk-pinout.png": {
+      "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/assets/images/gpio_pinout.png",
+      "sha256": "2ce078a2bb8b34e91cd4cac15c8eccaee70f6de9517d44011de0f45ecbbdacf7",
+      "bytes": 67143,
+      "media_type": "image/jpeg",
+      "filename": "makerdiary-nrf52840-mdk-pinout.jpg",
+      "kind": "source"
+    },
+    "source:pico-2-h:pico2-pinout.pdf": {
+      "url": "https://datasheets.raspberrypi.com/pico/Pico-2-Pinout.pdf",
+      "sha256": "89c795cca85382745fff26e8e3ec3cd5e552555445237dd3bc168512399302a0",
+      "bytes": 2386,
+      "media_type": "application/pdf",
+      "filename": "pico2-pinout.pdf",
+      "kind": "source"
+    },
+    "source:raytac_mdbt50q_cx:raytac-mdbt50q-cx40-spec.pdf": {
+      "url": "https://www.raytac.com/document/act.php?act=1&index_id=89",
+      "sha256": "49926ba30ce0c985aa8a34db4069c81bbe70a42c9c24b1bbe2e3eb4a39014143",
+      "bytes": 2304,
+      "media_type": "application/pdf",
+      "filename": "raytac-mdbt50q-cx40-spec.pdf",
+      "kind": "source"
+    },
+    "source:waveshare_rp2040_lcd_1_28:waveshare-rp2040-lcd-pinout.png": {
+      "url": "https://www.waveshare.com/w/upload/3/37/RP2040-LCD-1.28_Spec01.png",
+      "sha256": "b99f03b41dd5c3574c4f6dd62499584544d707430837c952b5cd3876b18208e7",
+      "bytes": 62930,
+      "media_type": "image/jpeg",
+      "filename": "waveshare-rp2040-lcd-pinout.jpg",
+      "kind": "source"
+    },
+    "source:waveshare_rp2040_lcd_1_28:waveshare-rp2040-lcd-schematic.pdf": {
+      "url": "https://files.waveshare.com/upload/6/60/RP2040-LCD-1.28-sch.pdf",
+      "sha256": "15539a4f9a8217b99076db0a32340dc53e79104c3eb23a36575946434f855fbb",
+      "bytes": 2360,
+      "media_type": "application/pdf",
+      "filename": "waveshare-rp2040-lcd-schematic.pdf",
+      "kind": "source"
+    },
+    "source:xiao-rp2040:xiao-rp2040-schematic-v1.3.pdf": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2040/res/Seeed-Studio-XIAO-RP2040-v1.3.pdf",
+      "sha256": "0da8a6c0cf1464c82ac3964b6a933b634761621a884ab1f498f61f777b42aeef",
+      "bytes": 39653,
+      "media_type": "application/pdf",
+      "filename": "xiao-rp2040-schematic-v1.3.pdf",
+      "kind": "source"
+    }
+  }
+}

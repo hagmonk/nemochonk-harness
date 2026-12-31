@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "model_id": "nemochonk-nano",
+  "upstream_hf_repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "basalt_pack_repo": "jesdga/Mistral-5-Nano-Basalt",
+  "architecture": {
+    "family": "mistral5",
+    "tokenizer": "tekken_v15",
+    "total_params_b": 95.2,
+    "active_params_b": 6.7,
+    "max_context_tokens": 262144,
+    "max_output_tokens_cap": 32768,
+    "vision_encoder": "pixtral_dynamic",
+    "vision_overview_max_edge_px": 1540,
+    "vision_bbox_coordinate_frame": "native_pixels",
+    "prompt_head_serializes_tools_and_settings": true
+  },
+  "reasoning": {
+    "thinking_cannot_disable": true,
+    "native_levels": ["low", "high", "max"],
+    "engine_default_when_omitted": "high",
+    "effort_map": {
+      "none": "low",
+      "off": "low",
+      "minimal": "low",
+      "low": "low",
+      "medium": "low",
+      "high": "high",
+      "xhigh": "max",
+      "max": "max"
+    },
+    "budget_field": "reasoning_budget_tokens",
+    "reasoning_field": "reasoning_content",
+    "min_thinking_headroom_tokens": 2048
+  },
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "min_p": 0.005,
+    "unsupported_fields": [
+      "chat_template_kwargs",
+      "top_k"
+    ]
+  },
+  "guardrails": {
+    "harmony_patterns": [
+      "to\\s*=\\s*(?:functions|multi_tool_use)\\s*\\.",
+      "###\\s*Target channels",
+      "multi_tool_use\\.parallel"
+    ],
+    "max_harmony_strikes": 2,
+    "max_error_step_ups_per_user_turn": 2,
+    "unrecoverable_tool_error_substrings": [
+      "is not available",
+      "unknown tool",
+      "tool not found",
+      "not in the available tools",
+      "harmony recipient/template syntax",
+      "stopped repeated harmony"
+    ],
+    "warm_kv_preserve_threshold_tokens": 16384
+  },
+  "virtual_targets": {
+    "nemochonk-fast": {
+      "description": "Fast interactive tool loops, code edits, and structured extraction at low reasoning effort.",
+      "reasoning_effort": "low",
+      "min_max_tokens": 8192,
+      "recommended_max_tokens": 16384
+    },
+    "nemochonk-deep": {
+      "description": "Deep multi-constraint planning and debugging at max reasoning effort with an 8K thinking cap.",
+      "reasoning_effort": "max",
+      "reasoning_budget_tokens": 8192,
+      "min_max_tokens": 32768,
+      "recommended_max_tokens": 32768
+    },
+    "nemochonk-deep-uncapped": {
+      "description": "Single-turn deep proofs and architectural analysis at max reasoning effort without a fixed thinking budget cap.",
+      "reasoning_effort": "max",
+      "min_max_tokens": 32768,
+      "recommended_max_tokens": 32768
+    },
+    "nemochonk-architect": {
+      "description": "Bounded synchronous architectural/schema sub-call target (max effort, 4096 thinking cap so sub-calls finish in ~15-30s).",
+      "reasoning_effort": "max",
+      "reasoning_budget_tokens": 4096,
+      "min_max_tokens": 8192,
+      "recommended_max_tokens": 16384
+    },
+    "nemochonk-compact": {
+      "description": "Transcript compaction, rolling summaries, digests, and UI title/tag tasks (low effort, 1024 thinking cap).",
+      "reasoning_effort": "low",
+      "reasoning_budget_tokens": 1024,
+      "min_max_tokens": 4096,
+      "recommended_max_tokens": 8192
+    },
+    "nemochonk-vision": {
+      "description": "Multimodal visual inspection and native pixel-coordinate grounding (high effort, 12K completion floor).",
+      "reasoning_effort": "high",
+      "min_max_tokens": 12288,
+      "recommended_max_tokens": 16384
+    },
+    "nemochonk-paced": {
+      "description": "Stateless wire-paced profile: low effort default, automatic high upgrade on image turns, <=2 recoverable tool-error step-ups to max (4096 cap), and 2-strike Harmony breaker.",
+      "reasoning_effort": "low",
+      "paced_error_step_up": true,
+      "paced_error_reasoning_budget_tokens": 4096,
+      "vision_upgrade_effort": "high",
+      "min_max_tokens": 16384,
+      "recommended_max_tokens": 16384
+    }
+  },
+  "anthropic_tier_map": {
+    "opus": "nemochonk-deep",
+    "sonnet": "nemochonk-paced",
+    "haiku": "nemochonk-compact"
+  }
+}

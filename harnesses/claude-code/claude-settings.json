@@ -1,0 +1,8 @@
+{
+  "apiKeyHelper": "echo local-nemochonk",
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:18080",
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
+    "ANTHROPIC_MODEL": "sonnet"
+  }
+}

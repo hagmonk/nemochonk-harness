@@ -1,0 +1,187 @@
+{
+  "id": "pizero2w-aux",
+  "title": "Raspberry Pi Zero 2 W - Underside pads",
+  "subtitle": "Complete manufacturer test-pad map \u00b7 23 pads \u00b7 65 x 30 mm PCB",
+  "orientation": "Underside; test-pad labels and positions follow the manufacturer drawing. Match the microSD and camera-connector ends.",
+  "sources": [
+    {
+      "title": "Raspberry Pi Zero 2 W - manufacturer pad diagram and coordinate table",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+    }
+  ],
+  "kind": "test_pads",
+  "board_id": "pizero2w",
+  "order": 30,
+  "test_pads": [
+    {
+      "label": "STATUS_LED",
+      "function": "LED cathode;LOW=ON",
+      "x_mm": 5.15,
+      "y_mm": 8.8,
+      "contact_id": "test_pads:1"
+    },
+    {
+      "label": "CORE",
+      "function": "Processor supply",
+      "x_mm": 6.3,
+      "y_mm": 18.98,
+      "contact_id": "test_pads:2"
+    },
+    {
+      "label": "RUN",
+      "function": "Connect GND to reset",
+      "x_mm": 8.37,
+      "y_mm": 22.69,
+      "contact_id": "test_pads:3"
+    },
+    {
+      "label": "5V",
+      "function": "5V input",
+      "x_mm": 8.75,
+      "y_mm": 11.05,
+      "contact_id": "test_pads:4",
+      "voltage_nominal": 5
+    },
+    {
+      "label": "5V",
+      "function": "5V input",
+      "x_mm": 11.21,
+      "y_mm": 6.3,
+      "contact_id": "test_pads:5",
+      "voltage_nominal": 5
+    },
+    {
+      "label": "GND",
+      "function": "Ground",
+      "x_mm": 10.9,
+      "y_mm": 3.69,
+      "contact_id": "test_pads:6"
+    },
+    {
+      "label": "GND",
+      "function": "Ground",
+      "x_mm": 17.29,
+      "y_mm": 2.41,
+      "contact_id": "test_pads:7"
+    },
+    {
+      "label": "USB_DP",
+      "function": "USB data+",
+      "x_mm": 22.55,
+      "y_mm": 1.92,
+      "contact_id": "test_pads:8"
+    },
+    {
+      "label": "USB_DM",
+      "function": "USB data\u2212",
+      "x_mm": 24.68,
+      "y_mm": 1.92,
+      "contact_id": "test_pads:9"
+    },
+    {
+      "label": "OTG",
+      "function": "USB ID",
+      "x_mm": 39.9,
+      "y_mm": 7.42,
+      "contact_id": "test_pads:10"
+    },
+    {
+      "label": "1V8",
+      "function": "Analog supply",
+      "x_mm": 42.03,
+      "y_mm": 8.42,
+      "contact_id": "test_pads:11"
+    },
+    {
+      "label": "TV",
+      "function": "Composite video",
+      "x_mm": 45.58,
+      "y_mm": 3.17,
+      "contact_id": "test_pads:12"
+    },
+    {
+      "label": "GND",
+      "function": "Ground",
+      "x_mm": 49.38,
+      "y_mm": 3.05,
+      "contact_id": "test_pads:13"
+    },
+    {
+      "label": "GND",
+      "function": "Ground",
+      "x_mm": 55.99,
+      "y_mm": 22.87,
+      "contact_id": "test_pads:14"
+    },
+    {
+      "label": "3V3",
+      "function": "I/O supply",
+      "x_mm": 48.55,
+      "y_mm": 22.44,
+      "contact_id": "test_pads:15"
+    },
+    {
+      "label": "SD_CLK",
+      "function": "SD clock",
+      "x_mm": 60.95,
+      "y_mm": 18.45,
+      "contact_id": "test_pads:16"
+    },
+    {
+      "label": "SD_CMD",
+      "function": "SD command",
+      "x_mm": 58.2,
+      "y_mm": 16.42,
+      "contact_id": "test_pads:17"
+    },
+    {
+      "label": "SD_DAT0",
+      "function": "SD data0",
+      "x_mm": 58.13,
+      "y_mm": 20.42,
+      "contact_id": "test_pads:18"
+    },
+    {
+      "label": "SD_DAT1",
+      "function": "SD data1",
+      "x_mm": 60.65,
+      "y_mm": 21.1,
+      "contact_id": "test_pads:19"
+    },
+    {
+      "label": "SD_DAT2",
+      "function": "SD data2",
+      "x_mm": 57.78,
+      "y_mm": 13.57,
+      "contact_id": "test_pads:20"
+    },
+    {
+      "label": "SD_DAT3",
+      "function": "SD data3",
+      "x_mm": 60.8,
+      "y_mm": 15.22,
+      "contact_id": "test_pads:21"
+    },
+    {
+      "label": "BT_ON",
+      "function": "Bluetooth power status",
+      "x_mm": 25.13,
+      "y_mm": 19.55,
+      "contact_id": "test_pads:22"
+    },
+    {
+      "label": "WL_ON",
+      "function": "Wi-Fi power status",
+      "x_mm": 27.7,
+      "y_mm": 19.2,
+      "contact_id": "test_pads:23"
+    }
+  ],
+  "illustration": {
+    "asset_id": "diagram-pizero2w-pads"
+  },
+  "view_note": "Underside; GPIO along the top; square pin-1 pad at upper right. Coordinates in millimetres from the lower-left PCB corner.",
+  "notes": [
+    "These pads include supply, SD and radio-control signals. They are not a bank of spare GPIO."
+  ]
+}

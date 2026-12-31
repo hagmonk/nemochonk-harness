@@ -1,0 +1,422 @@
+{
+  "id": "pi4b",
+  "title": "Raspberry Pi 4 Model B",
+  "subtitle": "4GB \u00b7 BCM2711 \u00b7 board revision unrecorded",
+  "orientation": "Component side up; header at right \u00b7 inner: odd \u00b7 outer: even",
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "3V3",
+      "functions": "Power",
+      "contact_id": "left:1",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "3",
+      "gpio": "GPIO2",
+      "functions": "I2C SDA",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO3",
+      "functions": "I2C SCL",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "7",
+      "gpio": "GPIO4",
+      "functions": "GPCLK0",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "9",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO17",
+      "functions": "Digital I/O",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO27",
+      "functions": "Digital I/O",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "15",
+      "gpio": "GPIO22",
+      "functions": "Digital I/O",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "17",
+      "gpio": "3V3",
+      "functions": "Power",
+      "contact_id": "left:9",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO10",
+      "functions": "SPI0 MOSI",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO9",
+      "functions": "SPI0 MISO",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "23",
+      "gpio": "GPIO11",
+      "functions": "SPI0 SCLK",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "25",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "27",
+      "gpio": "GPIO0",
+      "functions": "ID_SD \u00b7 HAT EEPROM",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "29",
+      "gpio": "GPIO5",
+      "functions": "Digital I/O",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "31",
+      "gpio": "GPIO6",
+      "functions": "Digital I/O",
+      "contact_id": "left:16"
+    },
+    {
+      "pin": "33",
+      "gpio": "GPIO13",
+      "functions": "PWM",
+      "contact_id": "left:17"
+    },
+    {
+      "pin": "35",
+      "gpio": "GPIO19",
+      "functions": "I2S WS / PWM",
+      "contact_id": "left:18"
+    },
+    {
+      "pin": "37",
+      "gpio": "GPIO26",
+      "functions": "Digital I/O",
+      "contact_id": "left:19"
+    },
+    {
+      "pin": "39",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:20"
+    }
+  ],
+  "right": [
+    {
+      "pin": "2",
+      "gpio": "5V",
+      "functions": "Power",
+      "contact_id": "right:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "4",
+      "gpio": "5V",
+      "functions": "Power",
+      "contact_id": "right:2",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "6",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "8",
+      "gpio": "GPIO14",
+      "functions": "UART TX",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO15",
+      "functions": "UART RX",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO18",
+      "functions": "I2S CLK / PWM",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "14",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "16",
+      "gpio": "GPIO23",
+      "functions": "Digital I/O",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO24",
+      "functions": "Digital I/O",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "20",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "22",
+      "gpio": "GPIO25",
+      "functions": "Digital I/O",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "24",
+      "gpio": "GPIO8",
+      "functions": "SPI0 CE0",
+      "contact_id": "right:12"
+    },
+    {
+      "pin": "26",
+      "gpio": "GPIO7",
+      "functions": "SPI0 CE1",
+      "contact_id": "right:13"
+    },
+    {
+      "pin": "28",
+      "gpio": "GPIO1",
+      "functions": "ID_SC \u00b7 HAT EEPROM",
+      "contact_id": "right:14"
+    },
+    {
+      "pin": "30",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:15"
+    },
+    {
+      "pin": "32",
+      "gpio": "GPIO12",
+      "functions": "PWM",
+      "contact_id": "right:16"
+    },
+    {
+      "pin": "34",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:17"
+    },
+    {
+      "pin": "36",
+      "gpio": "GPIO16",
+      "functions": "Digital I/O",
+      "contact_id": "right:18"
+    },
+    {
+      "pin": "38",
+      "gpio": "GPIO20",
+      "functions": "I2S DIN",
+      "contact_id": "right:19"
+    },
+    {
+      "pin": "40",
+      "gpio": "GPIO21",
+      "functions": "I2S DOUT",
+      "contact_id": "right:20"
+    }
+  ],
+  "notes": [],
+  "extras": [
+    "PoE J14 is near the USB connectors and GPIO-header end.",
+    "Pi4 A/V TRRS jack schematic: tip=left audio; ring1=right audio; ring2=ground; sleeve=composite video."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+    },
+    {
+      "title": "Raspberry Pi HAT+ specification",
+      "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+    },
+    {
+      "title": "Pi4B reduced schematic rev4.0",
+      "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+    },
+    {
+      "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+      "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+      "asset_id": "source-bcm2711-peripherals"
+    }
+  ],
+  "photo": {
+    "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/4-model-b.jpg",
+    "source_page": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+    "publisher": "Raspberry Pi Ltd",
+    "retrieved": "2026-09-08",
+    "kind": "manufacturer photograph",
+    "width_px": 1920,
+    "height_px": 1344,
+    "official_repository_tree": "baa4b7516f8dff3850166f0b616f9ead6ac190a8",
+    "representation": "Representative manufacturer board, not photograph of owned unit; memory size/PCB revision not established from photo.",
+    "viewport": [
+      190,
+      213,
+      1661,
+      1129
+    ],
+    "asset_id": "photo-pi4b",
+    "rotate": 90,
+    "caption": "Oblique component side; GPIO header at right, pin-1 end upper right. USB-A/Ethernet at lower end.",
+    "source_kind": "manufacturer"
+  },
+  "layout": "header",
+  "order": 10,
+  "status": "mapped",
+  "capabilities": {
+    "wifi": "Wi-Fi 5 (802.11ac) \u00b7 2.4/5 GHz",
+    "bluetooth": "5.0 LE + Classic",
+    "radio_802154": "None",
+    "cpu": "4x Cortex-A72",
+    "ram": "4 GB",
+    "flash": "Boot EEPROM",
+    "usb": "Host SS + OTG HS",
+    "adc": "None",
+    "battery": "None",
+    "display": "None",
+    "extras": "1 GbE; separate two-lane CSI camera and DSI display connectors; analog audio; PoE needs HAT",
+    "sources": [
+      {
+        "title": "Raspberry Pi 4 Model B specification",
+        "url": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/"
+      },
+      {
+        "title": "Raspberry Pi hardware and GPIO documentation",
+        "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+      },
+      {
+        "title": "Raspberry Pi processor documentation",
+        "url": "https://www.raspberrypi.com/documentation/computers/processors.html"
+      },
+      {
+        "title": "Raspberry Pi USB gadget mode: supported boards and ports",
+        "url": "https://www.raspberrypi.com/news/usb-gadget-mode-in-raspberry-pi-os-ssh-over-usb/"
+      }
+    ],
+    "notes": [
+      "RAM capacity follows owned variant; PCB revision unrecorded. CPU frequency omitted because published revisions/firmware defaults vary.",
+      "SoC PCIe is occupied by onboard USB controller; no stock external PCIe connector."
+    ],
+    "verified": "2026-09-08",
+    "compact": {
+      "wifi": "Wi-Fi 5 \u00b7 2.4/5 GHz",
+      "bluetooth": "5.0 LE + Classic",
+      "radio_802154": "None",
+      "cpu": "4x Cortex-A72",
+      "ram": "4 GB",
+      "flash": "Boot EEPROM",
+      "usb": "Host SS + OTG HS",
+      "adc": "None",
+      "battery": "None",
+      "display": "None"
+    },
+    "record_notes": [
+      "RAM capacity follows owned variant; PCB revision unrecorded. CPU frequency omitted because published revisions/firmware defaults vary.",
+      "SoC PCIe is occupied by onboard USB controller; no stock external PCIe connector.",
+      "1 GbE; separate two-lane CSI camera and DSI display connectors; analog audio; PoE needs HAT"
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "2\u00d7 USB 3.0 host (5 Gb/s); 2\u00d7 USB 2.0 host; USB-C OTG."
+      ],
+      "adc": [],
+      "battery": [
+        "No RTC battery connector or system charger."
+      ],
+      "cpu": [
+        "64-bit Armv8-A."
+      ],
+      "ram": [
+        "LPDDR4."
+      ],
+      "flash": [
+        "microSD / USB storage; no onboard eMMC."
+      ],
+      "display": [
+        "2\u00d7 micro-HDMI, up to 4K60; MIPI DSI; composite."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "pi4b",
+    "title": "Raspberry Pi 4 Model B",
+    "bench_item_ids": [
+      "bench_item_pi4b"
+    ],
+    "sku": "SKU-025",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-pi4-schematic"
+      },
+      {
+        "asset_id": "source-pi-gpio-on-raspberry-pi"
+      },
+      {
+        "asset_id": "source-bcm2711-peripherals"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+        "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+      }
+    ],
+    "gpio_5v_tolerant": false
+  },
+  "header_family": "raspberry-pi-40",
+  "family": "linux-sbc"
+}

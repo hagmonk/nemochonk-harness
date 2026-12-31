@@ -1,0 +1,113 @@
+{
+  "id": "esp32-s3-box-3b",
+  "title": "ESP32-S3-BOX-3B",
+  "subtitle": "Pinout pending",
+  "order": 1000,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "usb": "OTG FS",
+    "adc": "6 inputs \u00b7 12-bit \u00b7 0\u20132.9 V \u00b7 Exposed",
+    "battery": "None",
+    "display": "LCD 320x240 touch",
+    "cpu": "2x LX7",
+    "ram": "512 KB + 16 MB PSRAM",
+    "flash": "16 MB",
+    "extras": "Speaker; two microphones; IMU; DOCK has two Pmod headers",
+    "sources": [
+      {
+        "title": "Espressif BOX-3 hardware overview",
+        "url": "https://github.com/espressif/esp-box/blob/master/docs/hardware_overview/esp32_s3_box_3/hardware_overview_for_box_3.md"
+      },
+      {
+        "title": "Espressif BOX kit contents",
+        "url": "https://documentation.espressif.com/esp-box/master/docs/getting_started.md"
+      },
+      {
+        "title": "Espressif DOCK connector diagram",
+        "url": "https://raw.githubusercontent.com/espressif/esp-box/master/docs/_static/box_3_hardware_overview/pinlayout_box_3_dock.png"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      {
+        "title": "ESP32-S3-BOX-3B kit",
+        "url": "https://www.adafruit.com/product/5883"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "2x LX7",
+      "ram": "512 KB + 16 MB PSRAM",
+      "flash": "16 MB",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "None",
+      "display": "LCD 320x240 touch"
+    },
+    "record_notes": [
+      "BOX-3B kit includes BOX-3 main unit and DOCK. SENSOR accessory and its battery holder/charger are not included.",
+      "Edge connector resembles PCIe mechanically; it is GPIO expansion, not a PCIe controller."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed model; PCB revision not recorded",
+    "capability_status": "valid",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "Main USB-C: device/debug; dock USB-A: host; dock USB-C: power only."
+      ],
+      "adc": [
+        "Dock GPIO9\u201314 are counted. GPIO19/20 are also ADC-capable but share native USB and are excluded from the GPIO-input count."
+      ],
+      "battery": [],
+      "cpu": [
+        "Xtensa; up to 240 MHz; ULP coprocessor."
+      ],
+      "ram": [
+        "SRAM."
+      ],
+      "flash": [
+        "SPI."
+      ],
+      "display": [
+        "2.4-inch."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "esp32-s3-box-3b",
+    "title": "ESP32-S3-BOX-3B",
+    "bench_item_ids": [
+      "bench_item_esp32_s3_box_3b"
+    ],
+    "sku": "SKU-007",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.adafruit.com/product/5883"
+  },
+  "family": "esp32-s",
+  "photo": {
+    "asset_id": "photo-esp32-s3-box-3b",
+    "url": "https://cdn-shop.adafruit.com/970x728/5883-02.jpg",
+    "credit": "Adafruit Industries",
+    "source_kind": "vendor",
+    "caption": "BOX-3 main unit fitted to its DOCK.",
+    "rotate": 0,
+    "image_size": [
+      970,
+      728
+    ]
+  }
+}

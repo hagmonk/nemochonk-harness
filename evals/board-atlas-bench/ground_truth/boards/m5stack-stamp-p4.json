@@ -1,0 +1,113 @@
+{
+  "id": "m5stack-stamp-p4",
+  "title": "M5Stack Stamp-P4",
+  "subtitle": "SKU S013 \u00b7 ESP32-P4NRW32 \u00b7 Pinout pending",
+  "order": 1131,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "OTG HS",
+    "adc": "Unvalidated",
+    "battery": "None",
+    "display": "None",
+    "cpu": "2x RISC-V + 1x RISC-V",
+    "ram": "768 KB + 32 MB PSRAM",
+    "flash": "16 MB",
+    "extras": "MIPI CSI-2; MIPI DSI; RMII Ethernet; SDIO; castellated GPIO; optional Stamp-AddOn C6 wireless expansion",
+    "sources": [
+      {
+        "title": "M5Stack Stamp-P4 S013 product documentation",
+        "url": "https://docs.m5stack.com/en/stamp/Stamp-P4"
+      },
+      {
+        "title": "Espressif ESP32-P4 series datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf",
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "title": "M5Stack Stamp-P4 manufacturer schematic",
+        "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1218/SCH_Stamp-P4_2026_03_16_17_23_06.pdf",
+        "asset_id": "source-m5stack-stamp-p4-schematic"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "usb": "OTG HS",
+      "adc": "Unvalidated",
+      "battery": "None",
+      "display": "None",
+      "cpu": "2x RISC-V + 1x RISC-V",
+      "ram": "768 KB + 32 MB PSRAM",
+      "flash": "16 MB"
+    },
+    "record_notes": [
+      "Lab ledger identifies S013; manufacturer documentation identifies Stamp-P4 with ESP32-P4NRW32, 16 MB flash and 32 MB PSRAM.",
+      "The base P4 module has no onboard Wi-Fi or Bluetooth. An optional Stamp-AddOn C6 board can add Wi-Fi 6 over SDIO, but it is not inferred as fitted.",
+      "Catalog-only: the complete castellated GPIO, ADC, USB host/OTG exposure and owned unit's options have not been fully transcribed."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed SKU S013 / Stamp-P4 with ESP32-P4NRW32",
+    "capability_status": "partial or unresolved; inspect record notes",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "Host/OTG exposure depends on the carrier; exact pin mapping is pending."
+      ],
+      "adc": [],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "m5stack-stamp-p4",
+    "title": "M5Stack Stamp-P4",
+    "bench_item_ids": [
+      "bench_item_m5stack_stamp_p4"
+    ],
+    "sku": "SKU-017",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://docs.m5stack.com/en/stamp/Stamp-P4"
+  },
+  "family": "esp32-p4",
+  "photo": {
+    "asset_id": "photo-m5stack-stamp-p4",
+    "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1218/S013_main-pictures_02.webp",
+    "credit": "M5Stack",
+    "source_kind": "manufacturer",
+    "caption": "Stamp-P4 castellated module with USB-C and FPC connectors in a manufacturer product photograph.",
+    "rotate": 0,
+    "image_size": [
+      1200,
+      1200
+    ],
+    "identity_disclosure": "Stamp-P4 image; owned options unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "asset_id": "source-m5stack-stamp-p4-schematic"
+      },
+      {
+        "asset_id": "photo-m5stack-stamp-p4"
+      }
+    ]
+  }
+}

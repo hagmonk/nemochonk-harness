@@ -1,0 +1,18 @@
+{
+  "defaultProvider": "nemochonk",
+  "defaultModel": "paced",
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": true,
+  "httpIdleTimeoutMs": 600000,
+  "cacheWarming": "off",
+  "enableAnalytics": false,
+  "compaction": {
+    "reserveTokens": 32768,
+    "keepRecentTokens": 32768
+  },
+  "retry": {
+    "maxRetries": 8,
+    "initialDelayMs": 5000,
+    "maxDelayMs": 60000
+  }
+}

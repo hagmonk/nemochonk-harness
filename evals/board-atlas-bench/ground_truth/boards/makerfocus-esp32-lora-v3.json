@@ -1,0 +1,96 @@
+{
+  "id": "makerfocus-esp32-lora-v3",
+  "title": "MakerFocus ESP32 LoRa V3",
+  "subtitle": "Pinout pending",
+  "order": 1010,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Unvalidated",
+    "bluetooth": "Unvalidated",
+    "radio_802154": "Unvalidated",
+    "usb": "Unvalidated",
+    "adc": "Unvalidated",
+    "battery": "Unvalidated",
+    "display": "OLED",
+    "cpu": "2x LX7",
+    "ram": "Unvalidated",
+    "flash": "Unvalidated",
+    "extras": "915 MHz SX1262 LoRa radio; not IEEE 802.15.4",
+    "sources": [
+      {
+        "title": "MakerFocus WiFi LoRa 32 V3 kit",
+        "url": "https://www.amazon.com/dp/B0DMSGL2DC"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Unvalidated",
+      "bluetooth": "Unvalidated",
+      "radio_802154": "Unvalidated",
+      "cpu": "2x LX7",
+      "ram": "Unvalidated",
+      "flash": "Unvalidated",
+      "usb": "Unvalidated",
+      "adc": "Unvalidated",
+      "battery": "Unvalidated",
+      "display": "OLED"
+    },
+    "record_notes": [
+      "PCB revision and connector pinout remain unvalidated."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed seller model; PCB revision unvalidated",
+    "capability_status": "unvalidated",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "CP2102 UART bridge; native USB access unvalidated"
+      ],
+      "adc": [],
+      "battery": [
+        "Cells bundled; connector/charger implementation unvalidated"
+      ],
+      "cpu": [
+        "ESP32-S3FN8; up to 240 MHz."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": [
+        "0.96-inch."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "makerfocus-esp32-lora-v3",
+    "title": "MakerFocus ESP32 LoRa V3",
+    "bench_item_ids": [
+      "bench_item_makerfocus_esp32_lora_v3"
+    ],
+    "sku": "SKU-021",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.amazon.com/dp/B0DMSGL2DC"
+  },
+  "family": "esp32-s",
+  "photo": {
+    "asset_id": "photo-makerfocus-esp32-lora-v3",
+    "url": "https://m.media-amazon.com/images/I/71n1varQoYL._AC_SL1500_.jpg",
+    "credit": "MakerFocus",
+    "source_kind": "vendor",
+    "caption": "WiFi LoRa 32 V3 supplier kit.",
+    "rotate": 0,
+    "image_size": [
+      1500,
+      1477
+    ]
+  }
+}

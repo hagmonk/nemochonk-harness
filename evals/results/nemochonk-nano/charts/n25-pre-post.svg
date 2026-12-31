@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" role="img" aria-label="N=25 Long-Horizon Performance: Baseline vs Optimized">
+  <title>N=25 Long-Horizon Performance: Baseline vs Optimized</title>
+  <rect x="1" y="1" width="978" height="438" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0f172a">Long-Horizon Benchmark (N = 25 Boards, Uniform -j 8 Concurrency)</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">All 8 cells achieved 100.0% field accuracy (200/200 board chapters, 0 layout failures). Lower bars = faster / fewer tokens.</text>
+  <rect x="652" y="22" width="13" height="13" rx="3" fill="#94a3b8"/>
+  <text x="671" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Stock Baseline</text>
+  <rect x="774" y="22" width="13" height="13" rx="3" fill="#2563eb"/>
+  <text x="793" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Optimized (Proxy + Config)</text>
+  <rect x="24" y="74" width="458" height="342" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="498" y="74" width="458" height="342" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">A. Wall-Clock Time (seconds, lower is better)</text>
+  <text x="514" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">B. Cumulative Prompt Tokens &amp; [THINK] Output</text>
+  <line x1="166.0" y1="114" x2="166.0" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="166.0" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">0s</text>
+  <line x1="231.3" y1="114" x2="231.3" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="231.3" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">1000s</text>
+  <line x1="296.7" y1="114" x2="296.7" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="296.7" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">2000s</text>
+  <line x1="362.0" y1="114" x2="362.0" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="362.0" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">3000s</text>
+  <line x1="640.0" y1="114" x2="640.0" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="640.0" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">0M</text>
+  <line x1="702.7" y1="114" x2="702.7" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="702.7" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">6M</text>
+  <line x1="765.3" y1="114" x2="765.3" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="765.3" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">12M</text>
+  <line x1="828.0" y1="114" x2="828.0" y2="386" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="828.0" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">18M</text>
+  <text x="156" y="143" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Claude Code (--bare)</text>
+  <text x="156" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">70t → 47t</text>
+  <rect x="166" y="128" width="106.8" height="18" rx="3" fill="#94a3b8"/>
+  <text x="278.8" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">1,635s</text>
+  <rect x="166" y="150" width="57.4" height="18" rx="3" fill="#2563eb"/>
+  <text x="229.4" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">878s (-46.3%)</text>
+  <text x="630" y="143" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Claude Code (--bare)</text>
+  <text x="630" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">[THINK] 26K→8K</text>
+  <rect x="640" y="128" width="67.0" height="18" rx="3" fill="#94a3b8"/>
+  <text x="713.0" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">6.42M</text>
+  <rect x="640" y="150" width="55.5" height="18" rx="3" fill="#2563eb"/>
+  <text x="701.5" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">5.31M (-17.3%)</text>
+  <text x="156" y="209" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Pi Coding Agent</text>
+  <text x="156" y="225" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">55t → 38t</text>
+  <rect x="166" y="194" width="76.1" height="18" rx="3" fill="#94a3b8"/>
+  <text x="248.1" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">1,164s</text>
+  <rect x="166" y="216" width="82.3" height="18" rx="3" fill="#2563eb"/>
+  <text x="254.3" y="229" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#475569">1,260s (+8.3%)</text>
+  <text x="630" y="209" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Pi Coding Agent</text>
+  <text x="630" y="225" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">[THINK] 14K→17K</text>
+  <rect x="640" y="194" width="85.0" height="18" rx="3" fill="#94a3b8"/>
+  <text x="731.0" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">8.14M</text>
+  <rect x="640" y="216" width="39.4" height="18" rx="3" fill="#2563eb"/>
+  <text x="685.4" y="229" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">3.77M (-53.7%)</text>
+  <text x="156" y="275" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Mistral Vibe</text>
+  <text x="156" y="291" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">73t → 69t</text>
+  <rect x="166" y="260" width="105.6" height="18" rx="3" fill="#94a3b8"/>
+  <text x="277.6" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">1,616s</text>
+  <rect x="166" y="282" width="83.4" height="18" rx="3" fill="#2563eb"/>
+  <text x="255.4" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">1,276s (-21.0%)</text>
+  <text x="630" y="275" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Mistral Vibe</text>
+  <text x="630" y="291" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">[THINK] 32K→19K</text>
+  <rect x="640" y="260" width="74.8" height="18" rx="3" fill="#94a3b8"/>
+  <text x="720.8" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">7.17M</text>
+  <rect x="640" y="282" width="61.7" height="18" rx="3" fill="#2563eb"/>
+  <text x="707.7" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">5.91M (-17.5%)</text>
+  <text x="156" y="341" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Hermes Agent</text>
+  <text x="156" y="357" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">141t → 58t</text>
+  <rect x="166" y="326" width="183.4" height="18" rx="3" fill="#94a3b8"/>
+  <text x="355.4" y="339" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">2,807s</text>
+  <rect x="166" y="348" width="105.4" height="18" rx="3" fill="#2563eb"/>
+  <text x="277.4" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">1,613s (-42.5%)</text>
+  <text x="630" y="341" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Hermes Agent</text>
+  <text x="630" y="357" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">[THINK] 75K→25K</text>
+  <rect x="640" y="326" width="166.9" height="18" rx="3" fill="#94a3b8"/>
+  <text x="812.9" y="339" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#475569">15.98M</text>
+  <rect x="640" y="348" width="61.1" height="18" rx="3" fill="#2563eb"/>
+  <text x="707.1" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#15803d">5.85M (-63.4%)</text>
+</svg>

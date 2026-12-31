@@ -1,0 +1,422 @@
+{
+  "id": "nanos3",
+  "title": "Unexpected Maker NanoS3",
+  "subtitle": "ESP32-S3 \u00b7 NS3-U-01 u.FL variant \u00b7 36 castellated pads",
+  "orientation": "Component side up; antenna/u.FL end at bottom; 8-pad power edge at top.",
+  "left": [
+    {
+      "pin": "23",
+      "gpio": "GPIO35",
+      "functions": "SPI MOSI",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "24",
+      "gpio": "GPIO37",
+      "functions": "SPI MISO",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "25",
+      "gpio": "GPIO36",
+      "functions": "SPI SCK",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "26",
+      "gpio": "GPIO34",
+      "functions": "",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "27",
+      "gpio": "GPIO9",
+      "functions": "I2C SCL / ADC1 CH8 / Touch9",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "28",
+      "gpio": "GPIO8",
+      "functions": "I2C SDA / ADC1 CH7 / Touch8",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "29",
+      "gpio": "GPIO0",
+      "functions": "BOOT strap",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "30",
+      "gpio": "GPIO33",
+      "functions": "",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "31",
+      "gpio": "GPIO44",
+      "functions": "UART0 RX",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "32",
+      "gpio": "GPIO43",
+      "functions": "UART0 TX",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "33",
+      "gpio": "GPIO1",
+      "functions": "ADC1 CH0 / Touch1",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "34",
+      "gpio": "GPIO2",
+      "functions": "ADC1 CH1 / Touch2",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "35",
+      "gpio": "GPIO3",
+      "functions": "Strap / ADC1 CH2 / Touch3",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "36",
+      "gpio": "GPIO4",
+      "functions": "ADC1 CH3 / Touch4",
+      "contact_id": "left:14"
+    }
+  ],
+  "right": [
+    {
+      "pin": "9",
+      "gpio": "VBAT",
+      "functions": "1S LiPo, 4.2 V maximum",
+      "contact_id": "right:1",
+      "voltage_max": 4.2
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO21",
+      "functions": "",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO18",
+      "functions": "ADC2 CH7",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO17",
+      "functions": "ADC2 CH6",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO16",
+      "functions": "ADC2 CH5",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "14",
+      "gpio": "GPIO15",
+      "functions": "ADC2 CH4",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "15",
+      "gpio": "GPIO14",
+      "functions": "ADC2 CH3 / Touch14",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "16",
+      "gpio": "GPIO13",
+      "functions": "ADC2 CH2 / Touch13",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "17",
+      "gpio": "GPIO12",
+      "functions": "ADC2 CH1 / Touch12",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO11",
+      "functions": "ADC2 CH0 / Touch11",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO10",
+      "functions": "ADC1 CH9 / Touch10",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "20",
+      "gpio": "GPIO7",
+      "functions": "ADC1 CH6 / Touch7",
+      "contact_id": "right:12"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO6",
+      "functions": "ADC1 CH5 / Touch6",
+      "contact_id": "right:13"
+    },
+    {
+      "pin": "22",
+      "gpio": "GPIO5",
+      "functions": "ADC1 CH4 / Touch5",
+      "contact_id": "right:14"
+    }
+  ],
+  "top": [
+    {
+      "pin": "1",
+      "gpio": "STAT",
+      "functions": "Charge status",
+      "contact_id": "top:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "top:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "RESET",
+      "functions": "Reset: pull low",
+      "contact_id": "top:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "5V",
+      "functions": "5 V maximum input",
+      "contact_id": "top:4",
+      "voltage_nominal": 5,
+      "voltage_max": 5
+    },
+    {
+      "pin": "5",
+      "gpio": "USB D-",
+      "functions": "GPIO19",
+      "contact_id": "top:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "USB D+",
+      "functions": "GPIO20",
+      "contact_id": "top:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "3V3_EN",
+      "functions": "Default enabled",
+      "contact_id": "top:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "3V3",
+      "functions": "3.3 V rail",
+      "contact_id": "top:8",
+      "voltage_nominal": 3.3
+    }
+  ],
+  "notes": [
+    "Power via 5V (5 V max) or 1S LiPo VBAT (4.2 V max).",
+    "I2C/SPI entries are board defaults; ESP32-S3 peripheral signals can be routed to other eligible GPIO."
+  ],
+  "extras": [
+    "Top edge, left-to-right: 1 STAT, 2 GND, 3 RESET, 4 5V, 5 D-, 6 D+, 7 3V3_EN, 8 3V3.",
+    "Onboard RGB data=GPIO41; RGB power=GPIO42."
+  ],
+  "sources": [
+    {
+      "title": "NanoS3 official KiCad symbol",
+      "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/kicad/symbols/NanoS3.kicad_sym"
+    },
+    {
+      "title": "NanoS3 schematic",
+      "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/schematics/schematic-nanos3.pdf"
+    },
+    {
+      "title": "NanoS3 pinout reference",
+      "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/Pinout%20Cards/NanoS3_Pin_Reference.png"
+    }
+  ],
+  "order": 150,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://www.crowdsupply.com/img/fe31/e9f23b83-a651-40f3-be18-a39b389bfe31_md-fixed-xl.jpg",
+    "credit": "Unexpected Maker / Crowd Supply",
+    "description": "Exact NanoS3 u.FL U8 variant photo from manufacturer campaign; white background; two views.",
+    "viewport": [
+      800,
+      203,
+      1067,
+      708
+    ],
+    "caption": "Component side up; antenna at bottom.",
+    "asset_id": "photo-nanos3",
+    "rotate": 180,
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "cpu": "2x LX7",
+    "ram": "512 KB + 8 MB PSRAM",
+    "flash": "8 MB",
+    "usb": "OTG FS pads",
+    "adc": "18 inputs \u00b7 12-bit \u00b7 0\u20132.9 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "extras": "NS3-U-01 external u.FL antenna variant; RGB LED; 27 GPIO; battery charging on VBAT pad.",
+    "sources": [
+      {
+        "title": "Unexpected Maker NanoS3 specifications and antenna variants",
+        "url": "https://esp32s3.com/nanos3.html"
+      },
+      {
+        "title": "NanoS3 official schematic",
+        "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/schematics/schematic-nanos3.pdf"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "2x LX7",
+      "ram": "512 KB + 8 MB PSRAM",
+      "flash": "8 MB",
+      "usb": "OTG FS pads",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "NS3-U-01 external u.FL antenna variant; RGB LED; 27 GPIO; battery charging on VBAT pad."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "D+/D\u2212 pads; also Serial/JTAG; no connector."
+      ],
+      "adc": [
+        "GPIO1\u201318 counted; USB contacts GPIO19/20 excluded."
+      ],
+      "battery": [],
+      "cpu": [
+        "Xtensa; 240 MHz; ULP RISC-V."
+      ],
+      "ram": [
+        "SRAM; additional 16 KB RTC SRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "nanos3",
+    "title": "Unexpected Maker NanoS3",
+    "bench_item_ids": [
+      "bench_item_nanos3"
+    ],
+    "sku": "SKU-023",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-nanos3-pinout"
+      },
+      {
+        "asset_id": "source-nanos3-schematic"
+      },
+      {
+        "asset_id": "source-nanos3-symbol"
+      }
+    ],
+    "kicad_check": {
+      "asset_id": "source-nanos3-symbol",
+      "symbol_name": "NanoS3",
+      "aliases": {
+        "RX": "GPIO44",
+        "TX": "GPIO43",
+        "D-": "USB D-",
+        "D+": "USB D+",
+        "EN": "3V3_EN",
+        "3v3": "3V3"
+      }
+    }
+  },
+  "pin1_contacts": [
+    "top:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "NanoS3 official KiCad symbol",
+        "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/kicad/symbols/NanoS3.kicad_sym"
+      }
+    ]
+  },
+  "family": "esp32-s",
+  "callouts": [
+    {
+      "id": "boot",
+      "kind": "boot",
+      "contacts": [
+        "left:7"
+      ],
+      "text": "GPIO0 low at reset selects ROM download; high selects flash. Download also requires GPIO46 low or floating.",
+      "sources": [
+        {
+          "title": "Espressif boot-mode selection",
+          "url": "https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html"
+        }
+      ]
+    },
+    {
+      "id": "jtag-strap",
+      "kind": "boot",
+      "contacts": [
+        "left:13"
+      ],
+      "text": "GPIO3 is sampled at reset for JTAG selection; eFuse settings determine whether this strap applies."
+    },
+    {
+      "id": "uart-source-conflict",
+      "kind": "conflict",
+      "contacts": [
+        "left:9",
+        "left:10"
+      ],
+      "text": "31 = RX / GPIO44; 32 = TX / GPIO43 in the schematic and KiCad symbol. The pinout card reverses these pads."
+    }
+  ],
+  "bottom_connector": "Antenna / u.FL"
+}

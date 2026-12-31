@@ -1,0 +1,121 @@
+{
+  "id": "m5stack-core2",
+  "title": "M5Stack Core2 ESP32",
+  "subtitle": "SKU K010-V13 \u00b7 v1.3 \u00b7 Pinout pending",
+  "order": 1130,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "4.2 LE + Classic",
+    "radio_802154": "None",
+    "usb": "UART bridge",
+    "adc": "Unvalidated",
+    "battery": "Charger",
+    "display": "LCD 320x240 touch",
+    "cpu": "2x LX6",
+    "ram": "520 KB + 8 MB PSRAM",
+    "flash": "16 MB",
+    "extras": "AXP192 power management; BM8563 RTC; FT6336U touch; BMI270 IMU; PDM microphone; speaker; microSD; M-BUS expansion",
+    "sources": [
+      {
+        "title": "M5Stack Core2 v1.3 product documentation, SKU K010-V13",
+        "url": "https://docs.m5stack.com/en/core/Core2"
+      },
+      {
+        "title": "Espressif ESP32 series datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf",
+        "asset_id": "source-esp32-soc-datasheet"
+      },
+      {
+        "title": "M5Stack Core2 core schematic",
+        "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/644/CORE2_V1.0_SCH.pdf",
+        "asset_id": "source-m5stack-core2-schematic-core"
+      },
+      {
+        "title": "M5Stack Core2 expansion-board schematic",
+        "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/486/core2_v1.3_SCH_2025_11_14_09_40_33.pdf",
+        "asset_id": "source-m5stack-core2-schematic-expansion"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "4.2 LE + Classic",
+      "radio_802154": "None",
+      "cpu": "2x LX6",
+      "ram": "520 KB + 8 MB PSRAM",
+      "flash": "16 MB",
+      "usb": "UART bridge",
+      "adc": "Unvalidated",
+      "battery": "Charger",
+      "display": "LCD 320x240 touch"
+    },
+    "record_notes": [
+      "Lab ledger identifies K010-V13; the manufacturer identifies Core2 v1.3 with ESP32-D0WDQ6-V3, 16 MB flash, 8 MB PSRAM and a BMI270 IMU.",
+      "Catalog-only: the complete physical M-BUS pin map and the owned unit's PCB revision have not been transcribed.",
+      "The manufacturer product image may depict an earlier Core2 layout; it is not evidence of the owned unit's revision or populated options."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed SKU K010-V13 / Core2 v1.3; PCB revision not recorded",
+    "capability_status": "valid with pinout and revision qualifications",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "M-BUS analog exposure and the owned PCB revision remain unvalidated."
+      ],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "m5stack-core2",
+    "title": "M5Stack Core2 ESP32",
+    "bench_item_ids": [
+      "bench_item_m5stack_core2"
+    ],
+    "sku": "SKU-016",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://docs.m5stack.com/en/core/Core2"
+  },
+  "family": "esp-xtensa-legacy",
+  "photo": {
+    "asset_id": "photo-m5stack-core2",
+    "url": "https://static-cdn.m5stack.com/resource/docs/products/core/core2/core2_03.webp",
+    "credit": "M5Stack",
+    "source_kind": "manufacturer",
+    "caption": "Core2 assembly in the manufacturer product view; display, enclosure and rear expansion assembly are shown.",
+    "rotate": 0,
+    "image_size": [
+      800,
+      800
+    ],
+    "identity_disclosure": "Core2 image; owned PCB revision unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-esp32-soc-datasheet"
+      },
+      {
+        "asset_id": "source-m5stack-core2-schematic-core"
+      },
+      {
+        "asset_id": "source-m5stack-core2-schematic-expansion"
+      },
+      {
+        "asset_id": "photo-m5stack-core2"
+      }
+    ]
+  }
+}

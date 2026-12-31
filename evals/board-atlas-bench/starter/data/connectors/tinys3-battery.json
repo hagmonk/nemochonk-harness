@@ -1,0 +1,62 @@
+{
+  "id": "tinys3-battery",
+  "board_id": "tinys3",
+  "title": "Unexpected Maker TinyS3 \u00b7 Battery pads",
+  "subtitle": "Rear JST-PH footprint",
+  "order": 10,
+  "kind": "panels",
+  "orientation": "Underside; USB-C at top.",
+  "connectors": [
+    {
+      "name": "JST-PH battery footprint",
+      "orientation": "Underside; USB-C at top; contacts left to right.",
+      "pins": [
+        {
+          "pin": "\u2212",
+          "gpio": "GND",
+          "functions": "Battery return",
+          "contact_id": "battery:negative"
+        },
+        {
+          "pin": "+",
+          "gpio": "VBAT",
+          "functions": "1S LiPo / 4.2 V maximum",
+          "voltage_max": 4.2,
+          "contact_id": "battery:positive"
+        }
+      ],
+      "notes": [
+        "Narrow pads: battery contacts. Outer pads: shell anchors."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "TinyS3 underside photograph (Adafruit)",
+      "url": "https://cdn-shop.adafruit.com/970x728/5398-04.jpg",
+      "asset_id": "photo-tinys3-rear"
+    },
+    {
+      "title": "TinyS3 battery circuit",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-tinys3.pdf",
+      "asset_id": "source-tinys3-schematic"
+    }
+  ],
+  "illustration": {
+    "asset_id": "photo-tinys3-rear",
+    "rotate": 180,
+    "viewport": [
+      160,
+      85,
+      452,
+      640
+    ],
+    "box": [
+      450,
+      210,
+      220,
+      285
+    ],
+    "caption": "Adafruit"
+  }
+}

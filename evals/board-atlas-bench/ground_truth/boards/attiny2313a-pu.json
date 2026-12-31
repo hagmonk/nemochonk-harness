@@ -1,0 +1,243 @@
+{
+  "id": "attiny2313a-pu",
+  "title": "ATtiny2313A-PU",
+  "subtitle": "AVR \u00b7 PDIP-20 bare microcontroller",
+  "orientation": "Package top; notch/dot at top. Pin 1 is upper left.",
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "PA2",
+      "functions": "RESET / debugWIRE / PCINT10",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "PD0",
+      "functions": "UART RX / PCINT11",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "PD1",
+      "functions": "UART TX / PCINT12",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "PA1",
+      "functions": "XTAL2 / PCINT9",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "PA0",
+      "functions": "XTAL1 / CLKI / PCINT8",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "PD2",
+      "functions": "INT0 / XCK / CKOUT / PCINT13",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "PD3",
+      "functions": "INT1 / PCINT14",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "PD4",
+      "functions": "T0 / PCINT15",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "PD5",
+      "functions": "PWM OC0B / T1 / PCINT16",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:10"
+    }
+  ],
+  "right": [
+    {
+      "pin": "20",
+      "gpio": "VCC",
+      "functions": "1.8-5.5 V supply",
+      "contact_id": "right:1",
+      "voltage_max": 5.5
+    },
+    {
+      "pin": "19",
+      "gpio": "PB7",
+      "functions": "USCK / SCL / ISP SCK / PCINT7",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "18",
+      "gpio": "PB6",
+      "functions": "USI DO / ISP MISO / PCINT6",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "17",
+      "gpio": "PB5",
+      "functions": "USI DI / SDA / ISP MOSI / PCINT5",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "16",
+      "gpio": "PB4",
+      "functions": "PWM OC1B / PCINT4",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "15",
+      "gpio": "PB3",
+      "functions": "PWM OC1A / PCINT3",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "14",
+      "gpio": "PB2",
+      "functions": "PWM OC0A / PCINT2",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "13",
+      "gpio": "PB1",
+      "functions": "Comparator AIN1 / PCINT1",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "12",
+      "gpio": "PB0",
+      "functions": "Comparator AIN0 / PCINT0",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "11",
+      "gpio": "PD6",
+      "functions": "Timer1 capture ICP1 / PCINT17",
+      "contact_id": "right:10"
+    }
+  ],
+  "notes": [
+    "No ADC. AIN0/AIN1 are analog comparator inputs, not analog-to-digital channels.",
+    "RESET and oscillator pins are GPIO only with appropriate fuse/clock configuration.",
+    "USI implements 2-wire/3-wire serial protocols; it is not a conventional full TWI/SPI controller."
+  ],
+  "extras": [
+    "ISP wiring: RESET=1, MOSI=17, MISO=18, SCK=19, VCC=20, GND=10."
+  ],
+  "sources": [
+    {
+      "title": "Microchip ATtiny2313A/4313 datasheet, Fig. 1-1",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf"
+    }
+  ],
+  "order": 200,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://cdn-learn.adafruit.com/assets/assets/000/006/813/medium800/tools_attiny2313dip.jpg?1396842803",
+    "credit": "Adafruit Industries",
+    "identity_disclosure": "Representative PDIP-20 package \u00b7 ATtiny2313 (non-A)",
+    "description": "Representative DIP-20 package only: photographed chip is ATTINY2313-20PI, not ATtiny2313A-PU. Caption must identify representative package; white background.",
+    "asset_id": "photo-attiny2313a-pu",
+    "caption": "Representative PDIP-20 package, oblique: notch/pin-1 end at top; match device marking.",
+    "rotate": 90,
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "cpu": "1x AVR",
+    "ram": "128 B",
+    "flash": "2 KB",
+    "usb": "None",
+    "adc": "None",
+    "battery": "None",
+    "display": "None",
+    "extras": "Bare PDIP-20 MCU; 1.8\u20135.5 V, clock limit depends on voltage. 128 B EEPROM; analog comparator; USART; USI; 4 PWM channels; ISP/debugWIRE.",
+    "sources": [
+      {
+        "title": "Microchip ATtiny2313A/4313 datasheet",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf"
+      }
+    ],
+    "verified": "2026-09-08",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "cpu": "1x AVR",
+      "ram": "128 B",
+      "flash": "2 KB",
+      "usb": "None",
+      "adc": "None",
+      "battery": "None",
+      "display": "None"
+    },
+    "record_notes": [
+      "Bare PDIP-20 MCU; 1.8\u20135.5 V, clock limit depends on voltage. 128 B EEPROM; analog comparator; USART; USI; 4 PWM channels; ISP/debugWIRE.",
+      "VCC is a generic supply pin, not a dedicated battery facility. Analog comparator is not an ADC."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [],
+      "battery": [],
+      "cpu": [
+        "8-bit; up to 20 MHz."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "attiny2313a-pu",
+    "title": "ATtiny2313A-PU",
+    "bench_item_ids": [
+      "bench_item_attiny2313a_pu"
+    ],
+    "sku": "SKU-003",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-attiny2313a-datasheet"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "electrical": {
+    "statement": "GPIO logic follows VCC (1.8\u20135.5 V); external signals must stay within GND\u2013VCC. Maximum clock depends on VCC.",
+    "sources": [
+      {
+        "title": "Microchip ATtiny2313A/4313 datasheet, Fig. 1-1",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf"
+      }
+    ]
+  },
+  "family": "bare-silicon",
+  "connector": "Notch"
+}

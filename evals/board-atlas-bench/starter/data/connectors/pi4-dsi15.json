@@ -1,0 +1,116 @@
+{
+  "id": "pi4-dsi15",
+  "title": "Raspberry Pi 4 Model B - Display connector",
+  "subtitle": "J4 \u00b7 15 contacts \u00b7 1.0 mm pitch \u00b7 2 DSI lanes",
+  "orientation": "Connector mating face; cable metal contacts face toward the Ethernet and USB-A ports. Contact numbers are from schematic J4; physical pin-1 end was not established by the available source diagram.",
+  "pins": [
+    {
+      "pin": "1",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "DSI1_DN1",
+      "functions": "DSI data lane 1 -",
+      "contact_id": "pins:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "DSI1_DP1",
+      "functions": "DSI data lane 1 +",
+      "contact_id": "pins:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "DSI1_CN",
+      "functions": "DSI clock -",
+      "contact_id": "pins:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "DSI1_CP",
+      "functions": "DSI clock +",
+      "contact_id": "pins:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "DSI1_DN0",
+      "functions": "DSI data lane 0 -",
+      "contact_id": "pins:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "DSI1_DP0",
+      "functions": "DSI data lane 0 +",
+      "contact_id": "pins:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "SCL0",
+      "functions": "Display I2C clock",
+      "contact_id": "pins:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "SDA0",
+      "functions": "Display I2C data",
+      "contact_id": "pins:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "3V3",
+      "functions": "3.3 V supply output",
+      "contact_id": "pins:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "3V3",
+      "functions": "3.3 V supply output",
+      "contact_id": "pins:15"
+    }
+  ],
+  "notes": [
+    "MIPI display interface; data lane order differs from the 15-contact \"CAMERA\" connector.",
+    "I2C is 3.3 V. The original Touch Display also requires its separate 5 V and ground power connection.",
+    "Use a display cable/adapter for conversion to a 22-contact host connector."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi 4 Model B reduced schematic, J3 / J4",
+      "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf"
+    },
+    {
+      "title": "Raspberry Pi Touch Display connection instructions",
+      "url": "https://www.raspberrypi.com/documentation/accessories/display.html#step-3-connect-the-ffc-to-the-raspberry-pi"
+    }
+  ],
+  "kind": "ribbon",
+  "board_id": "pi4b",
+  "order": 130
+}

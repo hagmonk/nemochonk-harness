@@ -1,0 +1,464 @@
+{
+  "id": "cmod-a7-35t",
+  "title": "Digilent Cmod A7-35T FPGA",
+  "subtitle": "Artix-7 XC7A35T \u00b7 48 DIP pins \u00b7 12-pin Pmod",
+  "order": 1090,
+  "status": "mapped",
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "JTAG + UART bridge",
+    "adc": "2 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "Input only",
+    "display": "None",
+    "cpu": "FPGA",
+    "ram": "512 KB + 225 KB BRAM",
+    "flash": "4 MB config",
+    "extras": "20,800 LUTs; 41,600 flip-flops; Pmod; 44 digital DIP IO; buttons and LEDs",
+    "sources": [
+      {
+        "title": "Digilent Cmod A7 reference manual",
+        "url": "https://digilent.com/reference/_media/reference/programmable-logic/cmod-a7/cmod_a7_rm.pdf"
+      },
+      {
+        "title": "Digilent Cmod A7-35T product",
+        "url": "https://digilent.com/shop/cmod-a7-35t-breadboardable-artix-7-fpga-module/"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "cpu": "FPGA",
+      "ram": "512 KB + 225 KB BRAM",
+      "flash": "4 MB config",
+      "usb": "JTAG + UART bridge",
+      "adc": "Exposed",
+      "battery": "Input only",
+      "display": "None"
+    },
+    "record_notes": [],
+    "readiness": "Ready",
+    "identity_status": "confirmed model; PCB revision not recorded",
+    "capability_status": "valid",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "No native general-purpose host/OTG."
+      ],
+      "adc": [
+        "Board pins 15/16 feed divided XADC inputs."
+      ],
+      "battery": [
+        "No charger."
+      ],
+      "cpu": [
+        "Artix-7 XC7A35T; optional user-defined soft processor."
+      ],
+      "ram": [
+        "External SRAM; FPGA block RAM."
+      ],
+      "flash": [
+        "QSPI configuration/program storage."
+      ],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "cmod-a7-35t",
+    "title": "Digilent Cmod A7-35T FPGA",
+    "bench_item_ids": [
+      "bench_item_cmod_a7_35t"
+    ],
+    "sku": "SKU-004",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Ready",
+    "product_url": "https://digilent.com/reference/programmable-logic/cmod-a7/reference-manual"
+  },
+  "family": "bare-silicon",
+  "photo": {
+    "asset_id": "photo-cmod-a7-35t",
+    "url": "https://cdn11.bigcommerce.com/s-7gavg/images/stencil/500x659/products/516/4033/Cmod_A7-obl-600__50330.1670977720.png?c=2",
+    "credit": "Digilent",
+    "source_kind": "manufacturer",
+    "caption": "Oblique component-side view; Pmod socket at upper left.",
+    "rotate": 180,
+    "image_size": [
+      500,
+      500
+    ]
+  },
+  "layout": "dual",
+  "orientation": "Component side up; Pmod socket at top; Micro-USB at bottom. Pin 1 is upper left.",
+  "sources": [
+    {
+      "title": "Digilent Cmod A7 reference manual",
+      "url": "https://digilent.com/reference/_media/reference/programmable-logic/cmod-a7/cmod_a7_rm.pdf"
+    },
+    {
+      "title": "Digilent Cmod A7 master constraints",
+      "url": "https://raw.githubusercontent.com/Digilent/digilent-xdc/master/Cmod-A7-Master.xdc",
+      "asset_id": "source-cmod-a7-master-xdc"
+    },
+    {
+      "title": "Digilent Cmod A7 revision C schematic",
+      "url": "https://digilent.com/reference/_media/reference/programmable-logic/cmod-a7/cmod_a7_sch_rev_c0.pdf"
+    }
+  ],
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-cmod-a7-master-xdc"
+      }
+    ],
+    "notes": [
+      "DIP order from manufacturer reference manual Figure 8.1; package-ball mapping from Digilent master XDC. Analog pairs are routed through board dividers."
+    ]
+  },
+  "electrical": {
+    "logic_voltage": 3.3,
+    "gpio_5v_tolerant": false,
+    "statement": "Digital I/O uses 3.3 V banks. Analog pins 15/16 accept 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Digilent Cmod A7 reference manual",
+        "url": "https://digilent.com/reference/_media/reference/programmable-logic/cmod-a7/cmod_a7_rm.pdf"
+      }
+    ]
+  },
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "M3",
+      "functions": "PIO1 / FPGA digital I/O",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "L3",
+      "functions": "PIO2 / FPGA digital I/O",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "A16",
+      "functions": "PIO3 / FPGA digital I/O",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "K3",
+      "functions": "PIO4 / FPGA digital I/O",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "C15",
+      "functions": "PIO5 / FPGA digital I/O",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "H1",
+      "functions": "PIO6 / FPGA digital I/O",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "A15",
+      "functions": "PIO7 / FPGA digital I/O",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "B15",
+      "functions": "PIO8 / FPGA digital I/O",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "A14",
+      "functions": "PIO9 / FPGA digital I/O",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "J3",
+      "functions": "PIO10 / FPGA digital I/O",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "J1",
+      "functions": "PIO11 / FPGA digital I/O",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "K2",
+      "functions": "PIO12 / FPGA digital I/O",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "L1",
+      "functions": "PIO13 / FPGA digital I/O",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "L2",
+      "functions": "PIO14 / FPGA digital I/O",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "AIN15",
+      "functions": "ADC AD4 / 0\u20133.3 V input",
+      "voltage_max": 3.3,
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "16",
+      "gpio": "AIN16",
+      "functions": "ADC AD12 / 0\u20133.3 V input",
+      "voltage_max": 3.3,
+      "contact_id": "left:16"
+    },
+    {
+      "pin": "17",
+      "gpio": "M1",
+      "functions": "PIO17 / FPGA digital I/O",
+      "contact_id": "left:17"
+    },
+    {
+      "pin": "18",
+      "gpio": "N3",
+      "functions": "PIO18 / FPGA digital I/O",
+      "contact_id": "left:18"
+    },
+    {
+      "pin": "19",
+      "gpio": "P3",
+      "functions": "PIO19 / FPGA digital I/O",
+      "contact_id": "left:19"
+    },
+    {
+      "pin": "20",
+      "gpio": "M2",
+      "functions": "PIO20 / FPGA digital I/O",
+      "contact_id": "left:20"
+    },
+    {
+      "pin": "21",
+      "gpio": "N1",
+      "functions": "PIO21 / FPGA digital I/O",
+      "contact_id": "left:21"
+    },
+    {
+      "pin": "22",
+      "gpio": "N2",
+      "functions": "PIO22 / FPGA digital I/O",
+      "contact_id": "left:22"
+    },
+    {
+      "pin": "23",
+      "gpio": "P1",
+      "functions": "PIO23 / FPGA digital I/O",
+      "contact_id": "left:23"
+    },
+    {
+      "pin": "24",
+      "gpio": "VU",
+      "functions": "External power input or USB-derived supply",
+      "voltage_nominal": 5,
+      "voltage_max": 5.5,
+      "contact_id": "left:24"
+    }
+  ],
+  "right": [
+    {
+      "pin": "48",
+      "gpio": "V8",
+      "functions": "PIO48 / FPGA digital I/O",
+      "contact_id": "right:1"
+    },
+    {
+      "pin": "47",
+      "gpio": "U8",
+      "functions": "PIO47 / FPGA digital I/O",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "46",
+      "gpio": "W7",
+      "functions": "PIO46 / FPGA digital I/O",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "45",
+      "gpio": "U7",
+      "functions": "PIO45 / FPGA digital I/O",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "44",
+      "gpio": "U3",
+      "functions": "PIO44 / FPGA digital I/O",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "43",
+      "gpio": "W6",
+      "functions": "PIO43 / FPGA digital I/O",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "42",
+      "gpio": "U2",
+      "functions": "PIO42 / FPGA digital I/O",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "41",
+      "gpio": "U5",
+      "functions": "PIO41 / FPGA digital I/O",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "40",
+      "gpio": "W4",
+      "functions": "PIO40 / FPGA digital I/O",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "39",
+      "gpio": "V5",
+      "functions": "PIO39 / FPGA digital I/O",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "38",
+      "gpio": "U4",
+      "functions": "PIO38 / FPGA digital I/O",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "37",
+      "gpio": "V4",
+      "functions": "PIO37 / FPGA digital I/O",
+      "contact_id": "right:12"
+    },
+    {
+      "pin": "36",
+      "gpio": "W5",
+      "functions": "PIO36 / FPGA digital I/O",
+      "contact_id": "right:13"
+    },
+    {
+      "pin": "35",
+      "gpio": "V3",
+      "functions": "PIO35 / FPGA digital I/O",
+      "contact_id": "right:14"
+    },
+    {
+      "pin": "34",
+      "gpio": "W3",
+      "functions": "PIO34 / FPGA digital I/O",
+      "contact_id": "right:15"
+    },
+    {
+      "pin": "33",
+      "gpio": "V2",
+      "functions": "PIO33 / FPGA digital I/O",
+      "contact_id": "right:16"
+    },
+    {
+      "pin": "32",
+      "gpio": "W2",
+      "functions": "PIO32 / FPGA digital I/O",
+      "contact_id": "right:17"
+    },
+    {
+      "pin": "31",
+      "gpio": "U1",
+      "functions": "PIO31 / FPGA digital I/O",
+      "contact_id": "right:18"
+    },
+    {
+      "pin": "30",
+      "gpio": "T2",
+      "functions": "PIO30 / FPGA digital I/O",
+      "contact_id": "right:19"
+    },
+    {
+      "pin": "29",
+      "gpio": "T1",
+      "functions": "PIO29 / FPGA digital I/O",
+      "contact_id": "right:20"
+    },
+    {
+      "pin": "28",
+      "gpio": "R2",
+      "functions": "PIO28 / FPGA digital I/O",
+      "contact_id": "right:21"
+    },
+    {
+      "pin": "27",
+      "gpio": "T3",
+      "functions": "PIO27 / FPGA digital I/O",
+      "contact_id": "right:22"
+    },
+    {
+      "pin": "26",
+      "gpio": "R3",
+      "functions": "PIO26 / FPGA digital I/O",
+      "contact_id": "right:23"
+    },
+    {
+      "pin": "25",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:24"
+    }
+  ],
+  "notes": [
+    "DIP signal labels give FPGA package balls; FPGA configuration determines their function.",
+    "VU accepts 3.32\u20135.5 V with no Pmod load. Minimum input rises to 3.38 V at 100 mA and 3.48 V at 250 mA Pmod load.",
+    "Digital DIP pins connect directly to the FPGA without series resistors. Do not drive them while board power is off.",
+    "Power-on loads the QSPI bitstream. Without a valid bitstream, configure the FPGA over USB JTAG."
+  ],
+  "extras": [
+    "Analog pin 15 feeds AD4 through a divider: P=G3, N=G2. Pin 16 feeds AD12: P=H2, N=J2.",
+    "Onboard buttons: BTN0=A18, BTN1=B18. User LEDs: A17 and C16; RGB LED: R=C17, G=B16, B=B17."
+  ],
+  "callouts": [
+    {
+      "id": "vu-usb-conflict",
+      "kind": "conflict",
+      "contacts": [
+        "left:24"
+      ],
+      "text": "Disconnect any external VU power source before connecting USB; USB drives VU near 5 V.",
+      "sources": [
+        {
+          "title": "Digilent Cmod A7 reference manual",
+          "url": "https://digilent.com/reference/_media/reference/programmable-logic/cmod-a7/cmod_a7_rm.pdf"
+        }
+      ]
+    }
+  ],
+  "connector": "Pmod",
+  "bottom_connector": "Micro-USB"
+}

@@ -1,0 +1,21 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Evaluation run state, disposable worktrees & wire logs (pause/resume local state)
+evals/runs/
+state/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Temporary outputs & caches
+output/
+.asset-cache/
+.DS_Store

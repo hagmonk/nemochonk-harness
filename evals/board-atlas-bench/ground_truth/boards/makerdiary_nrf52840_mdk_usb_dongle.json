@@ -1,0 +1,276 @@
+{
+  "id": "makerdiary_nrf52840_mdk_usb_dongle",
+  "title": "Makerdiary nRF52840 MDK USB Dongle",
+  "subtitle": "nRF52840 \u00b7 3.3 V GPIO",
+  "orientation": "Component side up; USB-A contacts at top. Physical pins top to bottom.",
+  "left": [
+    {
+      "pin": "1",
+      "gpio": "VIN",
+      "functions": "3.3-5.5 V input",
+      "contact_id": "left:1",
+      "voltage_max": 5.5
+    },
+    {
+      "pin": "2",
+      "gpio": "5V",
+      "functions": "USB VBUS",
+      "contact_id": "left:2",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "3",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "P0.04",
+      "functions": "AIN2",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "P0.05",
+      "functions": "AIN3",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "P0.06",
+      "functions": "",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "P0.07",
+      "functions": "",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "P0.08",
+      "functions": "",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "P0.09",
+      "functions": "NFC1",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "P0.10",
+      "functions": "NFC2",
+      "contact_id": "left:10"
+    }
+  ],
+  "right": [
+    {
+      "pin": "20",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "right:1",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "19",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "18",
+      "gpio": "P0.18",
+      "functions": "RESET / user button",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "17",
+      "gpio": "SWDCLK",
+      "functions": "",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "16",
+      "gpio": "SWDIO",
+      "functions": "",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "15",
+      "gpio": "P0.19",
+      "functions": "",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "14",
+      "gpio": "P0.20",
+      "functions": "",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "13",
+      "gpio": "P0.21",
+      "functions": "",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "12",
+      "gpio": "P0.02",
+      "functions": "AIN0",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "11",
+      "gpio": "P0.03",
+      "functions": "AIN1",
+      "contact_id": "right:10"
+    }
+  ],
+  "notes": [
+    "UART, SPI, I2C/TWI and PWM signals can be assigned to GPIOs.",
+    "P0.09/P0.10 share the NFC antenna network; account for fitted capacitors when repurposing."
+  ],
+  "extras": [
+    "RGB LED: red P0.23, green P0.22, blue P0.24; all active low.",
+    "User/reset button: P0.18, active low."
+  ],
+  "sources": [
+    {
+      "title": "Makerdiary hardware and pinout",
+      "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/hardware/"
+    },
+    {
+      "title": "Makerdiary physical pinout diagram",
+      "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/assets/images/gpio_pinout.png"
+    },
+    {
+      "title": "Purchased GeeekPi listing (names Makerdiary manufacturer)",
+      "url": "https://www.amazon.com/dp/B07MJ12XLG"
+    }
+  ],
+  "order": 180,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://raw.githubusercontent.com/makerdiary/nrf52840-mdk-usb-dongle/master/docs/assets/images/dongle_pcba_case.jpg",
+    "credit": "Makerdiary",
+    "description": "Manufacturer photograph showing bare PCB and enclosure.",
+    "viewport": [
+      431,
+      113,
+      1363,
+      879
+    ],
+    "rotate": 180,
+    "caption": "Component side up; USB contacts at top. Enclosure left, bare PCB right.",
+    "asset_id": "photo-makerdiary_nrf52840_mdk_usb_dongle",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "5.4 LE",
+    "radio_802154": "802.15.4 \u00b7 2.4 GHz",
+    "cpu": "1x Cortex-M4F",
+    "ram": "256 KB",
+    "flash": "1 MB",
+    "usb": "Device FS",
+    "adc": "4 inputs \u00b7 12-bit \u00b7 range Unvalidated \u00b7 Exposed",
+    "battery": "Input only",
+    "display": "None",
+    "extras": "VIN 3.3\u20135.5 V; no charger. 4 exposed ADC inputs; NFC antenna pads; RGB LED; SWD. Factory firmware varies; manufacturer ships BLE connectivity firmware on newer units.",
+    "sources": [
+      {
+        "title": "Makerdiary dongle hardware and factory firmware",
+        "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/introduction/"
+      },
+      {
+        "title": "Makerdiary power and exposed ADC inputs",
+        "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/hardware/"
+      },
+      {
+        "title": "Nordic nRF52840 capabilities (BLE 5.4; firmware-dependent)",
+        "url": "https://www.nordicsemi.com/products/nrf52840"
+      },
+      {
+        "title": "Nordic nRF52840 \u2014 12-bit ADC specifications",
+        "url": "https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "5.4 LE",
+      "radio_802154": "Yes",
+      "cpu": "1x Cortex-M4F",
+      "ram": "256 KB",
+      "flash": "1 MB",
+      "usb": "Device FS",
+      "adc": "Exposed",
+      "battery": "Input only",
+      "display": "None"
+    },
+    "record_notes": [
+      "VIN 3.3\u20135.5 V; no charger. 4 exposed ADC inputs; NFC antenna pads; RGB LED; SWD. Factory firmware varies; manufacturer ships BLE connectivity firmware on newer units."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [
+        "Installed protocol firmware Unvalidated."
+      ],
+      "radio_802154": [],
+      "usb": [
+        "USB-A."
+      ],
+      "adc": [
+        "AIN0\u2013AIN3: P0.02\u2013P0.05."
+      ],
+      "battery": [],
+      "cpu": [
+        "64 MHz."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "makerdiary_nrf52840_mdk_usb_dongle",
+    "title": "Makerdiary nRF52840 MDK USB Dongle",
+    "bench_item_ids": [
+      "bench_item_makerdiary_nrf52840_mdk_usb_dongle"
+    ],
+    "sku": "SKU-020",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source:makerdiary_nrf52840_mdk_usb_dongle:makerdiary-nrf52840-mdk-pinout.png"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Makerdiary hardware and pinout",
+        "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/hardware/"
+      }
+    ]
+  },
+  "family": "nrf52",
+  "connector": "USB-A"
+}

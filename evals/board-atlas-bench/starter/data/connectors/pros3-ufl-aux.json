@@ -1,0 +1,92 @@
+{
+  "id": "pros3-ufl-aux",
+  "board_id": "pros3-ufl",
+  "title": "Unexpected Maker ProS3 u.FL \u00b7 Auxiliary connectors",
+  "subtitle": "STEMMA and battery",
+  "order": 10,
+  "kind": "panels",
+  "orientation": "Component side up; USB-C at top.",
+  "connectors": [
+    {
+      "name": "STEMMA QT",
+      "orientation": "Component side up; USB-C at top; contacts top to bottom.",
+      "pins": [
+        {
+          "pin": "SCL",
+          "gpio": "GPIO9",
+          "functions": "I2C clock",
+          "contact_id": "stemma:scl"
+        },
+        {
+          "pin": "SDA",
+          "gpio": "GPIO8",
+          "functions": "I2C data",
+          "contact_id": "stemma:sda"
+        },
+        {
+          "pin": "3V3",
+          "gpio": "3V3",
+          "functions": "LDO1 output",
+          "voltage_nominal": 3.3,
+          "contact_id": "stemma:power"
+        },
+        {
+          "pin": "GND",
+          "gpio": "GND",
+          "functions": "Ground",
+          "contact_id": "stemma:ground"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "PicoBlade battery socket",
+      "orientation": "Component side up; USB-C at top; contacts left to right.",
+      "pins": [
+        {
+          "pin": "+",
+          "gpio": "VBAT",
+          "functions": "1S LiPo / 4.2 V maximum",
+          "voltage_max": 4.2,
+          "contact_id": "battery:positive"
+        },
+        {
+          "pin": "\u2212",
+          "gpio": "GND",
+          "functions": "Battery return",
+          "contact_id": "battery:negative"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "sources": [
+    {
+      "title": "ProS3 u.FL connector order (pinout card)",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/ProS3_uFL_Pin_Reference.png",
+      "asset_id": "source-pros3-ufl-pinout"
+    },
+    {
+      "title": "ProS3 STEMMA and battery circuits",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-pros3.pdf",
+      "asset_id": "source-pros3-schematic"
+    }
+  ],
+  "illustration": {
+    "asset_id": "photo-pros3-ufl",
+    "rotate": 90,
+    "viewport": [
+      95,
+      228,
+      870,
+      505
+    ],
+    "box": [
+      240,
+      95,
+      312,
+      210
+    ],
+    "caption": "Adafruit"
+  }
+}

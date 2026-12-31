@@ -1,0 +1,437 @@
+{
+  "id": "huzzah32-3591",
+  "title": "Adafruit HUZZAH32 Feather (3591)",
+  "subtitle": "ESP32 \u00b7 PID 3591 \u00b7 pre-soldered Feather headers",
+  "order": 1100,
+  "status": "mapped",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "4.2 LE + Classic",
+    "radio_802154": "None",
+    "usb": "UART bridge",
+    "adc": "13 inputs \u00b7 12-bit \u00b7 range Unvalidated \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "cpu": "2x LX6",
+    "ram": "520 KB",
+    "flash": "4 MB",
+    "extras": "PCB antenna; two DAC outputs; pre-soldered headers",
+    "sources": [
+      {
+        "title": "Adafruit HUZZAH32 PID 3591",
+        "url": "https://www.adafruit.com/product/3591"
+      },
+      {
+        "title": "Adafruit HUZZAH32 pinouts",
+        "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+      },
+      {
+        "title": "Espressif ESP32 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "4.2 LE + Classic",
+      "radio_802154": "None",
+      "cpu": "2x LX6",
+      "ram": "520 KB",
+      "flash": "4 MB",
+      "usb": "UART bridge",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [],
+    "readiness": "Ready",
+    "identity_status": "confirmed model; PCB revision not recorded",
+    "capability_status": "valid",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "Micro-USB; no native host/OTG."
+      ],
+      "adc": [
+        "Header inputs A0\u2013A12. A13/GPIO35 connects to the VBAT divider and is excluded. ADC2 is unavailable while Wi-Fi runs; allowable range depends on attenuation."
+      ],
+      "battery": [
+        "Single-cell LiPo; JST connector."
+      ],
+      "cpu": [
+        "Xtensa; up to 240 MHz."
+      ],
+      "ram": [
+        "SRAM; no PSRAM."
+      ],
+      "flash": [
+        "SPI."
+      ],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "huzzah32-3591",
+    "title": "Adafruit HUZZAH32 Feather (3591)",
+    "bench_item_ids": [
+      "bench_item_huzzah32_3591"
+    ],
+    "sku": "SKU-014",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Ready",
+    "product_url": "https://www.adafruit.com/product/3591"
+  },
+  "family": "esp-xtensa-legacy",
+  "notes": [
+    "The header RX/TX pair is separate from the USB serial bridge.",
+    "SDA and SCL require external pull-up resistors."
+  ],
+  "photo": {
+    "asset_id": "photo-huzzah32-3591",
+    "url": "https://cdn-shop.adafruit.com/970x728/3591-09.jpg",
+    "credit": "Adafruit Industries",
+    "source_kind": "manufacturer",
+    "caption": "Component side up; Micro-USB at top.",
+    "rotate": 90,
+    "image_size": [
+      970,
+      728
+    ]
+  },
+  "layout": "dual",
+  "orientation": "Component side up; Micro-USB at top; antenna at bottom. Right header begins four pin pitches below left.",
+  "right_offset": 4,
+  "sources": [
+    {
+      "title": "Adafruit HUZZAH32 PrettyPins",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-HUZZAH32-ESP32-Feather-PCB/master/Adafruit%20HUZZAH32%20ESP32%20Feather%20Pinout.pdf",
+      "asset_id": "source-huzzah32-pinout-pdf"
+    },
+    {
+      "title": "Adafruit HUZZAH32 pinouts",
+      "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+    },
+    {
+      "title": "Espressif ESP32 boot configuration",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+    }
+  ],
+  "pin1_contacts": [],
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-huzzah32-pinout-pdf"
+      }
+    ],
+    "notes": [
+      "Physical order checked against Adafruit PrettyPins and product 3591 photograph. Board-default SPI uses SCK=5, MOSI=18, MISO=19; GPIO-matrix defaults differ from native peripheral mux labels."
+    ]
+  },
+  "electrical": {
+    "logic_voltage": 3.3,
+    "gpio_5v_tolerant": false,
+    "statement": "Digital GPIO: 0\u20133.3 V. GPIO is not 5 V tolerant.",
+    "sources": [
+      {
+        "title": "Adafruit HUZZAH32 pinouts",
+        "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+      }
+    ]
+  },
+  "left": [
+    {
+      "pin": "RST",
+      "gpio": "CHIP_EN",
+      "functions": "Reset: pull low",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "3V",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "left:2",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "NC",
+      "gpio": "NC",
+      "functions": "Not connected",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "A0",
+      "gpio": "GPIO26",
+      "functions": "ADC2_CH9 / DAC2",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "A1",
+      "gpio": "GPIO25",
+      "functions": "ADC2_CH8 / DAC1",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "A2",
+      "gpio": "GPIO34",
+      "functions": "ADC1_CH6 / Input only",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "A3",
+      "gpio": "GPIO39",
+      "functions": "ADC1_CH3 / Input only",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "A4",
+      "gpio": "GPIO36",
+      "functions": "ADC1_CH0 / Input only",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "A5",
+      "gpio": "GPIO4",
+      "functions": "ADC2_CH0 / Touch0",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "SCK",
+      "gpio": "GPIO5",
+      "functions": "SPI SCK / Boot strap",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "MO",
+      "gpio": "GPIO18",
+      "functions": "SPI MOSI",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "MI",
+      "gpio": "GPIO19",
+      "functions": "SPI MISO",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "RX",
+      "gpio": "GPIO16",
+      "functions": "UART RX",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "TX",
+      "gpio": "GPIO17",
+      "functions": "UART TX",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO21",
+      "functions": "Digital I/O",
+      "contact_id": "left:16"
+    }
+  ],
+  "right": [
+    {
+      "pin": "BAT",
+      "gpio": "VBAT",
+      "functions": "LiPo battery positive",
+      "contact_id": "right:1",
+      "voltage_max": 4.2
+    },
+    {
+      "pin": "EN",
+      "gpio": "REG_EN",
+      "functions": "Regulator enable: pull low to disable",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "USB",
+      "gpio": "VBUS",
+      "functions": "USB supply",
+      "contact_id": "right:3",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO13",
+      "functions": "ADC2_CH4 / Touch4 / Red LED",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO12",
+      "functions": "ADC2_CH5 / Touch5 / Boot strap",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "27",
+      "gpio": "GPIO27",
+      "functions": "ADC2_CH7 / Touch7",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "33",
+      "gpio": "GPIO33",
+      "functions": "ADC1_CH5 / Touch8",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "15",
+      "gpio": "GPIO15",
+      "functions": "ADC2_CH3 / Touch3 / Boot strap",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "32",
+      "gpio": "GPIO32",
+      "functions": "ADC1_CH4 / Touch9",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "14",
+      "gpio": "GPIO14",
+      "functions": "ADC2_CH6 / Touch6",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "SCL",
+      "gpio": "GPIO22",
+      "functions": "I2C SCL",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "SDA",
+      "gpio": "GPIO23",
+      "functions": "I2C SDA",
+      "contact_id": "right:12"
+    }
+  ],
+  "extras": [
+    "GPIO35/A13 senses VBAT through a divider; it is not a header input."
+  ],
+  "callouts": [
+    {
+      "id": "reset",
+      "kind": "control",
+      "contacts": [
+        "left:1"
+      ],
+      "text": "RST low resets the ESP32.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "regulator-enable",
+      "kind": "control",
+      "contacts": [
+        "right:2"
+      ],
+      "text": "EN low disables the 3.3 V regulator.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "gpio12-strap",
+      "kind": "boot",
+      "contacts": [
+        "right:5"
+      ],
+      "text": "GPIO12 must remain low during boot; external circuitry must not defeat its pull-down.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "adc2-wifi",
+      "kind": "conflict",
+      "contacts": [
+        "left:5",
+        "left:6",
+        "left:10",
+        "right:4",
+        "right:5",
+        "right:6",
+        "right:8",
+        "right:10"
+      ],
+      "text": "ADC2 analog reads are unavailable while Wi-Fi runs.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "input-only",
+      "kind": "note",
+      "contacts": [
+        "left:7",
+        "left:8",
+        "left:9"
+      ],
+      "text": "A2, A3 and A4 are input-only GPIO.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "red-led",
+      "kind": "conflict",
+      "contacts": [
+        "right:4"
+      ],
+      "text": "GPIO13 also drives the onboard red LED.",
+      "sources": [
+        {
+          "title": "Adafruit HUZZAH32 pinouts",
+          "url": "https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/pinouts"
+        }
+      ]
+    },
+    {
+      "id": "sdio-boot-straps",
+      "kind": "boot",
+      "contacts": [
+        "left:11",
+        "right:8"
+      ],
+      "text": "GPIO5 and GPIO15 latch SDIO slave timing at reset. GPIO15 low also silences boot messages on UART0.",
+      "sources": [
+        {
+          "title": "Espressif ESP32 boot configuration",
+          "url": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+        }
+      ]
+    }
+  ],
+  "connector": "Micro-USB",
+  "bottom_connector": "Antenna"
+}

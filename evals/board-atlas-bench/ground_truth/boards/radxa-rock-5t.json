@@ -1,0 +1,115 @@
+{
+  "id": "radxa-rock-5t",
+  "title": "Radxa ROCK 5T",
+  "subtitle": "12 GB purchase identity \u00b7 exact PCB revision and memory option pending",
+  "order": 1134,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11a/b/g/n/ac/ax) \u00b7 2.4/5 GHz",
+    "bluetooth": "5.2 LE",
+    "radio_802154": "Unvalidated",
+    "usb": "Unvalidated",
+    "adc": "1 input \u00b7 resolution Unvalidated \u00b7 range Unvalidated \u00b7 Exposed",
+    "battery": "RTC only",
+    "display": "None",
+    "cpu": "4x Cortex-A76 + 4x Cortex-A55",
+    "ram": "Unvalidated",
+    "flash": "Removable",
+    "extras": "Dual 2.5GbE; 5525 DC input 9\u201320 V (12 V recommended); PCIe/M.2; RTC battery connector; 40-pin header",
+    "sources": [
+      {
+        "title": "Radxa ROCK 5T product brief",
+        "url": "https://dl.radxa.com/rock5/5t/docs/radxa_rock5t_product_brief.pdf",
+        "asset_id": "source-radxa-rock5t-product-brief"
+      },
+      {
+        "title": "Radxa ROCK 5T schematic",
+        "url": "https://dl.radxa.com/rock5/5t/docs/hw/radxa_rock5t_schematic_v1.2_20250109.pdf",
+        "asset_id": "source-radxa-rock5t-schematic"
+      },
+      {
+        "title": "Radxa ROCK 5T product introduction",
+        "url": "https://radxa.com/products/rock5/rock5t/"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4/5 GHz",
+      "bluetooth": "5.2 LE",
+      "radio_802154": "Unvalidated",
+      "usb": "Unvalidated",
+      "adc": "Exposed",
+      "battery": "RTC only",
+      "display": "None",
+      "cpu": "4x Cortex-A76 + 4x Cortex-A55",
+      "ram": "Unvalidated",
+      "flash": "Removable"
+    },
+    "record_notes": [
+      "Lab ledger identifies a 12 GB ROCK 5T purchase; Radxa's product brief confirms the ROCK 5T family and its interfaces but contains differing memory-option lists.",
+      "Do not infer a manufacturer-documented 12 GB configuration solely from that brief; fitted memory, eMMC and PCB revision remain unresolved.",
+      "Catalog-only: the complete 40-pin header pinout and exact hardware revision have not been transcribed; the ADC capability is limited to one header ADC."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed ROCK 5T purchase identity; 12 GB from Lab ledger, PCB revision and fitted memory/eMMC unresolved",
+    "capability_status": "partial or unresolved; inspect record notes",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB-C OTG/HOST and USB-A port modes are not fully transcribed."
+      ],
+      "adc": [],
+      "battery": [],
+      "cpu": [],
+      "ram": [
+        "Lab ledger records 12 GB; manufacturer capacity, fitted memory/eMMC and PCB revision are unconfirmed."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "radxa-rock-5t",
+    "title": "Radxa ROCK 5T",
+    "bench_item_ids": [
+      "bench_item_radxa_rock_5t"
+    ],
+    "sku": "SKU-031",
+    "category": "electronics.sbc",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://radxa.com/products/rock5/rock5t/"
+  },
+  "family": "linux-sbc",
+  "photo": {
+    "asset_id": "photo-radxa-rock5t",
+    "url": "https://radxa.com/rock5/rock_5t/banner_rock5t.webp",
+    "credit": "Radxa",
+    "source_kind": "manufacturer",
+    "caption": "ROCK 5T top-down manufacturer product photograph; board orientation and connectors are representative, not a complete pinout.",
+    "rotate": 0,
+    "image_size": [
+      1200,
+      900
+    ],
+    "identity_disclosure": "ROCK 5T image; owned memory/revision unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-radxa-rock5t-product-brief"
+      },
+      {
+        "asset_id": "source-radxa-rock5t-schematic"
+      },
+      {
+        "asset_id": "photo-radxa-rock5t"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "id": "xiao-rp2040",
+  "title": "XIAO RP2040",
+  "subtitle": "Seeed Studio \u00b7 Standard 14-pin board \u00b7 RP2040",
+  "orientation": "Component side up; USB-C at top. Rows read from top to bottom.",
+  "connector": "USB-C",
+  "left": [
+    {
+      "pin": "D0",
+      "gpio": "GPIO26",
+      "functions": "A0 / ADC0",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "D1",
+      "gpio": "GPIO27",
+      "functions": "A1 / ADC1",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "D2",
+      "gpio": "GPIO28",
+      "functions": "A2 / ADC2",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "D3",
+      "gpio": "GPIO29",
+      "functions": "A3 / ADC3",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "D4",
+      "gpio": "GPIO6",
+      "functions": "I2C1 SDA",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "D5",
+      "gpio": "GPIO7",
+      "functions": "I2C1 SCL",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "D6",
+      "gpio": "GPIO0",
+      "functions": "UART0 TX",
+      "contact_id": "left:7"
+    }
+  ],
+  "right": [
+    {
+      "pin": "5V",
+      "gpio": "VBUS",
+      "functions": "USB 5 V",
+      "contact_id": "right:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "3V3",
+      "gpio": "3V3",
+      "functions": "3.3 V output",
+      "contact_id": "right:3",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "D10",
+      "gpio": "GPIO3",
+      "functions": "SPI0 MOSI",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "D9",
+      "gpio": "GPIO4",
+      "functions": "SPI0 MISO",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "D8",
+      "gpio": "GPIO2",
+      "functions": "SPI0 SCK",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "D7",
+      "gpio": "GPIO1",
+      "functions": "UART0 RX",
+      "contact_id": "right:7"
+    }
+  ],
+  "notes": [
+    "All 11 exposed GPIO support PWM; D0-D3 are analog inputs.",
+    "Bootloader: hold BOOT (B) while connecting USB; RESET (R) restarts the board.",
+    "VBUS connects to USB 5 V."
+  ],
+  "extras": [
+    "RGB LED: data GPIO12, power enable GPIO11. Discrete RGB: R=17, G=16, B=25 (active low).",
+    "Rear test pads include SWDIO and SWCLK. Standard XIAO RP2040, not Plus."
+  ],
+  "sources": [
+    {
+      "title": "Seeed pin map and hardware overview",
+      "url": "https://wiki.seeedstudio.com/XIAO-RP2040/"
+    },
+    {
+      "title": "Seeed XIAO RP2040 schematic v1.3",
+      "url": "https://files.seeedstudio.com/wiki/XIAO-RP2040/res/Seeed-Studio-XIAO-RP2040-v1.3.pdf"
+    },
+    {
+      "title": "RP2040 datasheet: GPIO6/7 are I2C1 (corrects Seeed controller label)",
+      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+      "short": "RP2040 datasheet - I2C pinmux"
+    }
+  ],
+  "order": 60,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://files.seeedstudio.com/wiki/XIAO-RP2040/img/xiao-rp2040-pre.jpg",
+    "credit": "Seeed Studio",
+    "description": "Actual XIAO RP2040 with white shield sticker and both lower buttons; white background.",
+    "viewport": [
+      399,
+      137,
+      1001,
+      898
+    ],
+    "asset_id": "photo-xiao-rp2040",
+    "rotate": 0,
+    "caption": "Component side up; USB connector at top.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "cpu": "2x Cortex-M0+",
+    "ram": "264 KB",
+    "flash": "2 MB",
+    "usb": "OTG FS",
+    "adc": "4 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "Input only",
+    "display": "None",
+    "extras": "8 PIO state machines.",
+    "sources": [
+      {
+        "title": "Seeed XIAO RP2040 specifications and power cautions",
+        "url": "https://wiki.seeedstudio.com/XIAO-RP2040/"
+      },
+      {
+        "title": "Raspberry Pi RP2040 specifications",
+        "url": "https://www.raspberrypi.com/products/rp2040/"
+      },
+      {
+        "title": "Raspberry Pi RP2040 datasheet \u2014 ADC",
+        "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+        "asset_id": "source-rp2040-datasheet"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "cpu": "2x Cortex-M0+",
+      "ram": "264 KB",
+      "flash": "2 MB",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "Input only",
+      "display": "None"
+    },
+    "record_notes": [],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB-C connector."
+      ],
+      "adc": [
+        "GPIO26\u201329; fitted VREF: nominally 3.3 V."
+      ],
+      "battery": [
+        "No Li-ion charger. Battery supply must not coexist with USB."
+      ],
+      "cpu": [
+        "Up to 133 MHz."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "xiao-rp2040",
+    "title": "XIAO RP2040",
+    "bench_item_ids": [
+      "bench_item_xiao_rp2040"
+    ],
+    "sku": "SKU-044",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source:xiao-rp2040:xiao-rp2040-schematic-v1.3.pdf"
+      }
+    ]
+  },
+  "pin1_contacts": [],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Seeed pin map and hardware overview",
+        "url": "https://wiki.seeedstudio.com/XIAO-RP2040/"
+      }
+    ]
+  },
+  "family": "rp2"
+}

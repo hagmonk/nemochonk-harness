@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/5f220b17d27ed64873f22cde0dd593685387bd19/TTF/SourceSerif4SmText-Regular.ttf",
+    "sha256": "54379656e8fa22bfbb7a783f8fe4269c9ae4eb966c1c3fcb17ee3b50cba95813",
+    "bytes": 262532,
+    "filename": "SourceSerif4SmText-Regular.ttf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/5f220b17d27ed64873f22cde0dd593685387bd19/TTF/SourceSerif4SmText-It.ttf",
+    "sha256": "74963111a9dc458611e6eaa62a6bff8811855f67e015f91b728fb52567020c5e",
+    "bytes": 188964,
+    "filename": "SourceSerif4SmText-It.ttf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/5f220b17d27ed64873f22cde0dd593685387bd19/TTF/SourceSerif4-Bold.ttf",
+    "sha256": "7cf4f4e1ad74f45058d5bc61716b82560442fbdcd9d3654d2dea96bf6c683d86",
+    "bytes": 271568,
+    "filename": "SourceSerif4-Bold.ttf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/5f220b17d27ed64873f22cde0dd593685387bd19/LICENSE.md",
+    "sha256": "c21d7293d87b6d7ab1d0229a2f55b77f33a7613a6a4e66f6693d68d7d8d09464",
+    "bytes": 4491,
+    "filename": "source-serif-LICENSE.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/TTF/SourceSans3-Regular.ttf",
+    "sha256": "4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f",
+    "bytes": 431196,
+    "filename": "SourceSans3-Regular.ttf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/TTF/SourceSans3-Semibold.ttf",
+    "sha256": "a3f4f8dcf343a8f24dc61951de93f3ba1558b15cd250ba24af8a40e957081b7d",
+    "bytes": 425904,
+    "filename": "SourceSans3-Semibold.ttf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/LICENSE.md",
+    "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328",
+    "bytes": 4486,
+    "filename": "source-sans-LICENSE.md"
+  }
+]

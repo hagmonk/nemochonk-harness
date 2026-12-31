@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "diagram-pizero2w-pads": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero2-pad-diagram.png",
+      "sha256": "46859f2d2d9bc25b3036990332e77c97ca9dcd038fc637206565eaf5395d2a68",
+      "bytes": 77040,
+      "media_type": "image/png",
+      "filename": "zero2-pad-diagram.png",
+      "kind": "manufacturer pin diagram",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "diagram-rock5bp-overview": {
+      "url": "https://docs.radxa.com/img/rock5b/rock5b-plus-overview.webp",
+      "sha256": "b524e20115b66748d27094437463ad84567ef9daad55fd20ac2d421618ca737a",
+      "bytes": 402631,
+      "media_type": "image/jpeg",
+      "filename": "rock5b-plus-overview.jpg",
+      "kind": "manufacturer annotated board diagram",
+      "credit": "Radxa"
+    },
+    "photo-attiny2313a-pu": {
+      "url": "https://cdn-learn.adafruit.com/assets/assets/000/006/813/medium800/tools_attiny2313dip.jpg?1396842803",
+      "sha256": "5f30b17231d1b2bad30f40e3f00adb6eb5e3ebeff0de97d01cb7948f1bd10519",
+      "bytes": 21042,
+      "media_type": "image/jpeg",
+      "filename": "tools_attiny2313dip.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-esp32c6-devkitc-1-n8": {
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-isometric_v1.2.png",
+      "sha256": "8c1a2f1831ffcddbe5f5be22ebedf6270035bf886bf5d6ed590ee482cc9469be",
+      "bytes": 28657,
+      "media_type": "image/jpeg",
+      "filename": "esp32-c6-devkitc-1-isometric_v1.2.jpg",
+      "kind": "board photograph",
+      "credit": "Espressif Systems"
+    },
+    "photo-feather-esp32s3": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5323-07.jpg",
+      "sha256": "9ee0c0e33557b5ceced11085ef9f3697cf5638e9230c57f95cbad824627e6179",
+      "bytes": 163284,
+      "media_type": "image/jpeg",
+      "filename": "5323-07.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-pi4b": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/4-model-b.jpg",
+      "sha256": "4e96efed64f2734bf0c89174dd07482cad77872efad8f937b5db21073cd1b35c",
+      "bytes": 108649,
+      "media_type": "image/jpeg",
+      "filename": "4-model-b.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pi5": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/5.jpg",
+      "sha256": "a42698ade54488af7d6a22da0ba4d8cb768b2c8ba4c3aa0105d0747ee65c917e",
+      "bytes": 135551,
+      "media_type": "image/jpeg",
+      "filename": "5.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pi5-poe": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/poe.jpg",
+      "sha256": "bb0f4d4c4adf2b6734511bf4db641a4a54d73aeee0cf5e241f9fe8f3d49e0f6f",
+      "bytes": 78003,
+      "media_type": "image/jpeg",
+      "filename": "poe.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pico-2-h": {
+      "url": "https://cdn-shop.adafruit.com/970x728/6328-00.jpg",
+      "sha256": "15e650f539169ce8a341e9e7f77e40ae9e599860dcea5b454002fb6ef52d593b",
+      "bytes": 77176,
+      "media_type": "image/jpeg",
+      "filename": "6328-00.jpg",
+      "kind": "board photograph",
+      "credit": "Adafruit Industries"
+    },
+    "photo-pizero2w": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero-2-w.jpg",
+      "sha256": "a26df6fb75067347a2868de6efd070fb5775b625cb903488892565cdaf0ae3ff",
+      "bytes": 85892,
+      "media_type": "image/jpeg",
+      "filename": "zero-2-w.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pizerow": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/images/zero-w.jpg",
+      "sha256": "791d367d54b6a21a742aad57a65435cb4cffe8f2a42ead3bffa3a3117c4f18d2",
+      "bytes": 83700,
+      "media_type": "image/jpeg",
+      "filename": "zero-w.jpg",
+      "kind": "manufacturer photograph",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "photo-pros3-ufl": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5749-05.jpg",
+      "sha256": "f8be491cce2b61a5cef94cf17d21a7e7b6ab9bd0b377f1e4554f3923ad2f295f",
+      "bytes": 161424,
+      "media_type": "image/jpeg",
+      "filename": "photo-pros3-ufl.jpg",
+      "kind": "photo"
+    },
+    "photo-raytac_mdbt50q_cx": {
+      "url": "https://raytac.com/tw/upload/catalog_b/494caad4ce8bc556da7281928b60b202.jpg",
+      "sha256": "1fd510b1883ca633e7d58493adbf76693bc074b2079ca5d22b1fca3887b4fc76",
+      "bytes": 173653,
+      "media_type": "image/jpeg",
+      "filename": "494caad4ce8bc556da7281928b60b202.jpg",
+      "kind": "board photograph",
+      "credit": "Raytac Corporation"
+    },
+    "photo-rock5bp": {
+      "url": "https://radxa.com/rock5/rock_5b%2B/banner_rock5bp.webp",
+      "sha256": "76a5d963e149838653cad079bb09b705fcb6a30dbcd5080b7cc18de676ada01d",
+      "bytes": 63103,
+      "media_type": "image/jpeg",
+      "filename": "banner_rock5bp.jpg",
+      "kind": "board photograph",
+      "credit": "Radxa product photograph"
+    },
+    "photo-tinys3": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5398-05.jpg",
+      "sha256": "22a065cd9ab919cbf109683655d6c13c515e66a6c29efc56b58c95ff48ef3a96",
+      "bytes": 171935,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-rear": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5398-04.jpg",
+      "sha256": "143d33d2f83653db07349dff1e54c121c2ed7a4d807c7ecfad23fb1ea71b003a",
+      "bytes": 128347,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-rear.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-ufl": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5747-04.jpg",
+      "sha256": "9865a79458d64fc282cbd51e5ee05cf1ee44bbdf621c70a83238b0a444b0365f",
+      "bytes": 193504,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-ufl.jpg",
+      "kind": "photo"
+    },
+    "photo-tinys3-ufl-rear": {
+      "url": "https://cdn-shop.adafruit.com/970x728/5747-02.jpg",
+      "sha256": "3e7b43f5ca3c60cd8b348444ce0ff11adc3193af6ca3c7da21f0f71fc1cd6fe5",
+      "bytes": 159097,
+      "media_type": "image/jpeg",
+      "filename": "photo-tinys3-ufl-rear.jpg",
+      "kind": "photo"
+    },
+    "photo-xiao-esp32c3": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/board-pic.png",
+      "sha256": "22214fb2533871d21ba0b7f8ecfe011c17ae17822082d7840da8fb58fe5dbdb1",
+      "bytes": 40433,
+      "media_type": "image/jpeg",
+      "filename": "board-pic.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "photo-xiao-esp32c6": {
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/xiaoc6.jpg",
+      "sha256": "e3c39660ef3b6135807faa836fad6531a89b55f3c391313ddd4a5aa993343ede",
+      "bytes": 65846,
+      "media_type": "image/jpeg",
+      "filename": "xiaoc6.jpg",
+      "kind": "board photograph",
+      "credit": "Seeed Studio"
+    },
+    "source-attiny2313a-datasheet": {
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf",
+      "sha256": "4bf079a9b9831fdcf3f44536597225315770673d990b5be06db4bcfb8a27401a",
+      "bytes": 2134,
+      "media_type": "application/pdf",
+      "filename": "doc8246.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Microchip"
+    },
+    "source-bcm2711-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+      "sha256": "39eefa135297ee2cc96b82fb3a241a26fec7bd3112f8f668a8c99f8aefe8f796",
+      "bytes": 2412,
+      "media_type": "application/pdf",
+      "filename": "bcm2711-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-bcm2835-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+      "sha256": "2261a08d54d2be7ec30831dc91ff8c639565fd9144fc62d4bc0ea04444047618",
+      "bytes": 2708,
+      "media_type": "application/pdf",
+      "filename": "bcm2835-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-esp32-c6-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+      "sha256": "fcb650e518f18986bb08fb1fa28037092d47255692f08fc801ad0ef77deb9c5e",
+      "bytes": 2460,
+      "media_type": "application/pdf",
+      "filename": "esp32-c6_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32-s3-soc-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "sha256": "960c016d6152814ab2f2032aae3319d4040aed99e250cc7efed4be7eb7aa8f46",
+      "bytes": 3385,
+      "media_type": "application/pdf",
+      "filename": "esp32-s3_datasheet_en.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Espressif Systems"
+    },
+    "source-esp32c6-devkitc-pinout": {
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-pin-layout.png",
+      "sha256": "5b6a8e82835b95158eabf946d3b2ab7fe3d2bbc77acec43c03e62b8c38d34841",
+      "bytes": 136947,
+      "media_type": "image/jpeg",
+      "filename": "esp32-c6-devkitc-1-pin-layout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source-feather-esp32s3-pdf": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/main/Adafruit%20Feather%20ESP32-S3%20Pinout.pdf",
+      "sha256": "f9fa9682860591e1f35091f16beb3a2e6ec0284fdf3567a10800495b0391e6d5",
+      "bytes": 2421,
+      "media_type": "application/pdf",
+      "filename": "Adafruit Feather ESP32-S3 Pinout.pdf",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-feather-esp32s3-sch": {
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/main/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.sch",
+      "sha256": "b71cdf533f043c30c1b8ab87d476214c6a857b4f92245debe98694e88a69d398",
+      "bytes": 346572,
+      "media_type": "application/xml",
+      "filename": "Adafruit ESP32-S3 8MB No PSRAM.sch",
+      "kind": "manufacturer design source",
+      "credit": "adafruit"
+    },
+    "source-pi-gpio-on-raspberry-pi": {
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+      "sha256": "6867ef1baafbb3be2c96b82266ba04c4344e09aad3c6276d588adeec24560b04",
+      "bytes": 6940,
+      "media_type": "text/plain",
+      "filename": "gpio-on-raspberry-pi.adoc",
+      "kind": "manufacturer documentation source",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-pi4-schematic": {
+      "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf",
+      "sha256": "83407ff12a00d878944801746338ed8482244629642e761a168b313ead94c78a",
+      "bytes": 2436,
+      "media_type": "application/pdf",
+      "filename": "raspberry-pi-4-reduced-schematics.pdf",
+      "kind": "manufacturer reference",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-pico2-datasheet": {
+      "filename": "pico2-datasheet.pdf",
+      "url": "https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf",
+      "sha256": "be19bacf297a9ae98fc944b6618504a198f68a5201284c0eaafe1ecf8db79041",
+      "bytes": 2379,
+      "media_type": "application/pdf",
+      "kind": "source"
+    },
+    "source-pros3-footprint": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/footprints/ProS3_TH.kicad_mod",
+      "sha256": "820f6c9ec38c50b6db0a86d9091ab9f02c07848eade7f0b676b861618d81770e",
+      "bytes": 8995,
+      "media_type": "text/plain",
+      "filename": "ProS3_TH.kicad_mod",
+      "kind": "source"
+    },
+    "source-pros3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-pros3.pdf",
+      "sha256": "4c9021d390b3726f901cc586eb54d46e22adde1907710551c182148f774685a9",
+      "bytes": 146894,
+      "media_type": "application/pdf",
+      "filename": "schematic-pros3.pdf",
+      "kind": "source"
+    },
+    "source-pros3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/ProS3.kicad_sym",
+      "sha256": "a9b7a9f1c35880c9b9929c6496ff93ad0caa659678535d57308972077be698dd",
+      "bytes": 6909,
+      "media_type": "text/plain",
+      "filename": "ProS3.kicad_sym",
+      "kind": "source"
+    },
+    "source-pros3-ufl-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/ProS3_uFL_Pin_Reference.png",
+      "sha256": "de7deb136c436eee13b00ad80c3af5ffadb7470bd4a4be547151c6e2855a9ebc",
+      "bytes": 389624,
+      "media_type": "image/jpeg",
+      "filename": "ProS3_uFL_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-rock5bp-schematic": {
+      "url": "https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock5bp_v1.2_schematic.pdf",
+      "sha256": "99cb0558af9e813d374c4f23f4fccd44d4fa3de0a8221c4a6e25c19a608e0c59",
+      "bytes": 2631,
+      "media_type": "application/pdf",
+      "filename": "radxa_rock5bp_v1.2_schematic.pdf",
+      "kind": "manufacturer schematic",
+      "credit": "Radxa"
+    },
+    "source-rp1-peripherals": {
+      "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+      "sha256": "c56ae709969cb0581aab2afc837f16b37ffaf7f6616521aa4febcdeab10a9b29",
+      "bytes": 2443,
+      "media_type": "application/pdf",
+      "filename": "rp1-peripherals.pdf",
+      "kind": "manufacturer datasheet",
+      "credit": "Raspberry Pi Ltd"
+    },
+    "source-tinys3-footprint": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/footprints/TinyS3.kicad_mod",
+      "sha256": "f09135969f3fe2299252389ca0f0e46cf9563496e5e70de2452903bc122e406a",
+      "bytes": 7060,
+      "media_type": "text/plain",
+      "filename": "TinyS3.kicad_mod",
+      "kind": "source"
+    },
+    "source-tinys3-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_Pin_Reference.png",
+      "sha256": "a05cafb4ddc13845809460220bf6c7e1ddea83623bedefaabd5a1613e763ce43",
+      "bytes": 336039,
+      "media_type": "image/jpeg",
+      "filename": "TinyS3_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-tinys3-schematic": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-tinys3.pdf",
+      "sha256": "b43aed7df3f43b1cd8ab8345a7c181764fe693d2e202c5e2c93068f7ceea9f45",
+      "bytes": 2556,
+      "media_type": "application/pdf",
+      "filename": "schematic-tinys3.pdf",
+      "kind": "source"
+    },
+    "source-tinys3-symbol": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/TinyS3.kicad_sym",
+      "sha256": "6f94bd8207f285869ab460b8eaa73c5e716a33e7f663e076dcb7b833ae2907ee",
+      "bytes": 4892,
+      "media_type": "text/plain",
+      "filename": "TinyS3.kicad_sym",
+      "kind": "source"
+    },
+    "source-tinys3-ufl-pinout": {
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_uFL_Pin_Reference.png",
+      "sha256": "6f25c466a869f79b6a3cee795578e96ee463d8b9be09a1256a3ec7273a5e433f",
+      "bytes": 338623,
+      "media_type": "image/jpeg",
+      "filename": "TinyS3_uFL_Pin_Reference.jpg",
+      "kind": "source"
+    },
+    "source-xiao-esp32c3-pinout": {
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/XIAO_ESP32-C3_front_pinout.png",
+      "sha256": "2173b912e77ff767238ec544b9a510ead5b95892bb90cd7c4ebdcd12d3764925",
+      "bytes": 476658,
+      "media_type": "image/jpeg",
+      "filename": "XIAO_ESP32-C3_front_pinout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source-xiao-esp32c6-pinout": {
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/XIAO_ESP32-C6_front_pinout.png",
+      "sha256": "a18e015ffda0ba92722f86182fd0d98c5cae2024f92a585721006d23a27896b5",
+      "bytes": 517177,
+      "media_type": "image/jpeg",
+      "filename": "XIAO_ESP32-C6_front_pinout.jpg",
+      "kind": "manufacturer reference"
+    },
+    "source:pico-2-h:pico2-pinout.pdf": {
+      "url": "https://datasheets.raspberrypi.com/pico/Pico-2-Pinout.pdf",
+      "sha256": "89c795cca85382745fff26e8e3ec3cd5e552555445237dd3bc168512399302a0",
+      "bytes": 2386,
+      "media_type": "application/pdf",
+      "filename": "pico2-pinout.pdf",
+      "kind": "source"
+    },
+    "source:raytac_mdbt50q_cx:raytac-mdbt50q-cx40-spec.pdf": {
+      "url": "https://www.raytac.com/document/act.php?act=1&index_id=89",
+      "sha256": "49926ba30ce0c985aa8a34db4069c81bbe70a42c9c24b1bbe2e3eb4a39014143",
+      "bytes": 2304,
+      "media_type": "application/pdf",
+      "filename": "raytac-mdbt50q-cx40-spec.pdf",
+      "kind": "source"
+    }
+  }
+}

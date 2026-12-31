@@ -1,0 +1,71 @@
+{
+  "id": "pizerow-aux",
+  "title": "Raspberry Pi Zero W - Auxiliary connectors",
+  "subtitle": "Connector pin numbers and physical landmarks",
+  "orientation": "Component side up.",
+  "connectors": [
+    {
+      "name": "\"TV\" \u00b7 Composite video",
+      "orientation": "Component side up; two pads marked TV near RUN / camera connector. Square pad is signal; adjacent round pad is ground.",
+      "notes": [],
+      "pins": [
+        {
+          "pin": "square pad",
+          "gpio": "TV",
+          "functions": "Video signal",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "round pad",
+          "gpio": "GND",
+          "functions": "Video ground",
+          "contact_id": "pins:2"
+        }
+      ]
+    },
+    {
+      "name": "\"RUN\" \u00b7 Reset",
+      "orientation": "Component side up; two pads marked RUN at the GPIO pin-40 / camera end. Identify GND by continuity before wiring.",
+      "notes": [
+        "Momentarily connect RUN to GND to reset. Physical pad order is not established by the reduced schematic."
+      ],
+      "pins": [
+        {
+          "pin": "RUN",
+          "gpio": "RUN",
+          "functions": "Pull low to reset",
+          "contact_id": "pins:1"
+        },
+        {
+          "pin": "GND",
+          "gpio": "GND",
+          "functions": "Reset return",
+          "contact_id": "pins:2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi Official Magazine \u2014 add RCA output",
+      "url": "https://magazine.raspberrypi.com/articles/rca-pi-zero"
+    },
+    {
+      "title": "Pi ZeroW reduced schematic rev1.1",
+      "url": "https://pip.raspberrypi.com/documents/RP-008368-DS"
+    }
+  ],
+  "kind": "panels",
+  "board_id": "pizerow",
+  "order": 20,
+  "illustration": {
+    "asset_id": "photo-pizerow",
+    "box": [
+      170,
+      76,
+      452,
+      204
+    ],
+    "caption": "Component side up | Raspberry Pi"
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Auxiliary connector page v1",
+  "type": "object",
+  "required": [
+    "id",
+    "board_id",
+    "title",
+    "subtitle",
+    "order",
+    "kind",
+    "sources",
+    "orientation"
+  ],
+  "$defs": {
+    "contact": {
+      "type": "object",
+      "required": [
+        "contact_id",
+        "pin",
+        "gpio"
+      ],
+      "properties": {
+        "contact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gpio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functions": {
+          "type": "string"
+        },
+        "voltage_max": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Documented operating maximum in volts; not an absolute maximum."
+        },
+        "voltage_nominal": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Documented nominal rail voltage in volts."
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "asset_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "board_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "kind": {
+      "enum": [
+        "panels",
+        "ribbon",
+        "test_pads",
+        "overview"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    },
+    "orientation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(Component side up|Underside|Package top|Connector mating face)([;:,.]|$)"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "view_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "illustration": {
+      "type": "object",
+      "required": [
+        "asset_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caption": {
+          "type": "string"
+        },
+        "box": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number"
+          }
+        },
+        "rotate": {
+          "enum": [
+            0,
+            90,
+            180,
+            270
+          ]
+        },
+        "viewport": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "pins": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contact"
+      },
+      "minItems": 1
+    },
+    "connectors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "pins"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "orientation": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(Component side up|Underside|Package top|Connector mating face)([;:,.]|$)"
+          },
+          "pins": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/contact"
+            },
+            "minItems": 1
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "left"
+              ]
+            },
+            {
+              "required": [
+                "right"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "test_pads": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "contact_id",
+          "label",
+          "x_mm",
+          "y_mm",
+          "function"
+        ],
+        "properties": {
+          "contact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "x_mm": {
+            "type": "number"
+          },
+          "y_mm": {
+            "type": "number"
+          },
+          "function": {
+            "type": "string"
+          },
+          "voltage_nominal": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0,
+            "description": "Documented nominal rail voltage in volts."
+          },
+          "voltage_max": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0,
+            "description": "Documented operating maximum in volts; not an absolute maximum."
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "panels"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "connectors"
+        ],
+        "properties": {
+          "illustration": {
+            "required": [
+              "box"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "ribbon"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "pins",
+          "notes"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "test_pads"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "test_pads",
+          "illustration",
+          "view_note",
+          "notes"
+        ],
+        "properties": {
+          "notes": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "overview"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "illustration",
+          "notes"
+        ],
+        "properties": {
+          "illustration": {
+            "required": [
+              "caption"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

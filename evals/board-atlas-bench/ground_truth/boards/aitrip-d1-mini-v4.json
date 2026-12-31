@@ -1,0 +1,109 @@
+{
+  "id": "aitrip-d1-mini-v4",
+  "title": "AITRIP D1 Mini V4.0.0",
+  "subtitle": "Pinout pending",
+  "order": 1080,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "UART bridge",
+    "adc": "1 input \u00b7 10-bit \u00b7 range Unvalidated \u00b7 Exposed",
+    "battery": "Input only",
+    "display": "None",
+    "cpu": "1x L106",
+    "ram": "Unvalidated",
+    "flash": "Unvalidated",
+    "extras": "Unvalidated",
+    "sources": [
+      {
+        "title": "Espressif ESP8266EX datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf",
+        "asset_id": "source-esp8266ex-datasheet"
+      },
+      {
+        "title": "Original LOLIN D1 mini V4 reference; clone conformance unvalidated",
+        "url": "https://www.wemos.cc/en/latest/d1/d1_mini.html"
+      },
+      {
+        "title": "AITRIP D1 Mini V4.0.0",
+        "url": "https://www.amazon.com/dp/B0BKSKV54X"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "cpu": "1x L106",
+      "ram": "Unvalidated",
+      "flash": "Unvalidated",
+      "usb": "UART bridge",
+      "adc": "Exposed",
+      "battery": "Input only",
+      "display": "None"
+    },
+    "record_notes": [
+      "V4.0.0 and ESP-12F Type-C variants are included; their connector layouts are not established as identical."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "seller model/family only; hardware revision unvalidated",
+    "capability_status": "unvalidated",
+    "status": "unvalidated",
+    "identity_validity": "unvalidated",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB-C; bridge chip and board revision Unvalidated; no native host/OTG."
+      ],
+      "adc": [
+        "ESP8266 TOUT range: 0\u20131.0 V. Clone A0 divider population is Unvalidated."
+      ],
+      "battery": [
+        "No battery facility established."
+      ],
+      "cpu": [
+        "32-bit Xtensa; up to 160 MHz."
+      ],
+      "ram": [
+        "Documented connected-station SDK: less than 50 KB user heap/data, not physical SRAM capacity."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "aitrip-d1-mini-v4",
+    "title": "AITRIP D1 Mini V4.0.0",
+    "bench_item_ids": [
+      "bench_item_aitrip_d1_mini_v4"
+    ],
+    "sku": "SKU-001",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.amazon.com/dp/B0BKSKV54X"
+  },
+  "family": "esp-xtensa-legacy",
+  "photo": {
+    "asset_id": "photo-aitrip-d1-mini-v4",
+    "url": "https://m.media-amazon.com/images/I/71imDy7bwxL._AC_SL1500_.jpg",
+    "credit": "AITRIP",
+    "source_kind": "vendor",
+    "caption": "V4.0.0 component side; USB-C at top.",
+    "rotate": 90,
+    "image_size": [
+      1422,
+      1417
+    ],
+    "viewport": [
+      0,
+      0,
+      890,
+      645
+    ]
+  }
+}

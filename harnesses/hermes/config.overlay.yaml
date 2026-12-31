@@ -1,0 +1,57 @@
+# Hermes Agent portable overlay for NemoChonk-Nano behind nemochonk-proxy
+model:
+  provider: custom
+  default: nemochonk-paced
+  base_url: http://127.0.0.1:18080/v1
+
+fallback_providers: []
+
+compression:
+  enabled: true
+  threshold: 0.5
+  prepare_ahead: false
+
+file_read_max_chars: 24000
+tool_output:
+  max_bytes: 24000
+  max_lines: 2000
+
+delegation:
+  provider: ""
+  model: ""
+  reasoning_effort: low
+
+skills:
+  write_approval: true
+
+auxiliary:
+  compression:
+    model: nemochonk-compact
+    timeout: 300
+    extra_body:
+      reasoning_effort: low
+      reasoning_budget_tokens: 1024
+  vision:
+    model: nemochonk-fast
+    timeout: 300
+    extra_body:
+      reasoning_effort: high
+      reasoning_budget_tokens: 1536
+  title_generation:
+    model: nemochonk-compact
+    timeout: 300
+  web_extract:
+    model: nemochonk-compact
+    timeout: 300
+  approval:
+    model: nemochonk-compact
+    timeout: 300
+  mcp:
+    model: nemochonk-fast
+    timeout: 300
+  curator:
+    model: nemochonk-compact
+    timeout: 300
+  goal_judge:
+    model: nemochonk-compact
+    timeout: 300

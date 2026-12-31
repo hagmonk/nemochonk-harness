@@ -1,0 +1,94 @@
+{
+  "id": "aitrip-esp32-2432s028r",
+  "title": "AITRIP ESP32-2432S028R",
+  "subtitle": "Pinout pending",
+  "order": 1060,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Unvalidated",
+    "bluetooth": "Unvalidated",
+    "radio_802154": "Unvalidated",
+    "usb": "Unvalidated",
+    "adc": "Unvalidated",
+    "battery": "Unvalidated",
+    "display": "LCD 240x320 touch",
+    "cpu": "Unvalidated",
+    "ram": "Unvalidated",
+    "flash": "Unvalidated",
+    "extras": "Unvalidated",
+    "sources": [
+      {
+        "title": "AITRIP ESP32-2432S028R product",
+        "url": "https://www.amazon.com/dp/B0CLR7MQ91"
+      }
+    ],
+    "verified": "2026-09-08",
+    "compact": {
+      "wifi": "Unvalidated",
+      "bluetooth": "Unvalidated",
+      "radio_802154": "Unvalidated",
+      "cpu": "Unvalidated",
+      "ram": "Unvalidated",
+      "flash": "Unvalidated",
+      "usb": "Unvalidated",
+      "adc": "Unvalidated",
+      "battery": "Unvalidated",
+      "display": "LCD 240x320 touch"
+    },
+    "record_notes": [
+      "Seller model ESP32-2432S028R is established; physical clone/revision, display controller, USB bridge and populated memory remain unvalidated."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "seller model/family only; hardware revision unvalidated",
+    "capability_status": "unvalidated",
+    "status": "unvalidated",
+    "identity_validity": "unvalidated",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [],
+      "battery": [],
+      "cpu": [
+        "ESP32 family; populated variant Unvalidated."
+      ],
+      "ram": [],
+      "flash": [],
+      "display": [
+        "2.8-inch TFT."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "aitrip-esp32-2432s028r",
+    "title": "AITRIP ESP32-2432S028R",
+    "bench_item_ids": [
+      "bench_item_aitrip_esp32_2432s028r"
+    ],
+    "sku": "SKU-002",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.amazon.com/dp/B0CLR7MQ91"
+  },
+  "family": "esp-xtensa-legacy",
+  "photo": {
+    "asset_id": "photo-aitrip-esp32-2432s028r",
+    "url": "https://m.media-amazon.com/images/I/71ImcqzYaFL._AC_SL1500_.jpg",
+    "credit": "AITRIP",
+    "source_kind": "vendor",
+    "caption": "Display side; 2.8-inch resistive touchscreen.",
+    "rotate": 0,
+    "image_size": [
+      1500,
+      1272
+    ],
+    "viewport": [
+      35,
+      500,
+      1080,
+      1150
+    ]
+  }
+}

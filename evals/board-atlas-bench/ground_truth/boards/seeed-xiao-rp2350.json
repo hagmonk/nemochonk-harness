@@ -1,0 +1,123 @@
+{
+  "id": "seeed-xiao-rp2350",
+  "title": "Seeed Studio XIAO RP2350",
+  "subtitle": "SKU 102010550 \u00b7 RP2350 \u00b7 Pinout pending",
+  "order": 1137,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "OTG FS",
+    "adc": "4 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "cpu": "2x Cortex-M33 + 2x Hazard3",
+    "ram": "520 KB",
+    "flash": "2 MB",
+    "extras": "19 multifunction GPIO; 8 rear IO; RGB LED; battery management and direct battery-voltage measurement; secure boot; SGM40567 charger",
+    "sources": [
+      {
+        "title": "Seeed Studio XIAO RP2350 industrial product datasheet",
+        "url": "https://files.seeedstudio.com/Bazaar/product_pdf/102010550.pdf",
+        "asset_id": "source-seeed-xiao-rp2350-product-brief"
+      },
+      {
+        "title": "Seeed Studio XIAO RP2350 v1.0 schematic",
+        "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/res/Seeed-Studio-XIAO-RP2350-v1.0.pdf",
+        "asset_id": "source-seeed-xiao-rp2350-schematic"
+      },
+      {
+        "title": "Seeed Studio XIAO RP2350 pinout spreadsheet",
+        "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/res/XIAO-RP2350-pinout-sheet.xlsx",
+        "asset_id": "source-seeed-xiao-rp2350-pinout"
+      },
+      {
+        "title": "Raspberry Pi RP2350 datasheet",
+        "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+        "asset_id": "source-rp2350-datasheet"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None",
+      "cpu": "2x Cortex-M33 + 2x Hazard3",
+      "ram": "520 KB",
+      "flash": "2 MB"
+    },
+    "record_notes": [
+      "Lab ledger identifies XIAO RP2350 SKU 102010550; physical pin functions and the owned board revision remain unvalidated."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed Lab ledger SKU 102010550; historical July 2023 generic XIAO entry unresolved",
+    "capability_status": "partial or unresolved; inspect record notes",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "A0\u2013A3 mapping is sourced; owned PCB revision and shared battery measurement remain unconfirmed."
+      ],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "seeed-xiao-rp2350",
+    "title": "Seeed Studio XIAO RP2350",
+    "bench_item_ids": [
+      "bench_item_seeed_xiao_rp2350"
+    ],
+    "sku": "SKU-035",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html"
+  },
+  "family": "rp2",
+  "photo": {
+    "asset_id": "photo-seeed-xiao-rp2350",
+    "url": "https://files.seeedstudio.com/wiki/XIAO-RP2350/img/2-102010550%20XIAO%20RP2350-45font.jpg",
+    "credit": "Seeed Studio",
+    "source_kind": "manufacturer",
+    "caption": "XIAO RP2350 component side in the manufacturer product photograph; USB-C and stamped edge connections are visible.",
+    "rotate": 0,
+    "image_size": [
+      1400,
+      1050
+    ],
+    "identity_disclosure": "XIAO image; owned revision and pinout unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-seeed-xiao-rp2350-product-brief"
+      },
+      {
+        "asset_id": "source-seeed-xiao-rp2350-schematic"
+      },
+      {
+        "asset_id": "source-seeed-xiao-rp2350-pinout"
+      },
+      {
+        "asset_id": "source-rp2350-datasheet"
+      },
+      {
+        "asset_id": "photo-seeed-xiao-rp2350"
+      }
+    ]
+  }
+}

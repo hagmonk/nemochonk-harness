@@ -1,0 +1,243 @@
+{
+  "id": "xiao-esp32c3",
+  "title": "Seeed Studio XIAO ESP32C3",
+  "subtitle": "ESP32-C3 \u00b7 4 MB flash \u00b7 14 edge contacts",
+  "orientation": "Component side up; USB-C at top; antenna at bottom.",
+  "left": [
+    {
+      "pin": "D0",
+      "gpio": "GPIO2",
+      "functions": "A0 / ADC1_CH2",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "D1",
+      "gpio": "GPIO3",
+      "functions": "A1 / ADC1_CH3",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "D2",
+      "gpio": "GPIO4",
+      "functions": "A2 / ADC1_CH4",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "D3",
+      "gpio": "GPIO5",
+      "functions": "A3 / ADC2_CH0",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "D4",
+      "gpio": "GPIO6",
+      "functions": "I2C SDA",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "D5",
+      "gpio": "GPIO7",
+      "functions": "I2C SCL",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "D6",
+      "gpio": "GPIO21",
+      "functions": "UART TX",
+      "contact_id": "left:7"
+    }
+  ],
+  "right": [
+    {
+      "pin": "5V",
+      "gpio": "VBUS",
+      "functions": "USB 5 V",
+      "contact_id": "right:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "3V3",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "right:3",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "D10",
+      "gpio": "GPIO10",
+      "functions": "SPI MOSI",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "D9",
+      "gpio": "GPIO9",
+      "functions": "SPI MISO / BOOT",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "D8",
+      "gpio": "GPIO8",
+      "functions": "SPI SCK",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "D7",
+      "gpio": "GPIO20",
+      "functions": "UART RX",
+      "contact_id": "right:7"
+    }
+  ],
+  "notes": [
+    "Prefer A0\u2013A2 for analog input; A3 uses ADC2, which has documented sampling limitations.",
+    "5V is USB VBUS. External supply to this pin requires the isolation diode described in the Seeed guide."
+  ],
+  "extras": [
+    "Back pads: BAT+ / BAT\u2212 for a single-cell Li-ion battery; JTAG pads duplicate GPIO4/5/6/7."
+  ],
+  "sources": [
+    {
+      "title": "Seeed pin map and power notes",
+      "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+    },
+    {
+      "title": "Official front pinout",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/XIAO_ESP32-C3_front_pinout.png"
+    }
+  ],
+  "order": 100,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/board-pic.png",
+    "credit": "Seeed Studio",
+    "description": "Clean white-background photograph of standard XIAO ESP32C3. Shield names XIAO-ESP32-C3; lower-center external-antenna socket, BOOT left and RESET right.",
+    "source_page": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/",
+    "asset_id": "photo-xiao-esp32c3",
+    "rotate": 0,
+    "caption": "Component side up; USB connector at top.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "cpu": "1x RISC-V",
+    "ram": "400 KB",
+    "flash": "4 MB",
+    "usb": "Serial/JTAG FS",
+    "adc": "4 inputs \u00b7 12-bit \u00b7 Varies by input \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "extras": "u.FL external antenna; single-cell LiPo charging via rear pads; 3 recommended ADC1 inputs plus limited ADC2 input.",
+    "sources": [
+      {
+        "title": "Seeed XIAO ESP32C3 specifications",
+        "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+      },
+      {
+        "title": "Espressif ESP32-C3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "1x RISC-V",
+      "ram": "400 KB",
+      "flash": "4 MB",
+      "usb": "Serial/JTAG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "u.FL external antenna; single-cell LiPo charging via rear pads; 3 recommended ADC1 inputs plus limited ADC2 input."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "GPIO2\u20134 use ADC1; GPIO5 uses ADC2. ADC1 calibrated range is 0\u20132.5 V at attenuation 3; ADC2 is not factory-calibrated and is inoperable on some chip revisions. Confirm the silicon revision before using GPIO5 as an analog input."
+      ],
+      "battery": [],
+      "cpu": [
+        "160 MHz."
+      ],
+      "ram": [
+        "SRAM; additional 8 KB RTC SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "xiao-esp32c3",
+    "title": "Seeed Studio XIAO ESP32C3",
+    "bench_item_ids": [
+      "bench_item_xiao_esp32c3"
+    ],
+    "sku": "SKU-042",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-xiao-esp32c3-pinout"
+      }
+    ]
+  },
+  "pin1_contacts": [],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Seeed pin map and power notes",
+        "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+      }
+    ]
+  },
+  "family": "esp32-c",
+  "callouts": [
+    {
+      "id": "boot",
+      "kind": "boot",
+      "contacts": [
+        "right:5",
+        "right:6"
+      ],
+      "text": "D9 / GPIO9 low and D8 / GPIO8 high at reset select ROM download. GPIO9 high selects flash.",
+      "sources": [
+        {
+          "title": "Espressif boot-mode selection",
+          "url": "https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/boot-mode-selection.html"
+        }
+      ]
+    },
+    {
+      "id": "gpio2-strap",
+      "kind": "boot",
+      "contacts": [
+        "left:1"
+      ],
+      "text": "D0 / GPIO2 is a strapping pin; an external pull-up is recommended during reset because of glitches."
+    }
+  ],
+  "connector": "USB-C",
+  "bottom_connector": "Antenna"
+}

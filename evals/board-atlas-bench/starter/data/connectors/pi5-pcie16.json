@@ -1,0 +1,121 @@
+{
+  "id": "pi5-pcie16",
+  "title": "Raspberry Pi 5 - PCIe connector",
+  "subtitle": "J20 \u00b7 16 contacts \u00b7 0.5 mm pitch \u00b7 PCIe 2.0 x1",
+  "orientation": "Connector mating face; numbered FFC contact reference. For physical orientation use source Figure 2: PCB top footprint, cable contact fingers on the right; the 5 V pair is at the bottom of that figure. The two columns shown there are solder pads, not two ribbon contact rows.",
+  "pins": [
+    {
+      "pin": "1",
+      "gpio": "5V",
+      "functions": "5 V supply",
+      "contact_id": "pins:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "2",
+      "gpio": "5V",
+      "functions": "5 V supply",
+      "contact_id": "pins:2",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "3",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "PCIE_CLK_P",
+      "functions": "Reference clock +",
+      "contact_id": "pins:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "PCIE_CLK_N",
+      "functions": "Reference clock -",
+      "contact_id": "pins:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "PCIE_RX_P",
+      "functions": "PCIe receive +",
+      "contact_id": "pins:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "PCIE_RX_N",
+      "functions": "PCIe receive -",
+      "contact_id": "pins:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "PCIE_TX_P",
+      "functions": "PCIe transmit +",
+      "contact_id": "pins:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "PCIE_TX_N",
+      "functions": "PCIe transmit -",
+      "contact_id": "pins:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "PCIE_PWR_EN",
+      "functions": "Power-enable output, 3.3 V",
+      "contact_id": "pins:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "PCIE_DET_WAKE",
+      "functions": "Detect / wake input, 3.3 V",
+      "contact_id": "pins:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "PCIE_CLKREQ_N",
+      "functions": "Clock request, active low",
+      "contact_id": "pins:15"
+    },
+    {
+      "pin": "16",
+      "gpio": "PCIE_RST_B",
+      "functions": "Reset, active low",
+      "contact_id": "pins:16"
+    }
+  ],
+  "notes": [
+    "Pins 1 and 2 are rated 500 mA each: 1 A total at 5 V.",
+    "Use an opposite-contact-side PCIe FFC, 50 mm maximum, with controlled 90 ohm differential impedance (+/-10%).",
+    "PWR_EN enables add-on power. DET_WAKE high at boot identifies the add-on; pulling it low can request wake.",
+    "Sideband logic is 3.3 V. MIPI camera/display ribbons are not substitutes."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi Connector for PCIe, Figures 1-2 and Chapter 3",
+      "url": "https://datasheets.raspberrypi.com/pcie/pcie-connector-standard.pdf"
+    }
+  ],
+  "kind": "ribbon",
+  "board_id": "pi5",
+  "order": 100
+}

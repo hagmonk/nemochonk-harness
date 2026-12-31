@@ -1,0 +1,103 @@
+{
+  "id": "hiletgo-nodemcu-esp12e",
+  "title": "HiLetgo NodeMCU ESP-12E",
+  "subtitle": "Pinout pending",
+  "order": 1070,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "UART bridge",
+    "adc": "1 input \u00b7 10-bit \u00b7 range Unvalidated \u00b7 Exposed",
+    "battery": "Input only",
+    "display": "None",
+    "cpu": "1x L106",
+    "ram": "Unvalidated",
+    "flash": "4 MB",
+    "extras": "ESP-12E module; CP2102 bridge",
+    "sources": [
+      {
+        "title": "HiLetgo NodeMCU CP2102 ESP-12E manufacturer product",
+        "url": "https://hiletgo.com/ProductDetail/1906570.html"
+      },
+      {
+        "title": "Espressif ESP8266EX datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf",
+        "asset_id": "source-esp8266ex-datasheet"
+      },
+      {
+        "title": "HiLetgo ESP-12E NodeMCU",
+        "url": "https://www.hiletgo.com/ProductDetail/1906570.html"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "cpu": "1x L106",
+      "ram": "Unvalidated",
+      "flash": "4 MB",
+      "usb": "UART bridge",
+      "adc": "Exposed",
+      "battery": "Input only",
+      "display": "None"
+    },
+    "record_notes": [],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed model; PCB revision not recorded",
+    "capability_status": "valid",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "CP2102; no native host/OTG."
+      ],
+      "adc": [
+        "ESP8266 TOUT range: 0\u20131.0 V. Fitted A0 divider population determines the board range."
+      ],
+      "battery": [
+        "No battery connector or charger."
+      ],
+      "cpu": [
+        "32-bit Xtensa; up to 160 MHz."
+      ],
+      "ram": [
+        "Documented connected-station SDK: less than 50 KB user heap/data; physical memory is larger."
+      ],
+      "flash": [
+        "SPI."
+      ],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "hiletgo-nodemcu-esp12e",
+    "title": "HiLetgo NodeMCU ESP-12E",
+    "bench_item_ids": [
+      "bench_item_hiletgo_nodemcu_esp12e"
+    ],
+    "sku": "SKU-013",
+    "category": "electronics.expansion_board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.hiletgo.com/ProductDetail/1906570.html"
+  },
+  "family": "esp-xtensa-legacy",
+  "photo": {
+    "asset_id": "photo-hiletgo-nodemcu-esp12e",
+    "url": "https://gcdn.meidianbang.cn/comdata/51404/product/20180606144500359D1F0A64262E1C_b.jpg",
+    "credit": "HiLetgo",
+    "source_kind": "vendor",
+    "caption": "Component-side view; Micro-USB at upper right.",
+    "rotate": 0,
+    "image_size": [
+      1035,
+      1000
+    ]
+  }
+}

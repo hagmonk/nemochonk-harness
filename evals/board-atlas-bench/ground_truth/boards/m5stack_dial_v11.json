@@ -1,0 +1,212 @@
+{
+  "id": "m5stack_dial_v11",
+  "title": "M5Stack Dial V1.1",
+  "subtitle": "K130-V11 \u00b7 ESP32-S3FN8 / Stamp-S3A \u00b7 external expansion ports",
+  "orientation": "Connector mating face; identify keyed Grove cables by color. Pins listed 4 to 1 (black, red, yellow, white), not as board edge rows.",
+  "left": [],
+  "right": [],
+  "connectors": [
+    {
+      "name": "\"PORT.A\" \u00b7 I2C (HY2.0-4P)",
+      "left": [
+        {
+          "pin": "4",
+          "gpio": "GND",
+          "functions": "Black wire",
+          "contact_id": "PORTA:left:1"
+        },
+        {
+          "pin": "3",
+          "gpio": "5V",
+          "functions": "Red wire / supply",
+          "contact_id": "PORTA:left:2",
+          "voltage_nominal": 5
+        },
+        {
+          "pin": "2",
+          "gpio": "GPIO13",
+          "functions": "Yellow wire / SDA",
+          "contact_id": "PORTA:left:3"
+        },
+        {
+          "pin": "1",
+          "gpio": "GPIO15",
+          "functions": "White wire / SCL",
+          "contact_id": "PORTA:left:4"
+        }
+      ],
+      "right": [],
+      "orientation": "Connector mating face; pin order follows the keyed cable colors listed above."
+    },
+    {
+      "name": "\"PORT.B\" \u00b7 GPIO (HY2.0-4P)",
+      "left": [
+        {
+          "pin": "4",
+          "gpio": "GND",
+          "functions": "Black wire",
+          "contact_id": "PORTB:left:1"
+        },
+        {
+          "pin": "3",
+          "gpio": "5V",
+          "functions": "Red wire / supply",
+          "contact_id": "PORTB:left:2",
+          "voltage_nominal": 5
+        },
+        {
+          "pin": "2",
+          "gpio": "GPIO2",
+          "functions": "Yellow wire / output",
+          "contact_id": "PORTB:left:3"
+        },
+        {
+          "pin": "1",
+          "gpio": "GPIO1",
+          "functions": "White wire / input",
+          "contact_id": "PORTB:left:4"
+        }
+      ],
+      "right": [],
+      "orientation": "Connector mating face; pin order follows the keyed cable colors listed above."
+    }
+  ],
+  "notes": [
+    "For battery operation, drive GPIO46 HIGH during startup to hold power; LOW powers off.",
+    "DC terminal: 6\u201336 V; use marked polarity."
+  ],
+  "extras": [
+    "Internal LCD: RS G4, MOSI G5, SCK G6, CS G7, RESET G8, backlight G9.",
+    "Internal I2C: SDA G11, SCL G12; touch IRQ G14; RFID reset G8 and IRQ G10.",
+    "Encoder: A G41, B G40. Buzzer G3. RGB power enable G38."
+  ],
+  "sources": [
+    {
+      "title": "M5Stack Dial V1.1 pin map and power controls",
+      "url": "https://docs.m5stack.com/en/core/M5Dial%20V1.1"
+    },
+    {
+      "title": "M5Stack Dial schematic, external connectors J2/J3",
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/499/Sch_M5Dial.pdf"
+    }
+  ],
+  "order": 210,
+  "status": "mapped",
+  "layout": "connectors",
+  "photo": {
+    "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1126/K130_v11_02.webp",
+    "credit": "M5Stack",
+    "description": "Dial V1.1 actual product gallery photograph; orange/gray knob, display marked V1.1; white background.",
+    "viewport": [
+      140,
+      150,
+      660,
+      657
+    ],
+    "asset_id": "photo-m5stack_dial_v11",
+    "rotate": 0,
+    "caption": "Enclosure display face; Grove sockets are on the rear. Match the keyed cable colors in the connector tables.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "cpu": "2x LX7",
+    "ram": "512 KB",
+    "flash": "8 MB",
+    "usb": "OTG FS",
+    "adc": "4 inputs \u00b7 12-bit \u00b7 0\u20132.9 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "LCD 240x240 touch",
+    "extras": "Rotary encoder; 13.56 MHz RFID; RTC; buzzer; Grove ports; 6-36 V DC input; Stamp-S3A controller.",
+    "sources": [
+      {
+        "title": "M5Stack Dial v1.1 K130-V11 specifications",
+        "url": "https://docs.m5stack.com/en/core/M5Dial%20V1.1"
+      },
+      {
+        "title": "Stamp-S3A schematic (ESP32-S3FN8, no external PSRAM)",
+        "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "2x LX7",
+      "ram": "512 KB",
+      "flash": "8 MB",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "LCD 240x240 touch"
+    },
+    "record_notes": [
+      "Rotary encoder; 13.56 MHz RFID; RTC; buzzer; Grove ports; 6-36 V DC input; Stamp-S3A controller."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB-C; also fixed Serial/JTAG."
+      ],
+      "adc": [
+        "Grove Port A: GPIO13/15, shared with I2C. Port B: GPIO2/1."
+      ],
+      "battery": [],
+      "cpu": [
+        "Xtensa; 240 MHz; ULP RISC-V."
+      ],
+      "ram": [
+        "SRAM; additional 16 KB RTC SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": [
+        "1.28-inch round TFT."
+      ]
+    }
+  },
+  "inventory": {
+    "id": "m5stack_dial_v11",
+    "title": "M5Stack Dial V1.1",
+    "bench_item_ids": [
+      "bench_item_m5stack_dial_v11"
+    ],
+    "sku": "SKU-019",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source:m5stack_dial_v11:m5dial-schematic.pdf"
+      }
+    ]
+  },
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "3.3 V GPIO logic; Grove power is 5 V. The 6\u201336 V DC input is separate: never apply it to Grove or GPIO.",
+    "sources": [
+      {
+        "title": "M5Stack Dial V1.1 pin map and power controls",
+        "url": "https://docs.m5stack.com/en/core/M5Dial%20V1.1"
+      }
+    ]
+  },
+  "family": "esp32-s",
+  "pin1_contacts": [
+    "PORTA:left:4",
+    "PORTB:left:4"
+  ]
+}

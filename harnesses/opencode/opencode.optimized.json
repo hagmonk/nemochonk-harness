@@ -1,0 +1,40 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "nemochonk/nemochonk-paced",
+  "small_model": "nemochonk/nemochonk-compact",
+  "provider": {
+    "nemochonk": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NemoChonk Proxy",
+      "options": {
+        "baseURL": "http://127.0.0.1:18080/v1"
+      },
+      "models": {
+        "nemochonk-paced": {
+          "name": "NemoChonk-Nano Paced",
+          "limit": { "context": 262144, "output": 16384 }
+        },
+        "nemochonk-deep": {
+          "name": "NemoChonk-Nano Deep (8K Cap)",
+          "limit": { "context": 262144, "output": 32768 }
+        },
+        "nemochonk-architect": {
+          "name": "NemoChonk-Nano Architect (4K Cap)",
+          "limit": { "context": 262144, "output": 16384 }
+        },
+        "nemochonk-compact": {
+          "name": "NemoChonk-Nano Compact (1K Cap)",
+          "limit": { "context": 262144, "output": 8192 }
+        }
+      }
+    }
+  },
+  "agent": {
+    "build": {
+      "model": "nemochonk/nemochonk-paced"
+    },
+    "plan": {
+      "model": "nemochonk/nemochonk-deep"
+    }
+  }
+}

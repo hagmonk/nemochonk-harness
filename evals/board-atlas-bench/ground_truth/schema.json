@@ -1,0 +1,1101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:eda:board-schema",
+  "title": "Board atlas record v1",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "subtitle",
+    "order",
+    "status",
+    "capabilities",
+    "inventory",
+    "family"
+  ],
+  "$defs": {
+    "contact": {
+      "type": "object",
+      "required": [
+        "contact_id",
+        "pin",
+        "gpio"
+      ],
+      "properties": {
+        "contact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gpio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functions": {
+          "type": "string"
+        },
+        "voltage_max": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Documented operating maximum in volts; not an absolute maximum."
+        },
+        "voltage_nominal": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "description": "Documented nominal rail voltage in volts."
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "asset_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "mapped",
+        "catalog_only"
+      ]
+    },
+    "capabilities": {
+      "type": "object",
+      "required": [
+        "wifi",
+        "bluetooth",
+        "radio_802154",
+        "cpu",
+        "ram",
+        "flash",
+        "usb",
+        "adc",
+        "battery",
+        "display",
+        "extras",
+        "sources",
+        "verified",
+        "compact",
+        "status",
+        "identity_validity",
+        "qualifications"
+      ],
+      "properties": {
+        "wifi": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bluetooth": {
+          "type": "string",
+          "minLength": 1
+        },
+        "radio_802154": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cpu": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ram": {
+          "type": "string",
+          "minLength": 1
+        },
+        "flash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "usb": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adc": {
+          "type": "string",
+          "minLength": 1
+        },
+        "battery": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extras": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "valid",
+            "unvalidated"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "compact": {
+          "type": "object",
+          "required": [
+            "wifi",
+            "bluetooth",
+            "radio_802154",
+            "cpu",
+            "ram",
+            "flash",
+            "usb",
+            "adc",
+            "battery",
+            "display"
+          ],
+          "properties": {
+            "wifi": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "bluetooth": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "radio_802154": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "cpu": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "ram": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "flash": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "usb": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "adc": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "battery": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "display": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "record_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "identity_validity": {
+          "enum": [
+            "valid",
+            "unvalidated"
+          ]
+        },
+        "qualifications": {
+          "type": "object",
+          "required": [
+            "wifi",
+            "bluetooth",
+            "radio_802154",
+            "usb",
+            "adc",
+            "battery",
+            "cpu",
+            "ram",
+            "flash",
+            "display"
+          ],
+          "properties": {
+            "wifi": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "bluetooth": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "radio_802154": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "usb": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "adc": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "battery": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "cpu": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "ram": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "flash": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "display": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "title": {
+          "not": {}
+        }
+      }
+    },
+    "inventory": {
+      "type": "object"
+    },
+    "orientation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(Component side up|Underside|Package top|Connector mating face)([;:,.]|$)"
+    },
+    "layout": {
+      "enum": [
+        "dual",
+        "header",
+        "pads",
+        "connectors"
+      ]
+    },
+    "left": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contact"
+      }
+    },
+    "right": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contact"
+      }
+    },
+    "top": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contact"
+      }
+    },
+    "bottom": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contact"
+      }
+    },
+    "pads": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/contact"
+          },
+          {
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "connectors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "left",
+          "right"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "orientation": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(Component side up|Underside|Package top|Connector mating face)([;:,.]|$)"
+          },
+          "left": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/contact"
+            }
+          },
+          "right": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/contact"
+            }
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "not": {
+          "required": [
+            "pins"
+          ]
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    },
+    "photo": {
+      "type": "object",
+      "required": [
+        "asset_id"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "viewport": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "rotate": {
+          "enum": [
+            0,
+            90,
+            180,
+            270
+          ],
+          "description": "Clockwise rotation after cropping original-pixel viewport, before contain-fit."
+        },
+        "source_kind": {
+          "enum": [
+            "owner",
+            "manufacturer",
+            "vendor"
+          ]
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "identity_disclosure": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Visible qualification when the photograph represents a package or related device, rather than the exact board identity."
+        },
+        "pixels_per_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "scale_length_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "scale_reference": {
+          "type": "object",
+          "required": [
+            "start",
+            "end",
+            "length_mm"
+          ],
+          "properties": {
+            "start": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "end": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "length_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "landmarks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "anchor",
+              "target_id",
+              "kind"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "anchor": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              },
+              "target_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "connector",
+                  "pin1"
+                ]
+              },
+              "side": {
+                "enum": [
+                  "left",
+                  "right",
+                  null
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "image_size": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": "Decoded original width and height in pixels, before crop and rotation."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "source_kind"
+            ],
+            "properties": {
+              "source_kind": {
+                "const": "owner"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "credit",
+              "captured_at",
+              "pixels_per_mm",
+              "scale_reference",
+              "landmarks",
+              "image_size"
+            ]
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "pixels_per_mm"
+            ]
+          },
+          "then": {
+            "required": [
+              "scale_reference"
+            ]
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source_assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "asset_id"
+            ],
+            "properties": {
+              "asset_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "pad_diagram": {
+      "type": "object",
+      "required": [
+        "origin",
+        "size",
+        "scale",
+        "label_split",
+        "labels",
+        "orientation_title",
+        "caption"
+      ],
+      "properties": {
+        "origin": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "size": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "label_split": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "orientation_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caption": {
+          "type": "string"
+        },
+        "labels": {
+          "type": "object",
+          "required": [
+            "left_x",
+            "right_x",
+            "width",
+            "height"
+          ],
+          "properties": {
+            "left_x": {
+              "type": "number"
+            },
+            "right_x": {
+              "type": "number"
+            },
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "connector": {
+          "type": "object",
+          "required": [
+            "box",
+            "label",
+            "label_position"
+          ],
+          "properties": {
+            "box": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number"
+              }
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "label_position": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      },
+      "description": "Presentation geometry in PDF points, not PCB dimensions. scale converts pad coordinate units to points; label_split is an offset in points from origin.x."
+    },
+    "pin1_contacts": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Explicit physical pin-1 markers referencing stable contact_id values on the main left/right/top/bottom edges. Printed pin labels are not marker identities."
+    },
+    "electrical": {
+      "type": "object",
+      "required": [
+        "statement",
+        "sources"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logic_voltage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "gpio_5v_tolerant": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "header_family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "header_function_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pin",
+          "reason",
+          "sources"
+        ],
+        "properties": {
+          "pin": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/source"
+            }
+          }
+        }
+      }
+    },
+    "family": {
+      "enum": [
+        "linux-sbc",
+        "rp2",
+        "esp-xtensa-legacy",
+        "esp32-s",
+        "esp32-p4",
+        "esp32-c",
+        "nrf52",
+        "bare-silicon",
+        null
+      ]
+    },
+    "matrix_title": {
+      "not": {}
+    },
+    "callouts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "contacts",
+          "text"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "boot",
+              "conflict",
+              "control",
+              "note"
+            ]
+          },
+          "contacts": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "url"
+              ]
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "bottom_connector": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "mapped"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "layout",
+          "orientation",
+          "sources",
+          "photo",
+          "provenance"
+        ],
+        "properties": {
+          "capabilities": {
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          },
+          "provenance": {
+            "required": [
+              "source_assets"
+            ],
+            "properties": {
+              "source_assets": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "capabilities": {
+            "properties": {
+              "sources": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "catalog_only"
+          },
+          "capabilities": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unvalidated"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "layout"
+        ],
+        "properties": {
+          "layout": {
+            "const": "dual"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "layout"
+        ],
+        "properties": {
+          "layout": {
+            "const": "header"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "layout"
+        ],
+        "properties": {
+          "layout": {
+            "const": "pads"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "pads",
+          "pad_diagram"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "layout"
+        ],
+        "properties": {
+          "layout": {
+            "const": "connectors"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "connectors"
+        ]
+      }
+    }
+  ]
+}

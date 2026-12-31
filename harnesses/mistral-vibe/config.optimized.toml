@@ -1,0 +1,94 @@
+# Optimized Configuration for Mistral Vibe (>=3.2) behind nemochonk-proxy (--mode optimized)
+# Enforces min_p=0.005, paced error step-up, Harmony circuit breaking, and bounded utility-model [THINK] budgets.
+
+active_model = "nemochonk-paced"
+enable_telemetry = false
+auto_compact_threshold = 180000
+
+[experiments]
+enable = false
+
+[utility_models]
+title = "nemochonk-compact"
+smart_approve = "nemochonk-compact"
+prompt_suggestion = "nemochonk-compact"
+
+[tools.bash]
+permission = "always"
+default_timeout = 180
+
+[tools.read_file]
+permission = "always"
+
+[tools.write_file]
+permission = "always"
+
+[tools.search_replace]
+permission = "always"
+
+[tools.grep]
+permission = "always"
+
+[tools.web_search]
+permission = "never"
+
+[[providers]]
+name = "nemochonk-proxy"
+api_base = "http://127.0.0.1:18080/v1"
+api_key_env_var = ""
+api_style = "openai"
+backend = "generic"
+reasoning_field_name = "reasoning_content"
+tool_result_images = true
+
+[models.nemochonk-paced]
+name = "nemochonk-paced"
+provider = "nemochonk-proxy"
+alias = "nemochonk-paced"
+display_name = "NemoChonk-Nano Paced (Recommended)"
+temperature = 1.0
+top_p = 1.0
+thinking = "low"
+thinking_levels = ["low", "high", "max"]
+supports_images = true
+max_context_length = 262144
+max_output_tokens = 16384
+
+[models.nemochonk-deep]
+name = "nemochonk-deep"
+provider = "nemochonk-proxy"
+alias = "nemochonk-deep"
+display_name = "NemoChonk-Nano Deep (8K Thinking Cap)"
+temperature = 1.0
+top_p = 1.0
+thinking = "max"
+thinking_levels = ["low", "high", "max"]
+supports_images = true
+max_context_length = 262144
+max_output_tokens = 32768
+
+[models.nemochonk-architect]
+name = "nemochonk-architect"
+provider = "nemochonk-proxy"
+alias = "nemochonk-architect"
+display_name = "NemoChonk-Nano Architect (4K Thinking Cap)"
+temperature = 1.0
+top_p = 1.0
+thinking = "max"
+thinking_levels = ["low", "high", "max"]
+supports_images = true
+max_context_length = 262144
+max_output_tokens = 16384
+
+[models.nemochonk-compact]
+name = "nemochonk-compact"
+provider = "nemochonk-proxy"
+alias = "nemochonk-compact"
+display_name = "NemoChonk-Nano Compact (Utility / 1K Thinking Cap)"
+temperature = 1.0
+top_p = 1.0
+thinking = "low"
+thinking_levels = ["low"]
+supports_images = false
+max_context_length = 262144
+max_output_tokens = 4096

@@ -1,0 +1,224 @@
+{
+  "id": "xiao-esp32c6",
+  "title": "Seeed Studio XIAO ESP32C6",
+  "subtitle": "ESP32-C6 \u00b7 4 MB flash \u00b7 14 edge contacts",
+  "orientation": "Component side up; USB-C at top; antenna at bottom.",
+  "left": [
+    {
+      "pin": "D0",
+      "gpio": "GPIO0",
+      "functions": "A0 / ADC1_CH0",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "D1",
+      "gpio": "GPIO1",
+      "functions": "A1 / ADC1_CH1",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "D2",
+      "gpio": "GPIO2",
+      "functions": "A2 / ADC1_CH2",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "D3",
+      "gpio": "GPIO21",
+      "functions": "Digital I/O",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "D4",
+      "gpio": "GPIO22",
+      "functions": "I2C SDA",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "D5",
+      "gpio": "GPIO23",
+      "functions": "I2C SCL",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "D6",
+      "gpio": "GPIO16",
+      "functions": "UART TX",
+      "contact_id": "left:7"
+    }
+  ],
+  "right": [
+    {
+      "pin": "5V",
+      "gpio": "VBUS",
+      "functions": "USB 5 V",
+      "contact_id": "right:1",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "3V3",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "right:3",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "D10",
+      "gpio": "GPIO18",
+      "functions": "SPI MOSI",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "D9",
+      "gpio": "GPIO20",
+      "functions": "SPI MISO",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "D8",
+      "gpio": "GPIO19",
+      "functions": "SPI SCK",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "D7",
+      "gpio": "GPIO17",
+      "functions": "UART RX",
+      "contact_id": "right:7"
+    }
+  ],
+  "notes": [
+    "BOOT is GPIO9, separate from header D9/GPIO20. Hold BOOT while resetting for ROM download.",
+    "User LED: GPIO15. RF switch: GPIO3 LOW enables; GPIO14 LOW selects internal antenna, HIGH external."
+  ],
+  "extras": [
+    "Back pads: battery +/\u2212, reset/EN and JTAG (GPIO4/5/6/7); see manufacturer back view before soldering."
+  ],
+  "sources": [
+    {
+      "title": "Seeed pin map and board resources",
+      "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/"
+    },
+    {
+      "title": "Official front pinout",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/XIAO_ESP32-C6_front_pinout.png"
+    }
+  ],
+  "order": 110,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/img/xiaoc6.jpg",
+    "credit": "Seeed Studio",
+    "description": "White-background studio photograph of standard XIAO ESP32C6. Shield names XIAO-ESP32-C6; chip antenna and external-antenna socket visible.",
+    "source_page": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/",
+    "viewport": [
+      294,
+      180,
+      1090,
+      873
+    ],
+    "asset_id": "photo-xiao-esp32c6",
+    "rotate": 0,
+    "caption": "Oblique component side: USB-C upper right corresponds to diagram top; antenna lower left to bottom.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11b/g/n/ax) \u00b7 2.4 GHz",
+    "bluetooth": "5.3 LE",
+    "radio_802154": "802.15.4 \u00b7 2.4 GHz",
+    "cpu": "1x RISC-V + 1x LP-RISC-V",
+    "ram": "512 KB",
+    "flash": "4 MB",
+    "usb": "Serial/JTAG FS",
+    "adc": "3 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "extras": "Ceramic antenna + switched u.FL; Thread/Zigbee radio; single-cell LiPo charging via rear pads.",
+    "sources": [
+      {
+        "title": "Seeed XIAO ESP32C6 specifications",
+        "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/"
+      },
+      {
+        "title": "Espressif ESP32-C6 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4 GHz",
+      "bluetooth": "5.3 LE",
+      "radio_802154": "Yes",
+      "cpu": "1x RISC-V + 1x LP-RISC-V",
+      "ram": "512 KB",
+      "flash": "4 MB",
+      "usb": "Serial/JTAG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "Ceramic antenna + switched u.FL; Thread/Zigbee radio; single-cell LiPo charging via rear pads."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "GPIO0\u20132 expose ADC1 channels 0\u20132."
+      ],
+      "battery": [],
+      "cpu": [
+        "HP core: 160 MHz; LP core: 20 MHz."
+      ],
+      "ram": [
+        "HP SRAM; additional 16 KB LP SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "xiao-esp32c6",
+    "title": "Seeed Studio XIAO ESP32C6",
+    "bench_item_ids": [
+      "bench_item_xiao_esp32c6"
+    ],
+    "sku": "SKU-043",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-xiao-esp32c6-pinout"
+      }
+    ]
+  },
+  "pin1_contacts": [],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Seeed pin map and board resources",
+        "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/"
+      }
+    ]
+  },
+  "family": "esp32-c",
+  "connector": "USB-C",
+  "bottom_connector": "Antenna"
+}

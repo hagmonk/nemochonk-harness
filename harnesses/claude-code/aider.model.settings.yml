@@ -1,0 +1,21 @@
+# Aider (.aider.model.settings.yml) — run with:
+# aider --architect --model openai/nemochonk-deep --editor-model openai/nemochonk-fast --openai-api-base http://127.0.0.1:18080/v1
+
+- name: openai/nemochonk-deep
+  edit_format: editor-diff
+  use_temperature: 1.0
+  extra_params:
+    top_p: 1.0
+    min_p: 0.005
+    reasoning_effort: max
+    reasoning_budget_tokens: 8192
+    max_tokens: 32768
+
+- name: openai/nemochonk-fast
+  edit_format: diff
+  use_temperature: 1.0
+  extra_params:
+    top_p: 1.0
+    min_p: 0.005
+    reasoning_effort: low
+    max_tokens: 16384

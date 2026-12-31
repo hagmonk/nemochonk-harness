@@ -1,0 +1,127 @@
+{
+  "id": "dfrobot-firebeetle-2-esp32-p4",
+  "title": "FireBeetle 2 ESP32-P4",
+  "subtitle": "SKU DFR1237 \u00b7 Edge AI & Video Processing Kit \u00b7 Pinout pending",
+  "order": 1133,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11b/g/n/ax) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "Unvalidated",
+    "usb": "OTG HS",
+    "adc": "Unvalidated",
+    "battery": "None",
+    "display": "None",
+    "cpu": "2x RISC-V + 1x RISC-V",
+    "ram": "768 KB + 32 MB PSRAM",
+    "flash": "16 MB",
+    "extras": "ESP32-C6-MINI-1 wireless coprocessor over SDIO; CSI/DSI connectors; GPIO/SPI/UART/I2C/power headers on IO Expansion Board",
+    "sources": [
+      {
+        "title": "DFRobot FireBeetle 2 ESP32-P4 (DFR1237) kit documentation",
+        "url": "https://wiki.dfrobot.com/dfr1237/"
+      },
+      {
+        "title": "DFRobot FireBeetle 2 ESP32-P4 product page",
+        "url": "https://www.dfrobot.com/product-2950.html"
+      },
+      {
+        "title": "Espressif ESP32-P4 series datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf",
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "title": "DFRobot FireBeetle 2 ESP32-P4 kit schematic archive",
+        "url": "https://dfimg.dfrobot.com/wiki/19348/DFR1237_firebeetle-2-esp32-p4-kit_schematics_V1.0.zip",
+        "asset_id": "source-dfr1237-schematics-archive"
+      },
+      {
+        "title": "DFRobot FireBeetle 2 ESP32-P4 kit datasheet archive",
+        "url": "https://dfimg.dfrobot.com/wiki/19348/DFR1237_firebeetle-2-esp32-p4-kit_datasheet_V1.0.zip",
+        "asset_id": "source-dfr1237-datasheet-archive"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "Unvalidated",
+      "usb": "OTG HS",
+      "adc": "Unvalidated",
+      "battery": "None",
+      "display": "None",
+      "cpu": "2x RISC-V + 1x RISC-V",
+      "ram": "768 KB + 32 MB PSRAM",
+      "flash": "16 MB"
+    },
+    "record_notes": [
+      "Lab ledger's truncated 'FireBeetle 2 ESP32-P' inventory label is reconciled to DFRobot DFR1237, the FireBeetle 2 ESP32-P4 Edge AI & Video Processing Kit.",
+      "DFRobot documents an ESP32-C6-MINI-1 wireless coprocessor over SDIO; its exact wireless capabilities and the owned kit's fitted revision still require confirmation.",
+      "Catalog-only: the complete controller GPIO/ADC map, exact kit revision and IO Expansion Board pinout have not been fully transcribed."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed SKU DFR1237 / FireBeetle 2 ESP32-P4 kit; PCB revision not recorded",
+    "capability_status": "partial or unresolved; inspect record notes",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [
+        "C6 wireless capabilities and the fitted module revision are unconfirmed."
+      ],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "Controller and expansion-board ADC/GPIO maps are pending."
+      ],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "dfrobot-firebeetle-2-esp32-p4",
+    "title": "FireBeetle 2 ESP32-P4",
+    "bench_item_ids": [
+      "bench_item_dfrobot_firebeetle_2_esp32_p4"
+    ],
+    "sku": "SKU-005",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://www.dfrobot.com/product-2950.html"
+  },
+  "family": "esp32-p4",
+  "photo": {
+    "asset_id": "photo-dfr1237-kit",
+    "url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1237/Kit-3_0x0.jpg.webp",
+    "credit": "DFRobot",
+    "source_kind": "manufacturer",
+    "caption": "Controller and IO Expansion Board shown separately; controller CSI/DSI connectors at top, with labeled GPIO/SPI/UART/I2C/power headers on the expansion board.",
+    "rotate": 0,
+    "image_size": [
+      800,
+      625
+    ],
+    "identity_disclosure": "DFR1237 kit image; owned revision unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "asset_id": "source-dfr1237-schematics-archive"
+      },
+      {
+        "asset_id": "source-dfr1237-datasheet-archive"
+      },
+      {
+        "asset_id": "photo-dfr1237-kit"
+      }
+    ]
+  }
+}

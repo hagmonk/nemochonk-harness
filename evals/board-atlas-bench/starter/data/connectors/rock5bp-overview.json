@@ -1,0 +1,42 @@
+{
+  "id": "rock5bp-overview",
+  "board_id": "rock5bp",
+  "order": 200,
+  "kind": "overview",
+  "title": "Radxa ROCK 5B+ - Other connections",
+  "subtitle": "Connector locations and auxiliary interfaces",
+  "orientation": "Component side up; GPIO header at right, USB-A / Ethernet connectors facing left. Underside connector locations are described separately.",
+  "illustration": {
+    "asset_id": "photo-rock5bp",
+    "viewport": [
+      236,
+      156,
+      964,
+      740
+    ],
+    "rotate": 90,
+    "caption": "Component side up; GPIO header right, USB-A / Ethernet left. Full annotated views: manufacturer source."
+  },
+  "notes": [
+    "PoE requires a compatible powered-device HAT. Header taps: 1=TR1, 2=TR0, 3=TR3, 4=TR2. These are Ethernet transformer taps, not 5 V.",
+    "Fan is a dedicated 2-pin connector; RTC uses the marked +/- battery connector. Match board silkscreen and manufacturer drawings.",
+    "Other expansion: 2x M.2 M-key, M.2 B-key, 2x MIPI CSI, underside MIPI DSI; see connector tables in source.",
+    "In this component view: FAN is beside the upper end of the GPIO header; RTC is at the upper-left edge by the headphone jack. PoE is inward from the lower end of the GPIO header, beside the USB-C display connector.",
+    "M.2 B-key lies along the bottom edge; both MIPI CSI sockets are on the lower edge beside it. The two M.2 M-key sockets, MIPI DSI and microSD socket are on the underside; use the linked annotated views."
+  ],
+  "sources": [
+    {
+      "title": "Radxa ROCK 5B+ hardware interface tables (select 5B+ tab)",
+      "url": "https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface"
+    },
+    {
+      "title": "ROCK 5B+ v1.2 schematic, CON1 and PoE",
+      "url": "https://dl.radxa.com/rock5/5b%2B/docs/hw/radxa_rock5bp_v1.2_schematic.pdf"
+    },
+    {
+      "title": "Radxa annotated component and underside views",
+      "url": "https://docs.radxa.com/img/rock5b/rock5b-plus-overview.webp",
+      "asset_id": "diagram-rock5bp-overview"
+    }
+  ]
+}

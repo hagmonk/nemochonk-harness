@@ -1,0 +1,357 @@
+{
+  "id": "esp32c6-devkitc-1-n8",
+  "title": "Espressif ESP32-C6-DevKitC-1-N8",
+  "subtitle": "ESP32-C6-WROOM-1 \u00b7 8 MB flash \u00b7 32 header pins",
+  "orientation": "Component side up; PCB antenna at top; both USB-C connectors at bottom. Left = J1; right = J3.",
+  "left": [
+    {
+      "pin": "3V3",
+      "gpio": "3V3",
+      "functions": "3.3 V supply",
+      "contact_id": "left:1",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "RST",
+      "gpio": "CHIP_EN",
+      "functions": "Reset: pull LOW",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "4",
+      "gpio": "GPIO4",
+      "functions": "ADC1_CH4 / LP RX",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO5",
+      "functions": "ADC1_CH5 / LP TX",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "6",
+      "gpio": "GPIO6",
+      "functions": "ADC1_CH6 / LP SDA",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "7",
+      "gpio": "GPIO7",
+      "functions": "LP SCL / FSPID",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "0",
+      "gpio": "GPIO0",
+      "functions": "ADC1_CH0",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "1",
+      "gpio": "GPIO1",
+      "functions": "ADC1_CH1",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "8",
+      "gpio": "GPIO8",
+      "functions": "RGB LED / strap",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO10",
+      "functions": "Digital I/O",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO11",
+      "functions": "Digital I/O",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "2",
+      "gpio": "GPIO2",
+      "functions": "ADC1_CH2 / FSPIQ",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "3",
+      "gpio": "GPIO3",
+      "functions": "ADC1_CH3",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "5V",
+      "gpio": "5V",
+      "functions": "5 V supply",
+      "contact_id": "left:14",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "G",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "NC",
+      "gpio": "NC",
+      "functions": "Not connected",
+      "contact_id": "left:16"
+    }
+  ],
+  "right": [
+    {
+      "pin": "G",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:1"
+    },
+    {
+      "pin": "TX",
+      "gpio": "GPIO16",
+      "functions": "UART0 TX",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "RX",
+      "gpio": "GPIO17",
+      "functions": "UART0 RX",
+      "contact_id": "right:3"
+    },
+    {
+      "pin": "15",
+      "gpio": "GPIO15",
+      "functions": "Digital / strapping",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "23",
+      "gpio": "GPIO23",
+      "functions": "SDIO DATA3",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "22",
+      "gpio": "GPIO22",
+      "functions": "SDIO DATA2",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO21",
+      "functions": "SDIO DATA1",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "20",
+      "gpio": "GPIO20",
+      "functions": "SDIO DATA0",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO19",
+      "functions": "SDIO CLK",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO18",
+      "functions": "SDIO CMD",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "9",
+      "gpio": "GPIO9",
+      "functions": "BOOT / strapping",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "G",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO13",
+      "functions": "USB D+",
+      "contact_id": "right:13"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO12",
+      "functions": "USB D\u2212",
+      "contact_id": "right:14"
+    },
+    {
+      "pin": "G",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "right:15"
+    },
+    {
+      "pin": "NC",
+      "gpio": "NC",
+      "functions": "Not connected",
+      "contact_id": "right:16"
+    }
+  ],
+  "notes": [
+    "Pin numbers J1.1/J3.1 are at the antenna end.",
+    "Use one power method: USB, 5V/GND headers, or 3V3/GND headers. Do not combine header and USB power.",
+    "GPIO12/13 connect to native USB. GPIO16/17 connect to the USB\u2013UART bridge.",
+    "Keep the J5 module-power jumper installed for normal use; remove only for the documented current-measurement setup."
+  ],
+  "sources": [
+    {
+      "title": "Espressif header tables and power rules",
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html"
+    },
+    {
+      "title": "Official pin layout",
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-pin-layout.png"
+    }
+  ],
+  "connector": "Antenna",
+  "order": 140,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/_images/esp32-c6-devkitc-1-isometric_v1.2.png",
+    "credit": "Espressif Systems",
+    "description": "Official ESP32-C6-DevKitC-1 v1.2 photograph with WROOM-1 PCB-antenna module. Header layout matches N8; flash size is not visually legible. Transparent background.",
+    "source_page": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html",
+    "asset_id": "photo-esp32c6-devkitc-1-n8",
+    "rotate": 0,
+    "caption": "Oblique component side: antenna upper left corresponds to diagram top; USB-C lower right to bottom.",
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11b/g/n/ax) \u00b7 2.4 GHz",
+    "bluetooth": "5.3 LE",
+    "radio_802154": "802.15.4 \u00b7 2.4 GHz",
+    "cpu": "1x RISC-V + 1x LP-RISC-V",
+    "ram": "512 KB",
+    "flash": "8 MB",
+    "usb": "Serial/JTAG + UART",
+    "adc": "7 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "None",
+    "display": "None",
+    "extras": "N8 WROOM-1 module with PCB antenna; RGB LED; module-current measurement jumper.",
+    "sources": [
+      {
+        "title": "Espressif ESP32-C6-DevKitC-1 user guide",
+        "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html"
+      },
+      {
+        "title": "Espressif ESP32-C6 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4 GHz",
+      "bluetooth": "5.3 LE",
+      "radio_802154": "Yes",
+      "cpu": "1x RISC-V + 1x LP-RISC-V",
+      "ram": "512 KB",
+      "flash": "8 MB",
+      "usb": "Serial/JTAG + UART",
+      "adc": "Exposed",
+      "battery": "None",
+      "display": "None"
+    },
+    "record_notes": [
+      "N8 WROOM-1 module with PCB antenna; RGB LED; module-current measurement jumper."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "Two USB-C ports: fixed Serial/JTAG (12 Mbit/s) and UART bridge; no OTG/HID/MSC."
+      ],
+      "adc": [
+        "GPIO0\u20136 expose ADC1 channels 0\u20136."
+      ],
+      "battery": [],
+      "cpu": [
+        "HP core: 160 MHz; LP core: 20 MHz."
+      ],
+      "ram": [
+        "HP SRAM; additional 16 KB LP SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "esp32c6-devkitc-1-n8",
+    "title": "Espressif ESP32-C6-DevKitC-1-N8",
+    "bench_item_ids": [
+      "bench_item_esp32c6_devkitc_1_n8"
+    ],
+    "sku": "SKU-008",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-esp32c6-devkitc-pinout"
+      }
+    ]
+  },
+  "pin1_contacts": [
+    "left:1",
+    "right:1"
+  ],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Espressif header tables and power rules",
+        "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html"
+      }
+    ]
+  },
+  "family": "esp32-c",
+  "callouts": [
+    {
+      "id": "boot",
+      "kind": "boot",
+      "contacts": [
+        "left:9",
+        "right:11"
+      ],
+      "text": "ROM download: GPIO9 low and GPIO8 high at reset. GPIO9 high selects flash boot.",
+      "sources": [
+        {
+          "title": "Espressif boot-mode selection",
+          "url": "https://docs.espressif.com/projects/esptool/en/latest/esp32c6/advanced-topics/boot-mode-selection.html"
+        }
+      ]
+    },
+    {
+      "id": "configuration-straps",
+      "kind": "boot",
+      "contacts": [
+        "left:3",
+        "left:4",
+        "right:4"
+      ],
+      "text": "GPIO4/5 select SDIO edge timing. GPIO15 selects the JTAG source when enabled by eFuse."
+    }
+  ],
+  "bottom_connector": "USB-C \u00d7 2"
+}

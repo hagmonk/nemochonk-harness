@@ -1,0 +1,166 @@
+{
+  "id": "zero-csi22",
+  "title": "Raspberry Pi Zero W - Camera connector",
+  "subtitle": "J12 \u00b7 22 contacts \u00b7 0.5 mm pitch \u00b7 2 CSI lanes",
+  "orientation": "Component side up; GPIO header: far edge. Pin 1: connector end nearest GPIO header. Cable contacts: face away from locking flap.",
+  "pins": [
+    {
+      "pin": "1",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:1"
+    },
+    {
+      "pin": "2",
+      "gpio": "D0_N",
+      "functions": "MIPI data lane 0 -",
+      "contact_id": "pins:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "D0_P",
+      "functions": "MIPI data lane 0 +",
+      "contact_id": "pins:3"
+    },
+    {
+      "pin": "4",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:4"
+    },
+    {
+      "pin": "5",
+      "gpio": "D1_N",
+      "functions": "MIPI data lane 1 -",
+      "contact_id": "pins:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "D1_P",
+      "functions": "MIPI data lane 1 +",
+      "contact_id": "pins:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "CLK_N",
+      "functions": "MIPI clock -",
+      "contact_id": "pins:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "CLK_P",
+      "functions": "MIPI clock +",
+      "contact_id": "pins:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "NC",
+      "functions": "Lane 2/3 not connected",
+      "contact_id": "pins:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "NC",
+      "functions": "Lane 2/3 not connected",
+      "contact_id": "pins:12"
+    },
+    {
+      "pin": "13",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:13"
+    },
+    {
+      "pin": "14",
+      "gpio": "NC",
+      "functions": "Lane 2/3 not connected",
+      "contact_id": "pins:14"
+    },
+    {
+      "pin": "15",
+      "gpio": "NC",
+      "functions": "Lane 2/3 not connected",
+      "contact_id": "pins:15"
+    },
+    {
+      "pin": "16",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:16"
+    },
+    {
+      "pin": "17",
+      "gpio": "CAM_GPIO0",
+      "functions": "Camera control, 3.3 V",
+      "contact_id": "pins:17"
+    },
+    {
+      "pin": "18",
+      "gpio": "CAM_GPIO1",
+      "functions": "Camera control, 3.3 V",
+      "contact_id": "pins:18"
+    },
+    {
+      "pin": "19",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "pins:19"
+    },
+    {
+      "pin": "20",
+      "gpio": "SCL",
+      "functions": "I2C clock, 3.3 V",
+      "contact_id": "pins:20"
+    },
+    {
+      "pin": "21",
+      "gpio": "SDA",
+      "functions": "I2C data, 3.3 V",
+      "contact_id": "pins:21"
+    },
+    {
+      "pin": "22",
+      "gpio": "3V3",
+      "functions": "3.3 V supply output",
+      "contact_id": "pins:22"
+    }
+  ],
+  "notes": [
+    "Verified against Zero v1.3 and Zero W v1.1 schematics. The original Zero before v1.3 has no camera connector.",
+    "Pins 11, 12, 14 and 15 are NC. This connector does not provide four camera data lanes or DSI display support.",
+    "Use a camera Standard-Mini ribbon for 15-contact cameras."
+  ],
+  "sources": [
+    {
+      "title": "Raspberry Pi Zero v1.3 reduced schematic, J12",
+      "url": "https://datasheets.raspberrypi.com/rpizero/raspberry-pi-zero-reduced-schematics.pdf"
+    },
+    {
+      "title": "Raspberry Pi Zero W v1.1 reduced schematic, J12",
+      "url": "https://datasheets.raspberrypi.com/rpizero/raspberry-pi-zero-w-reduced-schematics.pdf"
+    },
+    {
+      "title": "Raspberry Pi camera connector pinouts and orientation",
+      "url": "https://www.raspberrypi.com/documentation/accessories/camera.html#camera-connector-pinout-22-pin"
+    },
+    {
+      "title": "Raspberry Pi engineer confirms only two data lanes on Zero",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=384943"
+    }
+  ],
+  "kind": "ribbon",
+  "board_id": "pizerow",
+  "order": 140
+}

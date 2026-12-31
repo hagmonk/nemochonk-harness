@@ -1,0 +1,356 @@
+{
+  "id": "feather-esp32c6",
+  "title": "Adafruit ESP32-C6 Feather",
+  "subtitle": "PID 5933 \u00b7 4 MB flash \u00b7 no PSRAM \u00b7 28 header pins",
+  "orientation": "Component side up; USB-C at top; antenna at bottom. Right header starts four pin pitches below left header.",
+  "right_offset": 4,
+  "left": [
+    {
+      "pin": "RST",
+      "gpio": "CHIP_EN",
+      "functions": "Reset: pull LOW",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "3V",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "left:2",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "3V",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "left:3",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "A0",
+      "gpio": "GPIO1",
+      "functions": "ADC1_CH1",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "A1",
+      "gpio": "GPIO4",
+      "functions": "ADC1_CH4 / MTMS",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "A2",
+      "gpio": "GPIO6",
+      "functions": "ADC1_CH6 / shared IO6",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "A3",
+      "gpio": "GPIO5",
+      "functions": "ADC1_CH5 / shared IO5",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "A4",
+      "gpio": "GPIO3",
+      "functions": "ADC1_CH3",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "A5",
+      "gpio": "GPIO2",
+      "functions": "ADC1_CH2",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "SCK",
+      "gpio": "GPIO21",
+      "functions": "SPI SCK",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "MO",
+      "gpio": "GPIO22",
+      "functions": "SPI MOSI",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "MI",
+      "gpio": "GPIO23",
+      "functions": "SPI MISO",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "RX",
+      "gpio": "GPIO17",
+      "functions": "UART RX",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "TX",
+      "gpio": "GPIO16",
+      "functions": "UART TX",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "IO9",
+      "gpio": "GPIO9",
+      "functions": "BOOT / NeoPixel",
+      "contact_id": "left:16"
+    }
+  ],
+  "right": [
+    {
+      "pin": "BAT",
+      "gpio": "VBAT",
+      "functions": "LiPo battery +",
+      "contact_id": "right:1"
+    },
+    {
+      "pin": "EN",
+      "gpio": "REG_EN",
+      "functions": "Regulator enable",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "USB",
+      "gpio": "VBUS",
+      "functions": "USB 5 V",
+      "contact_id": "right:3",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "IO15",
+      "gpio": "GPIO15",
+      "functions": "LED / strapping",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "14",
+      "gpio": "GPIO14",
+      "functions": "Digital I/O / CP D12",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "IO0",
+      "gpio": "GPIO0",
+      "functions": "ADC1_CH0",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "IO8",
+      "gpio": "GPIO8",
+      "functions": "Digital / strapping",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "IO7",
+      "gpio": "GPIO7",
+      "functions": "LP I2C SCL / MTDO",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "IO6",
+      "gpio": "GPIO6",
+      "functions": "ADC1_CH6 / same as A2",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "IO5",
+      "gpio": "GPIO5",
+      "functions": "ADC1_CH5 / same as A3",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "SCL",
+      "gpio": "GPIO18",
+      "functions": "I2C SCL",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "SDA",
+      "gpio": "GPIO19",
+      "functions": "I2C SDA",
+      "contact_id": "right:12"
+    }
+  ],
+  "notes": [
+    "EN LOW disables the regulator; RST LOW resets the MCU.",
+    "A2 and IO6 are the same net; A3 and IO5 are the same net. IO9 shares BOOT and NeoPixel data.",
+    "GPIO20 HIGH enables STEMMA QT and NeoPixel power. I2C header and QT connector share GPIO18/19."
+  ],
+  "sources": [
+    {
+      "title": "Adafruit pinout guide",
+      "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/pinouts"
+    },
+    {
+      "title": "Official PrettyPins PDF",
+      "url": "https://github.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/blob/main/Adafruit%20Feather%20ESP32-C6%20PrettyPins%202.pdf"
+    },
+    {
+      "title": "Official schematic (GPIO14 correction)",
+      "url": "https://github.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/blob/main/Adafruit%20Feather%20ESP32-C6.sch"
+    },
+    {
+      "title": "CircuitPython board mapping",
+      "url": "https://github.com/adafruit/circuitpython/blob/main/ports/espressif/boards/adafruit_feather_esp32c6_4mbflash_nopsram/pins.c"
+    }
+  ],
+  "order": 120,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://cdn-shop.adafruit.com/970x728/5933-11.jpg",
+    "credit": "Adafruit Industries",
+    "description": "PID 5933 Feather ESP32-C6 current product photograph. Silkscreen correctly labels GPIO14 as 14; older pinout artwork incorrectly shows IO12 at that position. Gray studio background.",
+    "source_page": "https://www.adafruit.com/product/5933",
+    "asset_id": "photo-feather-esp32c6",
+    "caption": "Component side up; USB connector at top.",
+    "rotate": 90,
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 6 (802.11b/g/n/ax) \u00b7 2.4 GHz",
+    "bluetooth": "5.3 LE",
+    "radio_802154": "802.15.4 \u00b7 2.4 GHz",
+    "cpu": "1x RISC-V + 1x LP-RISC-V",
+    "ram": "512 KB",
+    "flash": "4 MB",
+    "usb": "Serial/JTAG FS",
+    "adc": "7 inputs \u00b7 12-bit \u00b7 0\u20133.3 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "extras": "STEMMA QT; NeoPixel; MAX17048 battery gauge; JST-PH single-cell LiPo connector.",
+    "sources": [
+      {
+        "title": "Adafruit ESP32-C6 Feather overview, PID 5933",
+        "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/overview"
+      },
+      {
+        "title": "Adafruit ESP32-C6 Feather pinouts",
+        "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/pinouts"
+      },
+      {
+        "title": "Espressif ESP32-C6 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 6 \u00b7 2.4 GHz",
+      "bluetooth": "5.3 LE",
+      "radio_802154": "Yes",
+      "cpu": "1x RISC-V + 1x LP-RISC-V",
+      "ram": "512 KB",
+      "flash": "4 MB",
+      "usb": "Serial/JTAG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "STEMMA QT; NeoPixel; MAX17048 battery gauge; JST-PH single-cell LiPo connector."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [],
+      "adc": [
+        "GPIO0\u20136; A2/IO6 and A3/IO5 duplicate contacts."
+      ],
+      "battery": [],
+      "cpu": [
+        "HP core: 160 MHz; LP core: 20 MHz."
+      ],
+      "ram": [
+        "HP SRAM; additional 16 KB LP SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "feather-esp32c6",
+    "title": "Adafruit ESP32-C6 Feather",
+    "bench_item_ids": [
+      "bench_item_feather_esp32c6"
+    ],
+    "sku": "SKU-010",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-feather-esp32c6-circuitpython-pins"
+      },
+      {
+        "asset_id": "source-feather-esp32c6-pdf"
+      },
+      {
+        "asset_id": "source-feather-esp32c6-sch"
+      }
+    ]
+  },
+  "pin1_contacts": [],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Adafruit pinout guide",
+        "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/pinouts"
+      }
+    ]
+  },
+  "family": "esp32-c",
+  "callouts": [
+    {
+      "id": "boot",
+      "kind": "boot",
+      "contacts": [
+        "left:16",
+        "right:7"
+      ],
+      "text": "ROM download: GPIO9 low and GPIO8 high at reset. GPIO9 high selects flash boot.",
+      "sources": [
+        {
+          "title": "Espressif boot-mode selection",
+          "url": "https://docs.espressif.com/projects/esptool/en/latest/esp32c6/advanced-topics/boot-mode-selection.html"
+        }
+      ]
+    },
+    {
+      "id": "configuration-straps",
+      "kind": "boot",
+      "contacts": [
+        "left:6",
+        "left:8",
+        "right:4",
+        "right:10"
+      ],
+      "text": "GPIO4/5 select SDIO edge timing. GPIO15 selects the JTAG source when enabled by eFuse."
+    },
+    {
+      "id": "io14-artwork",
+      "kind": "conflict",
+      "contacts": [
+        "right:5"
+      ],
+      "text": "Header IO14 is GPIO14 (CircuitPython D12). Older artwork labels this contact IO12."
+    }
+  ],
+  "connector": "USB-C",
+  "bottom_connector": "Antenna"
+}

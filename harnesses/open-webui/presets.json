@@ -1,0 +1,76 @@
+[
+  {
+    "id": "nemochonk-nano",
+    "base_model_id": null,
+    "name": "General",
+    "meta": {
+      "description": "Local NemoChonk-Nano 95B (Fast Low Effort + Paced Error Step-Up)",
+      "hidden": false,
+      "toolIds": ["image_inspector", "architect_consultant"],
+      "capabilities": {
+        "vision": true,
+        "web_search": true,
+        "code_interpreter": true
+      }
+    },
+    "params": {
+      "function_calling": "native",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.005,
+      "max_tokens": 16384,
+      "reasoning_effort": "low",
+      "system": "Answer directly and concisely. Use available tools automatically whenever a tool can verify or establish the answer; never fabricate observations, citations, or tool results. Keep web searches compact (at most 2 search rounds per topic; drop unverified guesses rather than repeating near-duplicate queries). For attached images, inspect small, dense, angled, or inverted markings at full original resolution using inspect_image (crop and 0/90/180/270 clockwise rotation) before transcribing identifiers. Call consult_architect selectively (1-3 times on complex problems) when resolving non-obvious architectural, schema, math, or hardware-datasheet trade-offs."
+    }
+  },
+  {
+    "id": "nemochonk-nano-deep",
+    "base_model_id": "nemochonk-nano",
+    "name": "Deep Thinking",
+    "meta": {
+      "description": "Local NemoChonk-Nano 95B (Max Effort, 8K Thinking Cap)",
+      "hidden": false,
+      "toolIds": ["image_inspector"],
+      "capabilities": {
+        "vision": true,
+        "web_search": true,
+        "code_interpreter": true
+      }
+    },
+    "params": {
+      "function_calling": "native",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.005,
+      "max_tokens": 32768,
+      "reasoning_effort": "max",
+      "reasoning_budget_tokens": 8192,
+      "system": "Answer directly and concisely. Use available tools automatically whenever a tool can verify or establish the answer; never fabricate observations, citations, or tool results. Keep web searches compact (at most 2 search rounds per topic). For attached images, inspect small, dense, angled, or inverted markings at full original resolution using inspect_image (crop and 0/90/180/270 clockwise rotation) before transcribing identifiers."
+    }
+  },
+  {
+    "id": "nemochonk-nano-task",
+    "base_model_id": "nemochonk-nano",
+    "name": "UI Tasks",
+    "meta": {
+      "description": "Internal title and tag generation (2048 floor for mandatory [THINK])",
+      "hidden": true,
+      "toolIds": [],
+      "capabilities": {
+        "vision": false,
+        "web_search": false,
+        "code_interpreter": false
+      }
+    },
+    "params": {
+      "function_calling": "native",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.005,
+      "max_tokens": 2048,
+      "reasoning_effort": "low",
+      "reasoning_budget_tokens": 512,
+      "system": ""
+    }
+  }
+]

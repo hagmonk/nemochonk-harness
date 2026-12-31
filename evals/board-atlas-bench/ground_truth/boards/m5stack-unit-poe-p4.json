@@ -1,0 +1,113 @@
+{
+  "id": "m5stack-unit-poe-p4",
+  "title": "M5Stack Unit PoE-P4",
+  "subtitle": "SKU U213 \u00b7 ESP32-P4NRW32 \u00b7 Pinout pending",
+  "order": 1132,
+  "status": "catalog_only",
+  "capabilities": {
+    "wifi": "None",
+    "bluetooth": "None",
+    "radio_802154": "None",
+    "usb": "Unvalidated",
+    "adc": "Unvalidated",
+    "battery": "None",
+    "display": "None",
+    "cpu": "2x RISC-V + 1x RISC-V",
+    "ram": "768 KB + 32 MB PSRAM",
+    "flash": "16 MB",
+    "extras": "IP101GRI Ethernet PHY; IEEE 802.3at PoE; two USB-C ports; MIPI CSI/DSI; HY2.0 and Grove; HAT; SDIO/ISP; RGB LED, IR receiver and user button",
+    "sources": [
+      {
+        "title": "M5Stack Unit PoE-P4 U213 product documentation",
+        "url": "https://docs.m5stack.com/en/unit/Unit_PoE-P4"
+      },
+      {
+        "title": "Espressif ESP32-P4 series datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf",
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "title": "M5Stack Unit PoE-P4 main schematic",
+        "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/SCH_StickPoE_SCH_Main_V0.2_20250829_2026_02_02_17_17_04.pdf",
+        "asset_id": "source-m5stack-unit-poe-p4-schematic"
+      }
+    ],
+    "verified": "2026-12-24",
+    "compact": {
+      "wifi": "None",
+      "bluetooth": "None",
+      "radio_802154": "None",
+      "usb": "Unvalidated",
+      "adc": "Unvalidated",
+      "battery": "None",
+      "display": "None",
+      "cpu": "2x RISC-V + 1x RISC-V",
+      "ram": "768 KB + 32 MB PSRAM",
+      "flash": "16 MB"
+    },
+    "record_notes": [
+      "Lab ledger's generic 'Unit PoE with ESP32' inventory label is reconciled to SKU U213 and the manufacturer Unit PoE-P4, which uses ESP32-P4NRW32.",
+      "The unit has no onboard Wi-Fi or Bluetooth; unlike Stamp-P4, no optional C6 expansion is inferred for this row.",
+      "Catalog-only: the complete USB host/OTG, ADC/GPIO and owned unit's PCB revision have not been fully transcribed."
+    ],
+    "readiness": "Pinout pending",
+    "identity_status": "confirmed SKU U213 / Unit PoE-P4 with ESP32-P4NRW32",
+    "capability_status": "partial or unresolved; inspect record notes",
+    "status": "unvalidated",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB host/OTG mode, speed and pin mapping remain unvalidated."
+      ],
+      "adc": [],
+      "battery": [],
+      "cpu": [],
+      "ram": [],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "m5stack-unit-poe-p4",
+    "title": "M5Stack Unit PoE-P4",
+    "bench_item_ids": [
+      "bench_item_m5stack_unit_poe_p4"
+    ],
+    "sku": "SKU-018",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Pinout pending",
+    "product_url": "https://shop.m5stack.com/products/unit-poe-with-esp32-p4"
+  },
+  "family": "esp32-p4",
+  "photo": {
+    "asset_id": "photo-m5stack-unit-poe-p4",
+    "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/U213_unit_poe-p4_main_pictures_02.webp",
+    "credit": "M5Stack",
+    "source_kind": "manufacturer",
+    "caption": "Unit PoE-P4 with Ethernet/USB-C end at lower right and rear FPC connector at upper left in the manufacturer product view.",
+    "rotate": 0,
+    "image_size": [
+      1200,
+      1200
+    ],
+    "identity_disclosure": "Unit PoE-P4 image; owned revision unconfirmed."
+  },
+  "provenance": {
+    "method": "manufacturer_sources",
+    "source_assets": [
+      {
+        "asset_id": "source-esp32-p4-soc-datasheet"
+      },
+      {
+        "asset_id": "source-m5stack-unit-poe-p4-schematic"
+      },
+      {
+        "asset_id": "photo-m5stack-unit-poe-p4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "id": "tinys3",
+  "title": "Unexpected Maker TinyS3",
+  "subtitle": "ESP32-S3 \u00b7 Original TinyS3 \u00b7 23 header contacts",
+  "order": 1040,
+  "status": "mapped",
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "usb": "OTG FS",
+    "adc": "9 inputs \u00b7 12-bit \u00b7 0\u20132.9 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "cpu": "2x LX7",
+    "ram": "512 KB + 8 MB PSRAM",
+    "flash": "8 MB",
+    "extras": "Onboard antenna; rear JST PH solder footprint; battery voltage sensing",
+    "sources": [
+      {
+        "title": "Unexpected Maker original TinyS3",
+        "url": "https://esp32s3.com/tinys3.html"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      {
+        "title": "Unexpected Maker battery power",
+        "url": "https://help.unexpectedmaker.com/docs/power/battery-power/"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "2x LX7",
+      "ram": "512 KB + 8 MB PSRAM",
+      "flash": "8 MB",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "Original generation; PCB antenna."
+    ],
+    "readiness": "Mapped",
+    "identity_status": "confirmed model; PCB revision not recorded",
+    "capability_status": "valid",
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "Also fixed Serial/JTAG."
+      ],
+      "adc": [
+        "GPIO1\u20139 exposed; GPIO10 reserved for VBAT sensing."
+      ],
+      "battery": [
+        "Single-cell LiPo."
+      ],
+      "cpu": [
+        "Xtensa; up to 240 MHz; ULP coprocessor."
+      ],
+      "ram": [
+        "SRAM."
+      ],
+      "flash": [
+        "SPI."
+      ],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "tinys3",
+    "title": "Unexpected Maker TinyS3",
+    "bench_item_ids": [
+      "bench_item_tinys3"
+    ],
+    "sku": "SKU-039",
+    "category": "electronics.module",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped",
+    "product_url": "https://www.adafruit.com/product/5398"
+  },
+  "family": "esp32-s",
+  "left": [
+    {
+      "pin": "23",
+      "gpio": "GPIO35",
+      "functions": "D35 / SPI MOSI",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "22",
+      "gpio": "GPIO37",
+      "functions": "D37 / SPI MISO",
+      "contact_id": "left:2"
+    },
+    {
+      "pin": "21",
+      "gpio": "GPIO36",
+      "functions": "D36 / SPI SCK",
+      "contact_id": "left:3"
+    },
+    {
+      "pin": "20",
+      "gpio": "GPIO34",
+      "functions": "D34",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "19",
+      "gpio": "GPIO9",
+      "functions": "D9 / I2C SCL / A8 / ADC1 CH8 / Touch9 / RTC GPIO9",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "18",
+      "gpio": "GPIO8",
+      "functions": "D8 / I2C SDA / A7 / ADC1 CH7 / Touch8 / RTC GPIO8",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "17",
+      "gpio": "GPIO7",
+      "functions": "D7 / A6 / ADC1 CH6 / Touch7 / RTC GPIO7",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "16",
+      "gpio": "GPIO6",
+      "functions": "D6 / A5 / ADC1 CH5 / Touch6 / RTC GPIO6",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "15",
+      "gpio": "RESET",
+      "functions": "Reset: active low",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "14",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO43",
+      "functions": "D43 / UART0 TX",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO44",
+      "functions": "D44 / UART0 RX",
+      "contact_id": "left:12"
+    }
+  ],
+  "right": [
+    {
+      "pin": "1",
+      "gpio": "VBAT",
+      "functions": "1S LiPo, 4.2 V maximum",
+      "contact_id": "right:1",
+      "voltage_max": 4.2
+    },
+    {
+      "pin": "2",
+      "gpio": "GND",
+      "functions": "",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "3",
+      "gpio": "5V",
+      "functions": "5 V input / output",
+      "contact_id": "right:3",
+      "voltage_nominal": 5,
+      "voltage_max": 5
+    },
+    {
+      "pin": "4",
+      "gpio": "3V3",
+      "functions": "3.3 V input / output",
+      "contact_id": "right:4",
+      "voltage_nominal": 3.3,
+      "voltage_max": 3.3
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO1",
+      "functions": "D1 / A0 / ADC1 CH0 / Touch1 / RTC GPIO1",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "6",
+      "gpio": "GPIO2",
+      "functions": "D2 / A1 / ADC1 CH1 / Touch2 / RTC GPIO2",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "7",
+      "gpio": "GPIO3",
+      "functions": "D3 / A2 / ADC1 CH2 / Touch3 / RTC GPIO3 / Strap",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "8",
+      "gpio": "GPIO4",
+      "functions": "D4 / A3 / ADC1 CH3 / Touch4 / RTC GPIO4",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "9",
+      "gpio": "GPIO5",
+      "functions": "D5 / A4 / ADC1 CH4 / Touch5 / RTC GPIO5",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO21",
+      "functions": "D21 / RTC GPIO21",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO0",
+      "functions": "D0 / RTC GPIO0 / BOOT strap",
+      "contact_id": "right:11"
+    }
+  ],
+  "layout": "dual",
+  "connector": "USB-C",
+  "orientation": "Component side up; USB-C at top; pin 1 (VBAT) at upper right.",
+  "pin1_contacts": [
+    "right:1"
+  ],
+  "sources": [
+    {
+      "title": "TinyS3 pinout card",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_Pin_Reference.png"
+    },
+    {
+      "title": "TinyS3 schematic",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-tinys3.pdf"
+    },
+    {
+      "title": "TinyS3 KiCad symbol",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/symbols/TinyS3.kicad_sym"
+    },
+    {
+      "title": "TinyS3 KiCad physical numbering",
+      "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/kicad/footprints/TinyS3.kicad_mod"
+    }
+  ],
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-tinys3-pinout"
+      },
+      {
+        "asset_id": "source-tinys3-schematic"
+      },
+      {
+        "asset_id": "source-tinys3-symbol"
+      },
+      {
+        "asset_id": "source-tinys3-footprint"
+      },
+      {
+        "asset_id": "source-esp32-s3-soc-datasheet"
+      }
+    ],
+    "kicad_check": {
+      "asset_id": "source-tinys3-symbol",
+      "symbol_name": "TinyS3_Symbol",
+      "aliases": {
+        "RX": "GPIO44",
+        "TX": "GPIO43",
+        "RST": "RESET"
+      }
+    }
+  },
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "TinyS3 pinout card",
+        "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_Pin_Reference.png"
+      }
+    ]
+  },
+  "photo": {
+    "asset_id": "photo-tinys3",
+    "url": "https://cdn-shop.adafruit.com/970x728/5398-05.jpg",
+    "credit": "Adafruit Industries",
+    "source_kind": "vendor",
+    "description": "TinyS3 onboard-antenna original product photograph; component side.",
+    "caption": "Component side up; USB-C at top.",
+    "rotate": 90,
+    "viewport": [
+      160,
+      200,
+      800,
+      535
+    ],
+    "image_size": [
+      970,
+      728
+    ],
+    "landmarks": [
+      {
+        "label": "USB-C",
+        "anchor": [
+          225,
+          364
+        ],
+        "target_id": "usb-c",
+        "kind": "connector",
+        "side": "left"
+      },
+      {
+        "label": "1 \u00b7 VBAT",
+        "anchor": [
+          257,
+          230
+        ],
+        "target_id": "right:1",
+        "kind": "pin1",
+        "side": "right"
+      }
+    ]
+  },
+  "notes": [],
+  "extras": [
+    "Onboard RGB data: GPIO18; power: GPIO17. Battery sense: GPIO10; 5 V presence: GPIO33."
+  ],
+  "callouts": [
+    {
+      "id": "rom-boot",
+      "kind": "boot",
+      "contacts": [
+        "left:9",
+        "right:11"
+      ],
+      "text": "TinyS3 BOOT grounds GPIO0. Held through reset, it selects ROM download; GPIO46 must remain low or floating. GPIO0 high selects flash boot.",
+      "sources": [
+        {
+          "title": "ESP32-S3 ROM boot selection",
+          "url": "https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html"
+        },
+        {
+          "title": "TinyS3 BOOT switch",
+          "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/schematics/schematic-tinys3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gpio3-strap",
+      "kind": "boot",
+      "contacts": [
+        "right:7"
+      ],
+      "text": "GPIO3 selects the JTAG source at reset when enabled by eFuse.",
+      "sources": [
+        {
+          "title": "TinyS3 strapping pins",
+          "url": "https://raw.githubusercontent.com/UnexpectedMaker/esp32s3/main/Pinout%20Cards/TinyS3_Pin_Reference.png"
+        }
+      ]
+    }
+  ]
+}

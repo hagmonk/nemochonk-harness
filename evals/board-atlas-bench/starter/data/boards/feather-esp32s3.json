@@ -1,0 +1,331 @@
+{
+  "id": "feather-esp32s3",
+  "title": "Adafruit ESP32-S3 Feather",
+  "subtitle": "PID 5323 \u00b7 8 MB flash \u00b7 no PSRAM \u00b7 28 header pins",
+  "orientation": "Component side up; USB-C at top; antenna at bottom. Right header starts four pin pitches below left header.",
+  "right_offset": 4,
+  "left": [
+    {
+      "pin": "RST",
+      "gpio": "CHIP_EN",
+      "functions": "Reset: pull LOW",
+      "contact_id": "left:1"
+    },
+    {
+      "pin": "3V",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "left:2",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "3V",
+      "gpio": "3V3",
+      "functions": "Regulated output",
+      "contact_id": "left:3",
+      "voltage_nominal": 3.3
+    },
+    {
+      "pin": "GND",
+      "gpio": "GND",
+      "functions": "Ground",
+      "contact_id": "left:4"
+    },
+    {
+      "pin": "A0",
+      "gpio": "GPIO18",
+      "functions": "ADC2_CH7",
+      "contact_id": "left:5"
+    },
+    {
+      "pin": "A1",
+      "gpio": "GPIO17",
+      "functions": "ADC2_CH6",
+      "contact_id": "left:6"
+    },
+    {
+      "pin": "A2",
+      "gpio": "GPIO16",
+      "functions": "ADC2_CH5",
+      "contact_id": "left:7"
+    },
+    {
+      "pin": "A3",
+      "gpio": "GPIO15",
+      "functions": "ADC2_CH4",
+      "contact_id": "left:8"
+    },
+    {
+      "pin": "A4",
+      "gpio": "GPIO14",
+      "functions": "ADC2_CH3 / Touch14",
+      "contact_id": "left:9"
+    },
+    {
+      "pin": "A5",
+      "gpio": "GPIO8",
+      "functions": "ADC1_CH7 / Touch8",
+      "contact_id": "left:10"
+    },
+    {
+      "pin": "SCK",
+      "gpio": "GPIO36",
+      "functions": "SPI SCK",
+      "contact_id": "left:11"
+    },
+    {
+      "pin": "MO",
+      "gpio": "GPIO35",
+      "functions": "SPI MOSI",
+      "contact_id": "left:12"
+    },
+    {
+      "pin": "MI",
+      "gpio": "GPIO37",
+      "functions": "SPI MISO",
+      "contact_id": "left:13"
+    },
+    {
+      "pin": "RX",
+      "gpio": "GPIO38",
+      "functions": "UART RX",
+      "contact_id": "left:14"
+    },
+    {
+      "pin": "TX",
+      "gpio": "GPIO39",
+      "functions": "UART TX / MTCK",
+      "contact_id": "left:15"
+    },
+    {
+      "pin": "DB",
+      "gpio": "GPIO43",
+      "functions": "UART0 TX / TXD0",
+      "contact_id": "left:16"
+    }
+  ],
+  "right": [
+    {
+      "pin": "BAT",
+      "gpio": "VBAT",
+      "functions": "LiPo battery +",
+      "contact_id": "right:1"
+    },
+    {
+      "pin": "EN",
+      "gpio": "REG_EN",
+      "functions": "Regulator enable",
+      "contact_id": "right:2"
+    },
+    {
+      "pin": "USB",
+      "gpio": "VBUS",
+      "functions": "USB 5 V",
+      "contact_id": "right:3",
+      "voltage_nominal": 5
+    },
+    {
+      "pin": "13",
+      "gpio": "GPIO13",
+      "functions": "ADC2_CH2 / LED",
+      "contact_id": "right:4"
+    },
+    {
+      "pin": "12",
+      "gpio": "GPIO12",
+      "functions": "ADC2_CH1 / Touch12",
+      "contact_id": "right:5"
+    },
+    {
+      "pin": "11",
+      "gpio": "GPIO11",
+      "functions": "ADC2_CH0 / Touch11",
+      "contact_id": "right:6"
+    },
+    {
+      "pin": "10",
+      "gpio": "GPIO10",
+      "functions": "ADC1_CH9 / Touch10",
+      "contact_id": "right:7"
+    },
+    {
+      "pin": "9",
+      "gpio": "GPIO9",
+      "functions": "ADC1_CH8 / Touch9",
+      "contact_id": "right:8"
+    },
+    {
+      "pin": "6",
+      "gpio": "GPIO6",
+      "functions": "ADC1_CH5 / Touch6",
+      "contact_id": "right:9"
+    },
+    {
+      "pin": "5",
+      "gpio": "GPIO5",
+      "functions": "ADC1_CH4 / Touch5",
+      "contact_id": "right:10"
+    },
+    {
+      "pin": "SCL",
+      "gpio": "GPIO4",
+      "functions": "I2C SCL / ADC1_CH3",
+      "contact_id": "right:11"
+    },
+    {
+      "pin": "SDA",
+      "gpio": "GPIO3",
+      "functions": "I2C SDA / ADC1_CH2",
+      "contact_id": "right:12"
+    }
+  ],
+  "notes": [
+    "Both 3V pins share the regulator; quoted regulator output is 500 mA peak total.",
+    "EN LOW disables the regulator; RST LOW resets the MCU. BAT connects to the single-cell LiPo connector.",
+    "STEMMA QT shares SDA/SCL. GPIO7 HIGH enables its power and pullups.",
+    "BOOT button: GPIO0. NeoPixel: GPIO33; GPIO21 HIGH enables NeoPixel power.",
+    "SPI and UART labels are board defaults; signals can be routed in software. No DAC."
+  ],
+  "sources": [
+    {
+      "title": "Adafruit pinout guide",
+      "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts"
+    },
+    {
+      "title": "Official PrettyPins PDF",
+      "url": "https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/blob/main/Adafruit%20Feather%20ESP32-S3%20Pinout.pdf"
+    },
+    {
+      "title": "Official schematic",
+      "url": "https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/blob/main/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.sch"
+    }
+  ],
+  "order": 130,
+  "status": "mapped",
+  "layout": "dual",
+  "photo": {
+    "url": "https://cdn-shop.adafruit.com/970x728/5323-07.jpg",
+    "credit": "Adafruit Industries",
+    "description": "PID 5323 8MB/no-PSRAM Feather ESP32-S3; post-February-2023 MAX17048 revision. Studio photograph, gray background, clearly legible silkscreen.",
+    "source_page": "https://www.adafruit.com/product/5323",
+    "asset_id": "photo-feather-esp32s3",
+    "caption": "Component side up; USB connector at top.",
+    "rotate": 90,
+    "source_kind": "manufacturer"
+  },
+  "capabilities": {
+    "wifi": "Wi-Fi 4 (802.11b/g/n) \u00b7 2.4 GHz",
+    "bluetooth": "5.0 LE",
+    "radio_802154": "None",
+    "cpu": "2x LX7",
+    "ram": "512 KB",
+    "flash": "8 MB",
+    "usb": "OTG FS",
+    "adc": "15 inputs \u00b7 12-bit \u00b7 0\u20132.9 V \u00b7 Exposed",
+    "battery": "Charger",
+    "display": "None",
+    "extras": "PID 5323 (8 MB/no PSRAM); STEMMA QT; NeoPixel; battery gauge (MAX17048 or older LC709203F revision).",
+    "sources": [
+      {
+        "title": "Adafruit PID 5323: 8 MB flash, no PSRAM",
+        "url": "https://www.adafruit.com/product/5323"
+      },
+      {
+        "title": "Adafruit ESP32-S3 Feather overview",
+        "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/overview"
+      },
+      {
+        "title": "Adafruit battery-monitor board revisions",
+        "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts"
+      },
+      {
+        "title": "Espressif ESP32-S3 datasheet",
+        "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      }
+    ],
+    "verified": "2026-09-10",
+    "compact": {
+      "wifi": "Wi-Fi 4 \u00b7 2.4 GHz",
+      "bluetooth": "5.0 LE",
+      "radio_802154": "None",
+      "cpu": "2x LX7",
+      "ram": "512 KB",
+      "flash": "8 MB",
+      "usb": "OTG FS",
+      "adc": "Exposed",
+      "battery": "Charger",
+      "display": "None"
+    },
+    "record_notes": [
+      "PID 5323 (8 MB/no PSRAM); STEMMA QT; NeoPixel; battery gauge (MAX17048 or older LC709203F revision)."
+    ],
+    "status": "valid",
+    "identity_validity": "valid",
+    "qualifications": {
+      "wifi": [],
+      "bluetooth": [],
+      "radio_802154": [],
+      "usb": [
+        "USB-C; also fixed Serial/JTAG."
+      ],
+      "adc": [
+        "Inputs: GPIO3\u20136, GPIO8\u201318. ADC2: GPIO11\u201318."
+      ],
+      "battery": [],
+      "cpu": [
+        "Xtensa; 240 MHz; ULP RISC-V."
+      ],
+      "ram": [
+        "SRAM; additional 16 KB RTC SRAM; no PSRAM."
+      ],
+      "flash": [],
+      "display": []
+    }
+  },
+  "inventory": {
+    "id": "feather-esp32s3",
+    "title": "Adafruit ESP32-S3 Feather",
+    "bench_item_ids": [
+      "bench_item_feather_esp32s3"
+    ],
+    "sku": "SKU-011",
+    "category": "electronics.board",
+    "identity_status": "Verified lab hardware model",
+    "readiness": "Mapped"
+  },
+  "provenance": {
+    "method": "reviewed_transcription",
+    "source_assets": [
+      {
+        "asset_id": "source-feather-esp32s3-pdf"
+      },
+      {
+        "asset_id": "source-feather-esp32s3-sch"
+      }
+    ]
+  },
+  "pin1_contacts": [],
+  "electrical": {
+    "logic_voltage": 3.3,
+    "statement": "Digital GPIO: 0\u20133.3 V.",
+    "sources": [
+      {
+        "title": "Adafruit pinout guide",
+        "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts"
+      }
+    ]
+  },
+  "family": "esp32-s",
+  "callouts": [
+    {
+      "id": "jtag-strap",
+      "kind": "boot",
+      "contacts": [
+        "right:12"
+      ],
+      "text": "SDA / GPIO3 selects the JTAG source at reset when enabled by eFuse; external I2C pull-ups set its level."
+    }
+  ],
+  "connector": "USB-C",
+  "bottom_connector": "Antenna"
+}

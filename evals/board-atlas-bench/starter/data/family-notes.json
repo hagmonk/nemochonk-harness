@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "families": {
+    "linux-sbc": {
+      "title": "Linux single-board computers",
+      "facts": [
+        {
+          "id": "pi-40pin",
+          "text": "Raspberry Pi 40-pin headers: physical contact numbers and GPIO numbers are different namespaces.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-gpio-voltage",
+          "text": "Pi GPIO inputs use 3.3 V and are not 5 V tolerant.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-header-5v",
+          "text": "Pi header pins 2/4 carry 5 V.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-hat-id",
+          "text": "Pi GPIO0/1 on pins 27/28 serve HAT EEPROM identification.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-i2c-pullups",
+          "text": "Pi GPIO2/3 have pull-ups to 3.3 V.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-header-adc",
+          "text": "No analog-input ADC is exposed on these Pi headers.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-standby-rail",
+          "text": "The Pi 5 V rail can remain live in standby.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-gpio-mux",
+          "text": "Configure the selected Pi peripheral function before use; each GPIO selects one alternate function at a time.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "pi-i2s",
+          "text": "Pi I2S labels: CLK = bit clock; WS = word select / frame sync. DIN and DOUT are named from the Pi perspective.",
+          "applies_to": [
+            "pi5",
+            "pi4b",
+            "pizero2w",
+            "pizerow"
+          ],
+          "sources": [
+            {
+              "title": "Raspberry Pi hardware \u2014 GPIO pinout",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio"
+            },
+            {
+              "title": "Raspberry Pi HAT+ specification",
+              "url": "https://datasheets.raspberrypi.com/hat/hat_plus_specification.pdf"
+            },
+            {
+              "title": "RP1 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf",
+              "asset_id": "source-rp1-peripherals"
+            },
+            {
+              "title": "Pi4B reduced schematic rev4.0",
+              "url": "https://pip.raspberrypi.com/documents/RP-008345-DS"
+            },
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "Zero2W manufacturer test-pad table",
+              "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#test-pad-locations"
+            },
+            {
+              "title": "Zero2W reduced schematic",
+              "url": "https://pip.raspberrypi.com/documents/RP-008360-DS"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        },
+        {
+          "id": "bcm-pcm-aliases",
+          "text": "Pi 4 B, Zero W and Zero 2 W use BCM source names PCM_CLK, PCM_FS, PCM_DIN and PCM_DOUT on GPIO18\u201321. The PCM peripheral supports I2S; PCM_FS is shown as I2S WS.",
+          "applies_to": [
+            "pi4b",
+            "pizerow",
+            "pizero2w"
+          ],
+          "sources": [
+            {
+              "title": "BCM2711 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf",
+              "asset_id": "source-bcm2711-peripherals"
+            },
+            {
+              "title": "BCM2835 peripheral GPIO mux and PCM/I2S definitions",
+              "url": "https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf",
+              "asset_id": "source-bcm2835-peripherals"
+            }
+          ]
+        }
+      ]
+    },
+    "rp2": {
+      "title": "RP2040 / RP2350",
+      "facts": []
+    },
+    "esp32-c": {
+      "title": "ESP32-C / ESP8684",
+      "facts": [
+        {
+          "id": "adc-calibration-c6",
+          "text": "0\u20133.3 V is the calibrated effective measurement range at attenuation 3 for the production batches specified in the ESP32-C6 datasheet (shield date 212023 / D/C1 and D/C2 2321 or later). Earlier batches require vendor confirmation; lower attenuation settings have lower ranges.",
+          "applies_to": [
+            "esp32c6-devkitc-1-n8",
+            "xiao-esp32c6"
+          ],
+          "sources": [
+            {
+              "title": "Espressif ESP32-C6 ADC characteristics",
+              "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+              "asset_id": "source-esp32-c6-soc-datasheet"
+            }
+          ]
+        },
+        {
+          "id": "usb-serial-jtag",
+          "text": "XIAO ESP32C3, XIAO ESP32C6 and ESP32-C6 Feather: USB Serial/JTAG operates at 12 Mbit/s. This fixed-function controller cannot implement programmable HID/MSC or USB OTG.",
+          "applies_to": [
+            "xiao-esp32c3",
+            "xiao-esp32c6"
+          ],
+          "sources": [
+            {
+              "title": "Seeed XIAO ESP32C6 specifications",
+              "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/"
+            },
+            {
+              "title": "Espressif ESP32-C6 datasheet",
+              "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+            },
+            {
+              "title": "Seeed XIAO ESP32C3 specifications",
+              "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+            },
+            {
+              "title": "Espressif ESP32-C3 datasheet",
+              "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+            },
+            {
+              "title": "Adafruit ESP32-C6 Feather overview, PID 5933",
+              "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/overview"
+            },
+            {
+              "title": "Adafruit ESP32-C6 Feather pinouts",
+              "url": "https://learn.adafruit.com/adafruit-esp32-c6-feather/pinouts"
+            }
+          ]
+        }
+      ]
+    },
+    "esp32-s": {
+      "title": "ESP32-S",
+      "facts": [
+        {
+          "id": "adc-calibration-s3",
+          "text": "0\u20132.9 V is the calibrated effective measurement range at attenuation 3 in the pinned ESP32-S3 datasheet. Other attenuation settings have lower ranges. ADC2 cannot be used simultaneously with Wi-Fi.",
+          "applies_to": [
+            "feather-esp32s3",
+            "pros3-ufl",
+            "tinys3",
+            "tinys3-ufl"
+          ],
+          "sources": [
+            {
+              "title": "Espressif ESP32-S3 ADC characteristics",
+              "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+              "asset_id": "source-esp32-s3-soc-datasheet"
+            }
+          ]
+        },
+        {
+          "id": "native-usb",
+          "text": "ESP32-S3 Feather, M5Stack Dial V1.1, NanoS3 and OMGS3: USB OTG supports device/host roles at 12 Mbit/s, alongside USB Serial/JTAG. Connector or solder-pad access is listed with each board.",
+          "applies_to": [
+            "feather-esp32s3"
+          ],
+          "sources": [
+            {
+              "title": "M5Stack Dial v1.1 K130-V11 specifications",
+              "url": "https://docs.m5stack.com/en/core/M5Dial%20V1.1"
+            },
+            {
+              "title": "Stamp-S3A schematic (ESP32-S3FN8, no external PSRAM)",
+              "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf"
+            },
+            {
+              "title": "Espressif ESP32-S3 datasheet",
+              "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+            },
+            {
+              "title": "Unexpected Maker OMGS3 specifications",
+              "url": "https://esp32s3.com/omgs3.html"
+            },
+            {
+              "title": "Adafruit PID 5323: 8 MB flash, no PSRAM",
+              "url": "https://www.adafruit.com/product/5323"
+            },
+            {
+              "title": "Adafruit ESP32-S3 Feather overview",
+              "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/overview"
+            },
+            {
+              "title": "Adafruit battery-monitor board revisions",
+              "url": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts"
+            },
+            {
+              "title": "Unexpected Maker NanoS3 specifications and antenna variants",
+              "url": "https://esp32s3.com/nanos3.html"
+            },
+            {
+              "title": "NanoS3 official schematic",
+              "url": "https://github.com/UnexpectedMaker/esp32s3/blob/main/schematics/schematic-nanos3.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    "esp-xtensa-legacy": {
+      "title": "ESP8266 / classic ESP32",
+      "facts": []
+    },
+    "nrf52": {
+      "title": "nRF52",
+      "facts": [
+        {
+          "id": "radio",
+          "text": "nRF52840 supports BLE 5.4 and no Classic Bluetooth. Bluetooth version/profiles, ADC use and IEEE 802.15.4 protocols depend on installed firmware; stock protocol support is unvalidated. Makerdiary and Raytac expose different GPIO/ADC connections and use different voltage references; follow their board-specific limits.",
+          "applies_to": [
+            "raytac_mdbt50q_cx"
+          ],
+          "sources": [
+            {
+              "title": "Makerdiary dongle hardware and factory firmware",
+              "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/introduction/"
+            },
+            {
+              "title": "Makerdiary power and exposed ADC inputs",
+              "url": "https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/hardware/"
+            },
+            {
+              "title": "Nordic nRF52840 capabilities (BLE 5.4; firmware-dependent)",
+              "url": "https://www.nordicsemi.com/products/nrf52840"
+            },
+            {
+              "title": "Raytac MDBT50Q-CX-40 official product specifications",
+              "url": "https://www.raytac.com/product/ins.php?index_id=156"
+            },
+            {
+              "title": "Raytac MDBT50Q-CX-40 pin/pad specification",
+              "url": "https://www.raytac.com/document/act.php?act=1&index_id=89"
+            }
+          ]
+        }
+      ]
+    },
+    "bare-silicon": {
+      "title": "Bare silicon / FPGA",
+      "facts": []
+    }
+  }
+}
