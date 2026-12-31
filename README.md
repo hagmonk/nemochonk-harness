@@ -87,6 +87,12 @@ Four bottlenecks originate inside the client process before requests reach the p
 
 Each harness (**Claude Code `--bare`**, **Pi Coding Agent**, **Mistral Vibe**, **Hermes Agent**) ran twice per wave — stock `baseline` (`--mode passthrough-telemetry`) vs `optimized` — across `n3`, `n3-raw-pdf`, `n10`, and `n25`. Full tables and per-cell JSON live in [`evals/results/nemochonk-nano/`](evals/results/nemochonk-nano/README.md).
 
+<p align="center">
+  <img src="evals/results/nemochonk-nano/charts/sample-atlas-page.png" alt="Sample compiled PDF page (p. 85, Adafruit ESP32-C6 Feather) produced during an N=25 benchmark run" width="88%">
+  <br>
+  <em>Page 85 (Adafruit ESP32-C6 Feather) from the 110-page reference PDF compiled during an <code>N = 25</code> run. Each benchmark cell gives the model a purchase export and local datasheet/photo mirror and asks it to produce a compiled pinout and capability PDF adding <strong>3, 10, or 25 new boards</strong> based on manufacturer specs (<code>eda-atlas check</code> + <code>eda-atlas build</code>, zero schema, SHA-256, or column-overflow errors).</em>
+</p>
+
 ### 1. `N = 25` Boards (Uniform `-j 8`)
 
 <p align="center">

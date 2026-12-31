@@ -2,6 +2,12 @@
 
 Offline benchmark testing how coding agent harnesses scale from **`N = 3`** to **`N = 10`** to **`N = 25`** boards when retrieving datasheets, resolving spec conflicts, extending schemas, and compiling a ReportLab vector PDF book.
 
+<p align="center">
+  <img src="../results/nemochonk-nano/charts/sample-atlas-page.png" alt="Sample compiled PDF page (p. 85, Adafruit ESP32-C6 Feather) produced during an N=25 benchmark run" width="88%">
+  <br>
+  <em>Sample page (p. 85, Adafruit ESP32-C6 Feather) from the compiled PDF produced when the model adds 3, 10, or 25 boards from manufacturer datasheets, schematics, and board photos.</em>
+</p>
+
 ## Design Axes
 
 1. **Task Scale / Horizon (`N ∈ {3, 10, 25}`):**
