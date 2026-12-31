@@ -1,6 +1,6 @@
 # Serving Engines for `nemochonk-nano` (`Mistral 5 Nano 95B-A7B`)
 
-`nemochonk-harness` focuses on the **client harness, wire protocol, and evaluation layers** above an OpenAI-compatible serving engine. However, harness quality depends directly on four engine behaviors: accurate tool-call streaming, `reasoning_content` emission, `finish_reason: "length"` fidelity on truncation, and turn-boundary KV prefix caching.
+`nemochonk-harness` sits above an OpenAI-compatible serving engine. Results depend on four engine behaviors: streaming tool-call validation, `reasoning_content` output, `finish_reason: "length"` on truncation, and turn-boundary KV prefix caching.
 
 ---
 

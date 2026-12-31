@@ -1,6 +1,6 @@
-# Empirical Model Usage Contract: `nemochonk-nano` (`Mistral 5 Nano 95B-A7B`)
+# Model Usage Contract: `nemochonk-nano` (`Mistral 5 Nano 95B-A7B`)
 
-Canonical summary of verified wire-level invariants, failure signatures, and harness interactions for `mistralai/NemoChonk-Nano-95B-A7B-Preview` (95.2B total / 6.7B active hybrid Gated DeltaProduct + SparseMQA + DeepSeek Sparse Attention + Shortcut MoE + Pixtral ViT + 3-step MTP).
+Wire behavior, failure modes, and harness interactions for `mistralai/NemoChonk-Nano-95B-A7B-Preview` (95.2B total / 6.7B active parameters: Gated DeltaProduct + SparseMQA + DeepSeek Sparse Attention + Shortcut MoE + Pixtral ViT + 3-step MTP).
 
 ---
 
@@ -29,7 +29,7 @@ Mistral's `InstructTokenizerV15` (and Basalt's `Mistral5Template`) serializes **
 <s>[SYSTEM_PROMPT]...[/SYSTEM_PROMPT][AVAILABLE_TOOLS]...[/AVAILABLE_TOOLS][MODEL_SETTINGS]{"reasoning_effort": "low"}[/MODEL_SETTINGS][INST]Turn 1...[/INST]...
 ```
 
-Two common harness patterns catastrophically destroy KV prefix caching (`cached_tokens` drops from `99.9%` to `0–17%`, forcing multi-second cold re-prefills on 30K–100K transcripts):
+Two harness patterns flush the KV prefix cache (`cached_tokens` drops from `99.9%` to `0–17%`, forcing cold re-prefills on 30K–100K transcripts):
 1. **Mid-conversation tool-list mutation:** Lazy/deferred `tool_search` mechanisms that inject newly discovered tool schemas into `tools[]` mid-thread, or filters that dynamically strip/add tools between turns, mutate `[AVAILABLE_TOOLS]` ahead of Turn 1 and flush **100% of the conversation KV cache**.
    - *Mitigation:* Preload core direct read/edit tools on Turn 1; avoid unnecessary mid-thread tool-array churn.
 2. **Mid-conversation `reasoning_effort` toggling on warm contexts:** Adaptive routers that flip `reasoning_effort` (`low -> max -> low`) on a 30K+ token session mutate `[MODEL_SETTINGS]` ahead of Turn 1, flushing the entire KV prefix twice (once on step-up, once on step-down).
@@ -60,7 +60,7 @@ Under two specific tool-mismatch conditions — (a) after a deferred `tool_searc
 
 followed by dummy `bash` calls, misfired calls to unrelated tools, or shell attempts to scrape local config/credential files.
 
-**Proven two-part mitigation:**
+**Two-part fix:**
 1. **Explicit notice on tool removal:** Never silently strip a previously used tool mid-thread; inject a one-line notice stating the tool is unavailable in this session so the model settles cleanly in 1 turn.
 2. **Two-strike Harmony circuit breaker:** Scan assistant `reasoning_content` for `HARMONY_PATTERNS`. On strike 1, block the misfired tool batch and return an explicit guardrail recovery notice (`"Harmony recipient/template syntax is not a tool call; invoke only declared tools"`). On strike 2 in the same user turn, abort tool calling (`tool_choice: "none"`) so the model answers directly in plain text.
 

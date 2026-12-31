@@ -2,9 +2,9 @@
 
 Mistral Vibe (`mistralai/mistral-vibe`, Apache-2.0) is Mistral's first-party coding CLI and Agent Client Protocol (ACP) server for Zed and JetBrains IDEs.
 
-## Five Self-Hosted Traps in Stock `mistral-vibe` (`3.2.x`)
+## Five Self-Hosted Settings in Stock `mistral-vibe` (`3.2.x`)
 
-Direct inspection of `vibe.core.config` (`vibe config schema`) in `mistral-vibe==3.2.9` reveals five self-hosted configuration nuances when targeting a local `NemoChonk-Nano-95B-A7B-Preview` server:
+Checking `vibe.core.config` (`vibe config schema`) in `mistral-vibe==3.2.9` shows five settings to watch when pointing Vibe at a local `NemoChonk-Nano-95B-A7B-Preview` server:
 
 1. **`ModelConfig` has no `min_p` field:** Stock `[models.<id>]` entries accept `temperature` and `top_p`, omitting Mistral 5 Nano's published `min_p: 0.005` contract unless enforced by the serving engine or `nemochonk-proxy`.
 2. **`ModelConfig.thinking` defaults to `"off"` on custom `[models.<id>]` entries:** Unless `thinking = "low"` (or `"high"` / `"max"`) and `thinking_levels = ["low", "high", "max"]` are explicitly declared under `[models.<id>]`, Vibe leaves thinking unconfigured (`"off"`), causing engines like Basalt to fall back to their internal default (`"high"`) or reject `"off"`.

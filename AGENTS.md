@@ -1,6 +1,6 @@
 # AGENTS.md — `nemochonk-harness`
 
-Repository of wire-level normalizers, harness configurations/extensions, and reproducible multi-horizon evaluations for maximizing **`nemochonk-nano`** (`mistralai/NemoChonk-Nano-95B-A7B-Preview`, Mistral 5 Nano 95B-A7B) performance across coding and chat harnesses.
+Wire proxy, harness configs/extensions, and multi-horizon benchmarks for running **`nemochonk-nano`** (`mistralai/NemoChonk-Nano-95B-A7B-Preview`, Mistral 5 Nano 95B-A7B) across coding and chat clients.
 
 ## Agent Onboarding (When a User Points an Agent Here)
 
@@ -15,11 +15,11 @@ Safety rules when configuring a user's machine:
 
 ## Repository Map
 
-- `models/<model-id>/contract.json` — Canonical per-model sampling, effort mapping, thinking budget caps, virtual targets, and guardrail rules (`models/nemochonk-nano/contract.json`).
-- `docs/MODEL-CONTRACTS.md` — Empirical Tekken v15 KV-cache laws, mandatory `[THINK]` token budgeting, bimodal CoT behavior, Harmony hallucination traps, and pixel-coordinate vision grounding.
-- `docs/SERVING.md` — Serving engine guidance and upstream pointers (`bdice/basalt` SM121 & `TP=2` RoCEv2 PRs, `vLLM` MTP=3, `MiaAI`).
+- `models/<model-id>/contract.json` — Per-model sampling, effort mapping, thinking budget caps, virtual targets, and guardrail rules (`models/nemochonk-nano/contract.json`).
+- `docs/MODEL-CONTRACTS.md` — Tekken v15 KV-cache layout, `[THINK]` token budgeting, Harmony loops, and pixel-coordinate vision grounding.
+- `docs/SERVING.md` — Serving engine notes and upstream pointers (`bdice/basalt` SM121 & `hagmonk/basalt` `TP=2` RoCEv2 PRs, `vLLM` MTP=3, `MiaAI`).
 - `src/nemochonk_harness/` — Python package implementing:
-  - `nemochonk-proxy` (`proxy.py`): Local OpenAI (`/v1/chat/completions`) + Anthropic (`/v1/messages`) proxy supporting `--mode passthrough-telemetry` (zero-mutation wire tap for baseline evals) and `--mode optimized` (contract normalizer, virtual targets, Harmony breaker, PDF/image helpers).
+  - `nemochonk-proxy` (`proxy.py`): Local OpenAI (`/v1/chat/completions`) + Anthropic (`/v1/messages`) proxy supporting `--mode passthrough-telemetry` (logs wire metrics without modifying requests) and `--mode optimized` (contract normalizer, virtual targets, Harmony breaker, PDF/image helpers).
   - `nemochonk-eval` (`eval_runner.py`): Resumable SQLite-backed staged evaluation runner (`plan`, `run`, `pause`, `resume`, `status`, `report`).
 - `harnesses/` — Per-harness baseline and tuned configurations/extensions:
   - `harnesses/mistral-vibe/` — `.vibe/config.toml` templates (`VIBE_HOME`), utility-model & thinking fixes, ACP notes.

@@ -1,6 +1,6 @@
 # Claude Code, Codex CLI & Aider Configurations for `nemochonk-nano`
 
-Rigid-schema CLI harnesses benefit directly from running behind `nemochonk-proxy --mode optimized` (`http://127.0.0.1:18080`).
+CLI configs for running Claude Code, Codex CLI, and Aider behind `nemochonk-proxy --mode optimized` (`http://127.0.0.1:18080`).
 
 ---
 

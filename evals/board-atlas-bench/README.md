@@ -1,6 +1,6 @@
 # `board-atlas-bench` — Multi-Horizon Agentic Engineering & Breaking-Point Benchmark
 
-Standalone, zero-judge benchmark evaluating how coding agent harnesses scale from **`N = 3`** to **`N = 10`** to **`N = 25`** boards when acquiring technical documentation, reconciling hardware traps, extending schemas, and compiling a strict ReportLab vector PDF book.
+Offline benchmark testing how coding agent harnesses scale from **`N = 3`** to **`N = 10`** to **`N = 25`** boards when retrieving datasheets, resolving spec conflicts, extending schemas, and compiling a ReportLab vector PDF book.
 
 ## Design Axes
 
